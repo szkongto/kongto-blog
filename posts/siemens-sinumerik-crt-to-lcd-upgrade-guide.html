@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+<html lang="en">
+
+
+
+
+
+
+
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+
+
+
+<title>Siemens SINUMERIK CRT to LCD Upgrade Guide | 810/820/840D</title>
+
+
+
+
+
+
+
+<meta name="description" content="Complete Siemens SINUMERIK CRT to LCD upgrade guide for 810/820/840D. Models 6FC3988-7FA20, SM0901, 579417TA. Plug-and-play, 2-row 16-pin interface, $399.">
+
+
+
+
+
+
+
+<link rel="canonical" href="https://cncdisplay.com/posts/siemens-sinumerik-crt-to-lcd-upgrade-guide.html">
+
+
+
+
+
+
+
+<link rel="alternate" hreflang="en" href="https://cncdisplay.com/posts/siemens-sinumerik-crt-to-lcd-upgrade-guide.html">
+
+
+
+
+
+
+
+<link rel="alternate" hreflang="x-default" href="https://cncdisplay.com/posts/siemens-sinumerik-crt-to-lcd-upgrade-guide.html">
+
+
+
+
+
+
+
+	    <link rel="alternate" hreflang="zh-CN" href="https://cncdisplay.com/zh/posts/siemens-sinumerik-840c-crt-lcd-upgrade-zh.html" />
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/css/style.css?v=13">
+
+
+
+
+
+
+
+<meta property="og:type" content="article">
+
+
+
+
+
+
+
+<meta property="og:title" content="Siemens Sinumerik CRT to LCD Upgrade Guide">
+
+
+
+
+
+
+
+<meta property="og:description" content="Complete Siemens Sinumerik CRT to LCD upgrade guide. 810D, 820D, 840D. 6FC3988-7FA20, SM0901.">
+
+
+
+
+
+
+
+<meta property="og:image" content="https://cncdisplay.com/images/siemens/siemens-579417ta-1.jpg">
+
+
+
+
+
+
+
+<meta property="og:site_name" content="Kongto Technology">
+
+
+
+
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Siemens Sinumerik CRT to LCD Upgrade Guide","author":{"@type":"Organization","name":"Kongto Technology"},"publisher":{"@type":"Organization","name":"Kongto Technology"},"datePublished":"2026-06-27"}</script>
+
+
+
+
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which Siemens SINUMERIK displays do you cover?","acceptedAnswer":{"@type":"Answer","text":"All common models. See the Cross-Reference table above — we have factory-direct LCD replacements for 6FC3988-7FA20, 6FC5103, 6FC5203, SM0901, SM1200, and the 9\" monochrome CRT on SINUMERIK 810 GA.2/810M/810T. If your model isn't listed, contact us with the part number and we'll confirm."}},{"@type":"Question","name":"Is it really plug-and-play? No parameter changes?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our LCD modules accept the same video signal as the original display. No PLC parameter changes, no software configuration, no adapter cables."}},{"@type":"Question","name":"What power does the Siemens CRT use — AC or DC?","acceptedAnswer":{"@type":"Answer","text":"Important: Siemens Sinumerik CRTs are powered through the signal cable, not from a separate cabinet supply like Fanuc or Mitsubishi. Our LCD modules take the same signal-cable feed. Confirm your system model before ordering."}},{"@type":"Question","name":"Can I repair the backlight myself?","acceptedAnswer":{"@type":"Answer","text":"Technically yes, but it requires opening the display housing, discharging high voltage (inverters can hold a charge), and handling fragile CCFL tubes. Unless you have experience, we recommend sending it to us or replacing the unit. The cost of a new CCFL tube plus your time usually exceeds the cost of an LCD upgrade."}},{"@type":"Question","name":"How long does a Siemens display typically last?","acceptedAnswer":{"@type":"Answer","text":"The display panel itself can last 15+ years, but the backlight (CCFL tubes) typically fails after 8-11 years of normal use. The inverter often fails around the same time. This is why LCD upgrades are so popular — you keep the good panel but replace the failing backlight system with reliable LEDs."}},{"@type":"Question","name":"My display is completely dead. Can I ship it to you for diagnosis?","acceptedAnswer":{"@type":"Answer","text":"Absolutely. We offer a diagnostic service — send us the display, we'll tell you exactly what's wrong and give you a repair or replacement quote. If you proceed with us, the diagnosis is free. Turnaround is typically 2-3 business days."}},{"@type":"Question","name":"Do you have replacements in stock, or is there a lead time?","acceptedAnswer":{"@type":"Answer","text":"We stock LCD upgrade kits for all common Siemens SINUMERIK displays (6FC3988 series, SM0901, and others). Most orders ship within 24 hours. If you need a custom configuration, lead time is typically 5-7 business days."}},{"@type":"Question","name":"Can I upgrade the display and keep using my existing SINUMERIK control?","acceptedAnswer":{"@type":"Answer","text":"Yes — that is the whole point. The LCD module replaces only the display unit. Your SINUMERIK NCU/PLC, drives, motors, and all machine functions remain unchanged. You keep the same control, just with a reliable modern display."}},{"@type":"Question","name":"How does Kongto compare to Monitech for Siemens displays?","acceptedAnswer":{"@type":"Answer","text":"See our detailed comparison page. Key differences: Kongto is the factory (30-50% lower pricing), 2-year warranty, lifetime tech support, and custom configuration available."}}]}</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<style>.p-price{color:#FF6600;font-weight:700;}.warn{background:#fff3cd;border:1px solid #ffc107;padding:1rem;border-radius:8px;margin:1rem 0;}</style>
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+
+<body><header>
+        <nav>
+            <a href="/" class="logo">Kongto Technology</a>
+            <div class="nav-links">
+                <a href="/">Home</a><a href="/compatibility-matrix.html">Compatibility</a>
+                <a href="/products/">Products</a>
+                <a href="/posts/">Articles</a>
+                <a href="/case-studies.html">Cases</a>
+                <a href="/docs/">Downloads</a>
+                <a href="/about.html">About</a>
+                <a href="/quote.html" class="text-accent">Get Quote</a>
+            </div>
+            <a href="/search.html" class="nav-search">🔍 Search</a>
+            <div class="lang-switch"><span class="divider">&#x4e2d;&#x6587; |</span><a href="/posts/siemens-sinumerik-crt-to-lcd-upgrade-guide.html" lang="en" class="lang-en">English</a></div>
+        </nav>
+    </header>
+
+
+
+
+
+
+
+<main class="w-max980-pad">
+
+
+
+
+
+
+
+<article>
+
+
+
+
+
+
+
+<h1>Siemens Sinumerik CRT to LCD Upgrade Guide</h1>
+    <p class="cluster-cta mt-11"><a href="/quote.html" class="btn-orange">Buy Now &rarr;</a></p>
+
+
+
+
+
+
+
+<p class="meta text-small">Published: June 27, 2026 | Author: szkongto01</p>
+
+
+
+
+
+
+
+<img width="400" height="300" src="/images/siemens/siemens-579417ta-1.webp" loading="lazy" alt="Siemens Sinumerik CRT to LCD upgrade module" class="img-rounded" loading="lazy">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p><strong>Siemens Sinumerik 810, 810D, 820, 820M, and 840D (Power Line) controls</strong> are among the most reliable CNC systems ever built — and their aging CRT displays are now failing. The <strong>6FC3988-7FA20, SM0901, 579417TA, and 6FC4600-0AR04</strong> models are widely used across these platforms, including 8.4-inch, 9-inch, and 10.4-inch industrial control CRT form factors.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p><strong>Critical difference from Fanuc/Mitsubishi:</strong> Siemens Sinumerik CRTs are powered through the signal cable, not from a separate cabinet supply. Our LCD modules take the same signal-cable feed, so they are directly compatible. Confirm your system model before ordering.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="box-amber">
+<strong>&#x26a0;&#xfe0f; Quick Answer:</strong> Siemens Sinumerik 810/810D/820/820M/840D CRT displays (6FC3988-7FA20, SM0901, 579417TA) are replaced with industrial TFT-LCD modules. 2-row 16-pin signal connector, built-in Via signal cable PSU. Plug-and-play, no parameter changes. <strong>$399</strong> outright. 2-year warranty.
+</div>
+
+<div class="warn"><strong>&#x26a0;&#xfe0f; Important:</strong> Unlike Fanuc and Mitsubishi displays, which are fed from the machine cabinet, Siemens Sinumerik CRTs use <strong>AC mains power</strong>. Our LCD modules handle both 110V and 220V automatically with built-in PSU. 2-row 16-pin connector for signal. <strong>$399</strong> outright, 2-year warranty.</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2>Siemens CRT Model Cross-Reference</h2>
+
+
+
+
+
+
+
+<div class="overflow-x">
+
+
+
+
+
+
+
+<table class="tbl-full-14">
+
+
+
+
+
+
+
+<tr class="bg-navy"><th class="cell-p8">Model</th><th>CRT Type</th><th>Size</th><th>Interface</th><th>Power</th><th>LCD Size</th><th>Price</th><th>Compatible Systems</th></tr>
+
+
+
+
+
+
+
+<tr><td class="cell-ddd">6FC3988-7FA20</td><td>Monochrome</td><td>9"</td><td>2-row 16-pin</td><td>Via signal cable</td><td>8" LCD</td><td><span class="p-price">$399</span></td><td>Sinumerik 810D, 840D</td></tr>
+
+
+
+
+
+
+
+<tr><td class="cell-ddd">SM0901</td><td>Monochrome</td><td>9"</td><td>2-row 16-pin</td><td>Via signal cable</td><td>8" LCD</td><td><span class="p-price">$399</span></td><td>Sinumerik 810, 820</td></tr>
+
+
+
+
+
+
+
+<tr><td class="cell-ddd">579417TA</td><td>Monochrome</td><td>9"</td><td>2-row 16-pin</td><td>Via signal cable</td><td>8" LCD</td><td><span class="p-price">$399</span></td><td>Sinumerik 810D, 820D</td></tr>
+
+
+
+
+
+
+
+<tr><td class="cell-ddd">6FC4600-0AR04</td><td>Color CRT</td><td>10.4"</td><td>2-row 16-pin</td><td>Via signal cable</td><td>10.4" LCD</td><td><span class="p-price">$399</span></td><td>Sinumerik 840D sl</td></tr>
+<tr><td class="cell-ddd">6FC5103</td><td>Color CRT</td><td>14"</td><td>2-row 16-pin</td><td>Via signal cable</td><td>12.1" LCD</td><td><span class="p-price">$399</span></td><td>Sinumerik 840C, 840CE</td></tr>
+<tr><td class="cell-ddd">6FC5203</td><td>Color CRT</td><td>14"</td><td>2-row 16-pin</td><td>Via signal cable</td><td>12.1" LCD</td><td><span class="p-price">$399</span></td><td>Sinumerik 840D, 810D</td></tr>
+<tr><td class="cell-ddd">SM1200</td><td>Monochrome</td><td>12"</td><td>2-row 16-pin</td><td>Via signal cable</td><td>10.4" LCD</td><td><span class="p-price">$399</span></td><td>Sinumerik 810T, 820T</td></tr>
+
+
+
+
+
+
+
+</table>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2>SINUMERIK System Compatibility Guide</h2>
+
+<div class="box-gray">
+<h3>SINUMERIK 808D (entry-level)</h3>
+<p>The 808D uses a compact color LCD (typically 7" or 10"). These are still in production and replacements are available from Siemens. No upgrade urgency unless the display is physically damaged.</p>
+</div>
+
+<div class="box-gray">
+<h3>SINUMERIK 828D (mid-range)</h3>
+<p>The 828D uses a 10.4" color TFT display (part number 6FC5203 series). These are still available but expensive (~$2,000&ndash;$2,500 from Siemens). </p>
+</div>
+
+<div class="box-gray">
+<h3>SINUMERIK 840C (high-end, 1990s)</h3>
+<p>The 840C was a flagship CNC used on large mills, transfer lines, and heavy machinery. Its CRT displays (9" mono or 14" color) are now 25-35 years old. Siemens has discontinued all 840C display parts.</p>
+<p><strong>Good news:</strong> The 840C uses the same signal interface as the 810/820/880 family. Our KTV-series modules are confirmed compatible. <a href="/posts/siemens-sinumerik-840c-crt-lcd-upgrade.html">See our 840C-specific guide &rarr;</a></p>
+</div>
+
+<div class="box-gray">
+<h3>SINUMERIK 810D / 840D (powerful, older)</h3>
+<p><strong>Most display failures happen here.</strong> These systems from the early 2000s used the 6FC3988 series and SM0901. They are now 15-20 years old and failing regularly. Siemens has discontinued most of these displays.</p>
+<p><strong>Upgrade strongly recommended</strong> &mdash; don't wait for failure. If you have a 810D/840D machine, proactively upgrade. Our factory-direct modules start at <strong>$399</strong> with a 2-year warranty.</p>
+</div>
+
+<div class="box-gray">
+<h3>SINUMERIK 840D sl / 828D sl (newer)</h3>
+<p>The "sl" (solution line) systems use modern color LCDs with standard interfaces. These displays are still available from Siemens, though third-party options offer better value and faster delivery.</p>
+</div>
+
+<div class="box-gray">
+<h3>SINUMERIK 850 / 880 (legacy)</h3>
+<p>The 850 and 880 controls from the 1980s-1990s use the 6FC3988-7FA20 CRT display. These are long discontinued. <a href="/brands/Siemens.html">See replacement &rarr;</a></p>
+</div>
+
+<h2>Product Deep Dives</h2>
+
+<h3>6FC3988-7FA20 &mdash; The Most Common Siemens Display</h3>
+<p><a href="/products/siemens-6fc3988-7fa20-lcd-upgrade.html">6FC3988-7FA20</a> is a 9" monochrome CRT/LCD found on SINUMERIK 810D/840D controls. It is the display that fails most often and the one we sell most replacements for. Common failure: backlight goes dark (CCFL tube burnout) or video board stops outputting image. Our replacement module is a direct drop-in &mdash; same mounting holes, same connector, same power.</p>
+
+<h3>6FC3988-7FA20 &mdash; SINUMERIK 850/880 Display</h3>
+<p>The <a href="/brands/Siemens.html">6FC3988-7FA20</a> is a variant used on the larger SINUMERIK 850 and 880 controls. Functionally similar to the 6FC3988 but with slight differences in mounting bracket and cable routing. Our replacement module covers both.</p>
+
+<h3>6FC5103-0AB01 &mdash; 840C/840CE Color CRT Upgrade</h3>
+<p>The 6FC5103-0AB01 is a color CRT used on SINUMERIK 840C/840CE controls.</p>
+
+<h3>SM0901 / 579417 TA &mdash; Siemens-Indramat Display</h3>
+<p>The <a href="/products/siemens-sm0901-lcd-upgrade.html">SM0901</a> (also labeled 579417 TA) is a 9" display used on SINUMERIK 810D/840D and some Indramat (Bosch Rexroth) controls. Because it cross-brands, getting a replacement from either Siemens or Indramat is slow. Our LCD module replaces it regardless of which CNC control it is connected to.</p>
+
+<h3>SM1200 &mdash; 840D Power Line Color TFT</h3>
+<p>The <a href="/products/siemens-sm1200-lcd-upgrade.html">SM1200</a> (6FC5221-0AA01) is a 12.1" color TFT display used on SINUMERIK 840D Power Line systems. It is a higher-end display compared to the monochrome units. Our KTV121 replacement is a factory-direct alternative at a fraction of the Siemens OEM price.</p>
+
+<h3>SINUMERIK 810 &mdash; 9" Monochrome CRT</h3>
+<p>The <a href="/products/siemens-8.4-inch-crt-lcd-upgrade.html">SINUMERIK 810 display</a> is a 9" monochrome CRT used on 810 GA.2, 810M and 810T controls. Our 8.4" LCD panel fits the same opening and uses the same 2-row 16-pin interface. Controls labelled 810T or 820T follow the same swap; the <a href="/posts/siemens-810t-820t-crt-lcd-upgrade-guide.html">810T/820T guide</a> lists which panel each machine shipped with.</p>
+
+<h2>CRT Failure Symptoms</h2>
+
+
+
+
+
+
+
+<div class="overflow-x">
+
+
+
+
+
+
+
+<table class="tbl-full-14">
+
+
+
+
+
+
+
+<tr class="bg-navy"><th class="cell-p8">Symptom</th><th>Cause</th><th>Action</th></tr>
+
+
+
+
+
+
+
+<tr><td class="cell-ddd">No display, LED off</td><td>Power supply failure</td><td>LCD upgrade</td></tr>
+
+
+
+
+
+
+
+<tr><td class="cell-ddd">Dim image</td><td>CRT aging</td><td>LCD upgrade</td></tr>
+
+
+
+
+
+
+
+<tr><td class="cell-ddd">Flickering</td><td>Flyback / HV</td><td>LCD upgrade</td></tr>
+
+
+
+
+
+
+
+<tr><td class="cell-ddd">Geometry distortion</td><td>Deflection circuit</td><td>LCD upgrade</td></tr>
+
+
+
+
+
+
+
+</table>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2>Specification Comparison</h2>
+
+
+
+
+
+
+
+<div class="overflow-x">
+
+
+
+
+
+
+
+<table class="tbl-full-14">
+
+
+
+
+
+
+
+<tr class="bg-navy"><th class="cell-p8">Spec</th><th>Siemens CRT</th><th>Kongto LCD</th></tr>
+
+
+
+
+
+
+
+<tr><td class="cell-ddd">Resolution</td><td>640x400</td><td>800x600</td></tr>
+
+
+
+
+
+
+
+<tr><td class="cell-ddd">Brightness</td><td>~200 cd/m2</td><td>350-450 cd/m2</td></tr>
+
+
+
+
+
+
+
+<tr><td class="cell-ddd">Lifespan</td><td>~15,000 hrs</td><td>50,000+ hrs</td></tr>
+
+
+
+
+
+
+
+<tr><td class="cell-ddd">Interface</td><td>2-row 16-pin</td><td>2-row 16-pin direct</td></tr>
+
+
+
+
+
+
+
+</table>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="400" height="300" src="/images/siemens/siemens-6fc3988-7fa20-16pin.webp" loading="lazy" alt="Siemens 6FC3988-7FA20 2-row 16-pin connector interface" style="width:100%;max-width:500px;border-radius:8px;margin:1rem 0;;height:autodisplay:block;margin:0 auto;" loading="lazy">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2>Installation</h2>
+
+
+
+
+
+
+
+<div class="grid-cards-300">
+
+
+
+
+
+
+
+<div class="note-left-blue-sm"><h3 class="text-blue-mt0">1. Power Down</h3><p>Turn off Sinumerik system. Unplug AC power. Wait 2 minutes.</p></div>
+
+
+
+
+
+
+
+<div class="note-left-blue-sm"><h3 class="text-blue-mt0">2. Remove CRT</h3><p>Unscrew the CRT housing. Disconnect 2-row 16-pin signal cable and AC power wires.</p></div>
+
+
+
+
+
+
+
+<div class="note-left-blue-sm"><h3 class="text-blue-mt0">3. Install LCD</h3><p>Mount LCD module. Holes align 100% with original CRT positions.</p></div>
+
+
+
+
+
+
+
+<div class="note-left-blue-sm"><h3 class="text-blue-mt0">4. Connect</h3><p>Plug 2-row 16-pin cable into LCD module. Connect AC power. Keyed connectors prevent errors.</p></div>
+
+
+
+
+
+
+
+<div class="note-left-blue-sm"><h3 class="text-blue-mt0">5. Test</h3><p>Power on. LCD displays automatically. Adjust OSD.</p></div>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<div class="faq-q">Q: Which Siemens SINUMERIK displays do you cover?</div>
+<div class="faq-a">A: All common models. See the Cross-Reference table above &mdash; we have factory-direct LCD replacements for 6FC3988-7FA20, 6FC5103, 6FC5203, SM0901, SM1200, and the 9" monochrome CRT on SINUMERIK 810 GA.2/810M/810T. If your model isn't listed, contact us with the part number and we'll confirm.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">Q: Is it really plug-and-play? No parameter changes?</div>
+<div class="faq-a">A: Yes. Our LCD modules accept the same video signal as the original display. No PLC parameter changes, no software configuration, no adapter cables.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">Q: What power does the Siemens CRT use &mdash; AC or DC?</div>
+<div class="faq-a">A: Important: Siemens Sinumerik CRTs are powered through the signal cable, not from a separate cabinet supply like Fanuc or Mitsubishi. Our LCD modules take the same signal-cable feed. Confirm your system model before ordering.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">Q: Can I repair the backlight myself?</div>
+<div class="faq-a">A: Technically yes, but it requires opening the display housing, discharging high voltage (inverters can hold a charge), and handling fragile CCFL tubes. Unless you have experience, we recommend sending it to us or replacing the unit. The cost of a new CCFL tube plus your time usually exceeds the cost of an LCD upgrade.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">Q: How long does a Siemens display typically last?</div>
+<div class="faq-a">A: The display panel itself can last 15+ years, but the backlight (CCFL tubes) typically fails after 8-11 years of normal use. The inverter often fails around the same time. This is why LCD upgrades are so popular &mdash; you keep the good panel but replace the failing backlight system with reliable LEDs.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">Q: My display is completely dead. Can I ship it to you for diagnosis?</div>
+<div class="faq-a">A: Absolutely. We offer a diagnostic service &mdash; send us the display, we'll tell you exactly what's wrong and give you a repair or replacement quote. If you proceed with us, the diagnosis is free. Turnaround is typically 2-3 business days.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">Q: Do you have replacements in stock, or is there a lead time?</div>
+<div class="faq-a">A: We stock LCD upgrade kits for all common Siemens SINUMERIK displays (6FC3988 series, SM0901, and others). Most orders ship within 24 hours. If you need a custom configuration, lead time is typically 5-7 business days.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">Q: Can I upgrade the display and keep using my existing SINUMERIK control?</div>
+<div class="faq-a">A: Yes &mdash; that is the whole point. The LCD module replaces only the display unit. Your SINUMERIK NCU/PLC, drives, motors, and all machine functions remain unchanged. You keep the same control, just with a reliable modern display.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-q">Q: How does Kongto compare to Monitech for Siemens displays?</div>
+<div class="faq-a">A: See our <a href="/posts/kongto-vs-monitech-siemens-lcd-upgrade.html">detailed comparison page</a>. Key differences: Kongto is the factory (30-50% lower pricing), 2-year warranty, lifetime tech support, and custom configuration available.</div>
+</div>
+
+<div class="cta-gradient">
+
+
+
+
+
+
+
+<h2 class="text-white-mb">Need a Siemens Sinumerik LCD upgrade?</h2>
+
+
+
+
+
+
+
+<p class="op-mb15">In Stock - 2-Year Warranty</p>
+
+
+
+
+
+
+
+<a href="/quote.html" class="btn-outline-grad-sm">Request Quote &rarr;</a>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+</article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2>Compatible Siemens CRT Models</h2>
+<table class="tbl-full-14">
+<tr class="bg-navy"><th class="cell-p10">CRT Model</th><th class="cell-p10">CRT Size & Type</th><th class="cell-p10">Sinumerik Control</th><th class="cell-p10">LCD Replacement</th></tr>
+<tr><td class="cell-ddd">6FC3988-7FA20</td><td class="cell-ddd">9-inch Monochrome CRT</td><td class="cell-ddd">810T/820T/840C</td><td class="cell-ddd"><a href="/products/siemens-6fc3988-7fa20-lcd-upgrade.html">8-inch TFT-LCD</a></td></tr>
+
+
+<tr><td class="cell-ddd">SM0901</td><td class="cell-ddd">9-inch CRT</td><td class="cell-ddd">810T/820T</td><td class="cell-ddd"><a href="/products/siemens-sm0901-lcd-upgrade.html">8-inch TFT-LCD</a></td></tr>
+<tr><td class="cell-ddd">SM1200</td><td class="cell-ddd"><strong>12-inch CRT</strong></td><td class="cell-ddd">810T/820T</td><td class="cell-ddd"><a href="/products/siemens-sm1200-lcd-upgrade.html"><strong>10.4-inch TFT-LCD</strong></a></td></tr>
+</table>
+
+<h2>Complete Siemens SINUMERIK Display Reference</h2>
+<p>Siemens displays for SINUMERIK systems span multiple generations — from 1980s CRT units for the 810/820/840C controls through 2010s TFT panels for 828D/840D sl. The table below shows every commonly-encountered display model and our factory-direct replacement solution.</p>
+<table class="tbl-full-14">
+<thead><tr><th class="cell-p10">Display Model</th><th class="cell-p10">Type</th><th class="cell-p10">Size</th><th class="cell-p10">SINUMERIK System</th><th class="cell-p10">Kongto Solution</th></tr></thead>
+<tbody>
+<tr><td class="cell-ddd"><strong>6FC3988-7FA20</strong></td><td class="cell-ddd">Monochrome CRT/LCD</td><td class="cell-ddd">9"</td><td class="cell-ddd">810D, 840D, 840C</td><td class="cell-ddd"><a href="/products/siemens-6fc3988-7fa20-lcd-upgrade.html">$399 KTV148 →</a></td></tr>
+<tr><td class="cell-ddd"><strong>6FC3988-7FA20</strong></td><td class="cell-ddd">Monochrome CRT</td><td class="cell-ddd">9"</td><td class="cell-ddd">850, 880</td><td class="cell-ddd"><a href="/brands/Siemens.html">$399 KTV148 →</a></td></tr>
+
+
+<tr><td class="cell-ddd"><strong>SM0901 / 579417 TA</strong></td><td class="cell-ddd">Monochrome display</td><td class="cell-ddd">9"</td><td class="cell-ddd">810D, 840D, 802D</td><td class="cell-ddd"><a href="/products/siemens-sm0901-lcd-upgrade.html">$399 KTV148 →</a></td></tr>
+<tr><td class="cell-ddd"><strong>SM1200 / 6FC5221</strong></td><td class="cell-ddd">Color TFT</td><td class="cell-ddd">12.1"</td><td class="cell-ddd">840D Power Line</td><td class="cell-ddd"><a href="/products/siemens-sm1200-lcd-upgrade.html">$399 KTV121 →</a></td></tr>
+<tr><td class="cell-ddd"><strong>SINUMERIK 810 (9" CRT)</strong></td><td class="cell-ddd">Monochrome CRT</td><td class="cell-ddd">9" CRT / 8.4" LCD</td><td class="cell-ddd">810 GA.2, 810M, 810T</td><td class="cell-ddd"><a href="/products/siemens-8.4-inch-crt-lcd-upgrade.html">$349 KTV series →</a></td></tr>
+</tbody>
+</table>
+<p><small>All prices USD, direct from factory. 2-year warranty included. Shipping worldwide 5-10 business days.</small></p>
+
+<h2>Installation Guide</h2>
+<p>The installation process is similar for all Siemens SINUMERIK display upgrades. Here is the general procedure using the 6FC3988-7FA20 as an example:</p>
+<ol>
+<li><strong>Power down</strong> the machine and wait 5 minutes for capacitors to discharge.</li>
+<li><strong>Remove the display bezel</strong> (typically 4 front screws or clips).</li>
+<li><strong>Photograph the connections</strong> before unplugging anything.</li>
+<li><strong>Disconnect</strong> the video and power cables.</li>
+<li><strong>Unmount</strong> the old display (4 screws, typically M4 or M5).</li>
+<li><strong>Mount the LCD module</strong> using the same holes and screws.</li>
+<li><strong>Connect cables</strong> — same connectors, same orientation.</li>
+<li><strong>Power on and test</strong> — you should see the SINUMERIK boot screen.</li>
+</ol>
+<p>Typical installation time: 20-30 minutes. No CNC parameter changes required.</p>
+<div class="warning">
+<strong>Note:</strong> Some SINUMERIK 840D systems require a display recognition step after replacement. If you see a "Display Not Recognized" error, contact us for the specific parameter setting procedure.
+</div>
+
+    <div class="related-articles box-blue-lg">
+
+
+
+
+
+
+
+        <h3 class="text-indigo-mt0">Related Articles</h3>
+
+
+
+
+
+
+
+        <ul class="mb-zero">
+
+
+
+
+
+
+
+            <li><a href="/posts/siemens-sinumerik-crt-black-screen-diagnosis.html">Siemens SINUMERIK CRT Black Screen Diagnosis</a></li>
+
+
+
+
+
+
+
+            <li><a href="/posts/siemens-sinumerik-840c-crt-lcd-upgrade.html">Siemens SINUMERIK 840C CRT to LCD Upgrade</a></li>
+
+
+
+
+
+
+
+            <li><a href="/posts/article_20260615_Mitsubishi_M70_M700_LCD_Upgrade_Guide.html">Mitsubishi M70 & M700 Display Upgrade</a></li>
+
+
+
+
+
+
+
+            <li><a href="/posts/fanuc-a61l-series-crt-to-lcd-complete-guide.html">FANUC A61L-0001 Series CRT to LCD Upgrade Guide</a></li>
+
+
+
+
+
+
+
+        </ul>
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </main>
+
+
+
+
+
+
+
+<footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="footer-logo">Kongto Technology 江图科技</span>
+                <p>Industrial Video Display Solutions — CNC CRT-to-LCD Retrofit, Video Signal Converters, Custom Industrial Displays</p>
+            </div>
+            <div class="footer-links">
+                <a href="/posts/">📄 Articles</a>
+                <a href="/brands/FANUC.html">FANUC</a>
+                <a href="/brands/Mitsubishi.html">Mitsubishi</a>
+                <a href="/brands/Siemens.html">Siemens</a>
+                <a href="/docs/">Downloads</a>
+                <a href="/about.html">About Us</a>
+            </div>
+            <p class="footer-copy">© 2013-2026 Kongto Technology | Shenzhen, Guangdong, China | +86-13686889647 | info@cncdisplay.com</p>
+            <p class="original-statement footer-micro">All content on this site is original, including text, images, technical specifications, and solutions. Protected under copyright law. Unauthorized reproduction or copying prohibited. Written by szkongto01.</p>
+        </div>
+    
+            <div class="footer-links">
+                <a href="/glossary.html">Glossary</a>
+                <a href="/crt-dead-symptoms.html">CRT Symptoms</a>
+                <a href="/comparison-tool.html">Compare</a>
+                <a href="/comparison-kongto-vs-competitors.html">Kongto vs Others</a>
+                <a href="/compatibility-matrix.html">Compatibility</a>
+                <a href="/privacy.html">Privacy</a>
+                <a href="/terms.html">Terms</a>
+                <a href="/sitemap.xml">Sitemap</a>
+            </div>
+    </footer>
+
+
+
+
+
+
+
+<script>
+// FAQ toggle
+document.querySelectorAll('.faq-q').forEach(q => {
+  q.addEventListener('click', () => {
+    q.parentElement.classList.toggle('active');
+  });
+});
+</script>
+
+</body>
+
+
+
+
+
+
+
+</html>

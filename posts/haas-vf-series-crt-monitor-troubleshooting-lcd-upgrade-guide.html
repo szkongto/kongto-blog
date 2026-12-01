@@ -1,0 +1,1880 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+<html lang="en">
+
+
+
+
+
+
+
+<head>
+
+
+
+
+
+
+
+    <meta charset="UTF-8">
+
+
+
+
+
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+
+
+
+    <title>HAAS VF Series CRT Monitor Troubleshooting & LCD Fix</title>
+
+
+
+
+
+
+
+    <meta name="description" content="HAAS VF Series CRT monitor troubleshooting and LCD upgrade guide. Covers 28HM-NM4, 93-5220C/93-5220 for VF1-VF6. Plug-and-play, 15-min install.">
+
+
+
+
+
+
+
+    <link rel="canonical" href="https://cncdisplay.com/posts/haas-vf-series-crt-monitor-troubleshooting-lcd-upgrade-guide.html">
+
+
+
+
+
+
+
+    <link rel="alternate" hreflang="en" href="https://cncdisplay.com/posts/haas-vf-series-crt-monitor-troubleshooting-lcd-upgrade-guide.html">
+
+
+
+
+
+
+
+    <link rel="alternate" hreflang="x-default" href="https://cncdisplay.com/posts/haas-vf-series-crt-monitor-troubleshooting-lcd-upgrade-guide.html">
+
+
+
+
+
+
+
+	    <link rel="alternate" hreflang="zh-CN" href="https://cncdisplay.com/zh/posts/haas-vf-series-crt-monitor-troubleshooting-lcd-upgrade-guide.html" />
+
+
+
+
+
+
+
+    <link rel="stylesheet" href="/css/style.css?v=13">
+
+
+
+
+
+
+
+    <meta property="og:type" content="article">
+
+
+
+
+
+
+
+    <meta property="og:title" content="HAAS VF Series CRT Monitor Troubleshooting &amp; LCD Fix">
+
+
+
+
+
+
+
+    <meta property="og:description" content="Complete guide for HAAS VF Series CRT monitor troubleshooting and LCD upgrade. 28HM-NM4, 93-5220C covered. Plug-and-play 12.1-inch LCD replacement.">
+
+
+
+
+
+
+
+    <meta property="og:image" content="https://cncdisplay.com/images/haas/haas-haas-v2.5-1904-01.jpg">
+
+
+
+
+
+
+
+    <meta property="og:site_name" content="Kongto Technology">
+
+
+
+
+
+
+
+    <meta name="twitter:card" content="summary_large_image">
+
+
+
+
+
+
+
+    <meta name="twitter:title" content="HAAS VF Series CRT Monitor Troubleshooting &amp; LCD Fix">
+
+
+
+
+
+
+
+    <meta name="twitter:image" content="https://cncdisplay.com/images/haas/haas-haas-v2.5-1904-01.jpg">
+
+
+
+
+
+
+
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script type="application/ld+json">
+
+
+
+
+
+
+
+    {
+
+
+
+
+
+
+
+      "@context": "https://schema.org",
+
+
+
+
+
+
+
+      "@type": "TechArticle",
+
+
+
+
+
+
+
+      "headline": "HAAS VF Series CRT Monitor Troubleshooting & LCD Upgrade Guide",
+
+
+
+
+
+
+
+      "description": "Complete guide for HAAS VF Series CRT monitor troubleshooting and LCD upgrade. Covers 28HM-NM4, 93-5220C for VF1 through VF6 machines.",
+
+
+
+
+
+
+
+      "author": { "@type": "Organization", "name": "Kongto Technology" },
+
+
+
+
+
+
+
+      "publisher": { "@type": "Organization", "name": "Kongto Technology" },
+
+
+
+
+
+
+
+      "datePublished": "2026-06-27",
+
+
+
+
+
+
+
+      "dateModified": "2026-06-27",
+
+
+
+
+
+
+
+      "image": "https://cncdisplay.com/images/haas/haas-haas-v2.5-1904-01.jpg"
+
+
+
+
+
+
+
+    }
+
+
+
+
+
+
+
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which HAAS machines use the 28HM-NM4 CRT monitor?","acceptedAnswer":{"@type":"Answer","text":"The HAAS 28HM-NM4 12-inch monochrome CRT is used on VF-1, VF-2, VF-3, VF-4, and VF-6 vertical machining centers with HAAS Classic Control systems. Also known by alternate part numbers 93-5220C and 93-5220."}},{"@type":"Question","name":"Is the HAAS LCD upgrade plug-and-play?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our 12.1-inch industrial LCD replacement uses the original 9-pin D-Sub connector and DC 12V power from the HAAS controller. No wiring modification, no CNC parameter changes, no housing modification needed. Installation takes 10-15 minutes."}},{"@type":"Question","name":"What is the price of the HAAS VF series LCD upgrade?","acceptedAnswer":{"@type":"Answer","text":"The HAAS VF series CRT-to-LCD upgrade kit is $380 USD. This is an outright sale - no core exchange required. Includes 2-year warranty and ."}},{"@type":"Question","name":"How long does a HAAS CRT monitor typically last?","acceptedAnswer":{"@type":"Answer","text":"HAAS CRT monitors typically last 10,000-15,000 operating hours before experiencing significant degradation. Common failure modes include flyback transformer failure, high-voltage arcing, phosphor burn-in, and contrast loss. Our LCD replacement lasts 50,000+ hours."}},{"@type":"Question","name":"Will the LCD replacement work with HAAS NGC controls?","acceptedAnswer":{"@type":"Answer","text":"Our LCD upgrade is designed primarily for HAAS Classic Control systems (VF-1 through VF-6, pre-2008). For HAAS NGC (Next Generation Control) systems with 15-inch displays, please contact us for compatibility verification."}}]}</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+
+<body>
+
+
+
+
+
+
+
+    <header>
+        <nav>
+            <a href="/" class="logo">Kongto Technology</a>
+            <div class="nav-links">
+                <a href="/">Home</a><a href="/compatibility-matrix.html">Compatibility</a>
+                <a href="/products/">Products</a>
+                <a href="/posts/">Articles</a>
+                <a href="/case-studies.html">Cases</a>
+                <a href="/docs/">Downloads</a>
+                <a href="/about.html">About</a>
+                <a href="/quote.html" class="text-accent">Get Quote</a>
+            </div>
+            <a href="/search.html" class="nav-search">🔍 Search</a>
+            <div class="lang-switch">
+
+
+
+
+
+
+
+                <a href="/zh/posts/haas-vf-series-crt-monitor-troubleshooting-lcd-upgrade-guide.html" lang="zh" class="lang-zh">中文</a>
+
+
+
+
+
+
+
+                <span class="divider">|</span>
+
+
+
+
+
+
+
+                <a href="/posts/haas-vf-series-crt-monitor-troubleshooting-lcd-upgrade-guide.html" lang="en" class="lang-en">English</a>
+
+
+
+
+
+
+
+            </div>
+        </nav>
+    </header>
+<p class="cluster-cta note-left-navy">Looking for the complete solution? See our <a href="/products/haas-9-pin-monochrome-lcd-upgrade.html" class="text-navy-600">HAAS VF monitor troubleshooting & LCD upgrade guide</a> — plug-and-play, no rewiring, 2-year warranty.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <main class="w-max980-pad">
+
+
+
+
+
+
+
+        <article>
+
+
+
+
+
+
+
+            <h1>HAAS VF Series CRT Monitor Troubleshooting &amp; LCD Upgrade Guide</h1>
+    <p class="cluster-cta mt-11"><a href="/quote.html" class="btn-orange">Buy Now &rarr;</a></p>
+
+
+
+
+
+
+
+            <p class="meta text-small">Published: June 27, 2026 | Category: <a href="/brands/HAAS.html">HAAS LCD Retrofit</a> | Author: szkongto01</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <img width="400" height="300" src="/images/haas/haas-haas-v2.5-1904-01.webp" loading="lazy" alt="HAAS VF series 28HM-NM4 12-inch monochrome CRT monitor on CNC machine" class="img-rounded" loading="lazy">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <p><strong>Is your HAAS VF-1, VF-2, or VF-3 vertical machining center's CRT monitor flickering, dim, or completely dead?</strong> You're not alone. The HAAS 28HM-NM4 monochrome CRT display (also listed as 93-5220C or 93-5220) has been discontinued for years, and every day more of these aging monitors fail in shops worldwide.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <p>This comprehensive guide covers everything you need to know: how to diagnose CRT failure symptoms, identify your exact monitor model, compare your options (repair vs. replace vs. upgrade), and complete the installation yourself in under 15 minutes.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="box-amber">
+
+
+
+
+
+
+
+                <strong>&#x26a0;&#xfe0f; Quick Answer:</strong> The direct drop-in LCD replacement for HAAS 28HM-NM4 / 93-5220C / 93-5220 is a 12.1-inch industrial TFT-LCD module using the original 9-pin D-Sub connector. Installation: 15 minutes. Price: $380 outright (no core exchange). 2-year warranty.
+
+
+
+
+
+
+
+                <div class="mt-075"><a href="/quote.html" class="btn-blue-sm">Get HAAS LCD Upgrade Quote &rarr;</a></div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="box-amber">
+                <p><strong>Safety note:</strong> HAAS Classic Control CRTs run on 12V DC internally, but the CRT anode still holds 12-15 kV. Discharge before handling any internal components.</p>
+            </div>
+
+            <h2>1. HAAS CRT Monitor Model Identification</h2>
+
+
+
+
+
+
+
+            <p>Before purchasing any replacement, verify your HAAS monitor model. The HAAS 28HM-NM4 is the most common 12-inch monochrome CRT used across VF Series machines.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <h3>HAAS Monitor Cross-Reference Table</h3>
+
+
+
+
+
+
+
+            <div class="overflow-x">
+
+
+
+
+
+
+
+            <table class="tbl-full-14">
+
+
+
+
+
+
+
+                <tr class="bg-navy"><th class="cell-p10">OEM Part Number</th><th>Alternate #1</th><th>Alternate #2</th><th>Screen Type</th><th>Size</th><th>Interface</th><th>Compatible Machines</th></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">28HM-NM4</td><td class="cell-ddd">93-5220C</td><td class="cell-ddd">93-5220</td><td class="cell-ddd">Monochrome Amber CRT</td><td class="cell-ddd">12" (12.1")</td><td class="cell-ddd">9-pin D-Sub</td><td class="cell-ddd">VF-1, VF-2, VF-3, VF-4, VF-6</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">93-5222</td><td class="cell-ddd">—</td><td class="cell-ddd">—</td><td class="cell-ddd">Monochrome CRT</td><td class="cell-ddd">10"</td><td class="cell-ddd">9-pin D-Sub</td><td class="cell-ddd">VF-0, VF-1 (early)</td></tr>
+
+
+
+
+
+
+
+            </table>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <img width="400" height="300" src="/images/haas/haas-haas-9-pin-display-crt-to-lcd.webp" loading="lazy" alt="HAAS 9-pin D-Sub interface diagram for CRT to LCD upgrade" style="width:100%;max-width:600px;border-radius:8px;margin:1rem 0;;height:autodisplay:block;margin:0 auto;" loading="lazy">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <h2>2. Common HAAS CRT Failure Symptoms</h2>
+
+
+
+
+
+
+
+            <p>If your HAAS machine display shows any of the following symptoms, the CRT is approaching end-of-life:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="overflow-x">
+
+
+
+
+
+
+
+            <table class="tbl-full-14">
+
+
+
+
+
+
+
+                <tr class="bg-navy"><th class="cell-p10">Symptom</th><th>Likely Cause</th><th>Severity</th><th>Can It Be Repaired?</th></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Dim or faded display</td><td class="cell-ddd">CRT phosphor degradation</td><td class="cell-ddd">Progressive</td><td class="cell-ddd">No — permanent wear</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Flickering or unstable image</td><td class="cell-ddd">Flyback transformer failure</td><td class="cell-ddd">Critical</td><td class="cell-ddd">Temporary (component-level)</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">No display / black screen</td><td class="cell-ddd">High-voltage circuit failure</td><td class="cell-ddd">Critical</td><td class="cell-ddd">Often uneconomical</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Vertical or horizontal collapse</td><td class="cell-ddd">Deflection circuit failure</td><td class="cell-ddd">Critical</td><td class="cell-ddd">Possible but expensive</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Screen burn-in (raster visible)</td><td class="cell-ddd">Phosphor aging</td><td class="cell-ddd">Progressive</td><td class="cell-ddd">No — permanent damage</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">High-pitched whining noise</td><td class="cell-ddd">Flyback transformer / yoke</td><td class="cell-ddd">Warning</td><td class="cell-ddd">Temporary</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Intermittent operation</td><td class="cell-ddd">Cold solder joints / aging caps</td><td class="cell-ddd">Unpredictable</td><td class="cell-ddd">Possible but unreliable</td></tr>
+
+
+
+
+
+
+
+            </table>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div style="background:#f0f7ff;padding:1.5rem;border-radius:8px;margin:2rem 0;">
+
+
+
+
+
+
+
+                <strong>&#x1f4a1; Key Insight:</strong> CRT repair is increasingly impractical. Replacement CRTs cost $800-$1,200+ (if you can find one), used units have unknown remaining life, and flyback transformers for these models are completely discontinued. LCD upgrade at $399 is the most cost-effective solution.
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <h2>Quick Diagnosis Flow</h2>
+            <p>Run through these steps in order — most HAAS "no display" faults are connector-related and cost nothing to check:</p>
+            <ol>
+                <li><strong>Check the 9-pin connector</strong> — Most common failure. Remove, inspect for bent pins, clean with contact cleaner, re-tighten the thumbscrews firmly.</li>
+                <li><strong>Measure pin 2 voltage</strong> — Should read +12V DC. Zero volts means a blown fuse on the I/O board (F2 on most Classic Control boards).</li>
+                <li><strong>Adjust the brightness pot</strong> — Front-panel brightness knob; turn fully clockwise. No response means CRT tube or flyback failure.</li>
+                <li><strong>Look for bulging caps</strong> — Remove the CRT housing. Swollen electrolytics on the power board are common after 10-15 years.</li>
+                <li><strong>Swap test</strong> — Connect a Kongto HAAS LCD kit. If it displays, the CRT is confirmed dead.</li>
+            </ol>
+
+            <h2>3. Original CRT vs. Kongto LCD — Technical Comparison</h2>
+
+
+
+
+
+
+
+            <p>The following table shows exactly what you gain by upgrading from the original HAAS monochrome CRT to a modern industrial LCD:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="overflow-x">
+
+
+
+
+
+
+
+            <table class="tbl-full-14">
+
+
+
+
+
+
+
+                <tr class="bg-navy"><th class="cell-p10">Specification</th><th>Original HAAS 28HM-NM4 CRT</th><th>Kongto 12.1" LCD Upgrade</th><th>Improvement</th></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Display Technology</td><td class="cell-ddd">Monochrome Amber CRT</td><td class="cell-ddd">TFT-LCD Industrial Panel</td><td class="cell-green">Modern technology</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Screen Size</td><td class="cell-ddd">12.1" (actual) / 12" (nominal)</td><td class="cell-ddd">12.1" LED-backlit</td><td class="cell-green">Identical fit</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Resolution</td><td class="cell-ddd">640x350 pixels</td><td class="cell-ddd">800x600 pixels</td><td class="cell-green">+114% sharper</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Brightness</td><td class="cell-ddd">~150 cd/m2</td><td class="cell-ddd">350-450 cd/m2</td><td class="cell-green">2.3-3x brighter</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Contrast Ratio</td><td class="cell-ddd">~500:1 (typical CRT)</td><td class="cell-ddd">1000:1 (typical)</td><td class="cell-green">2x better</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Operational Lifespan</td><td class="cell-ddd">~10,000-15,000 hours</td><td class="cell-ddd">50,000+ hours</td><td class="cell-green">3-5x longer</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Power Consumption</td><td class="cell-ddd">~80W (with heater)</td><td class="cell-ddd">~15W</td><td class="cell-green">81% less power</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Signal Interface</td><td class="cell-ddd">9-pin D-Sub</td><td class="cell-ddd">9-pin D-Sub (original harness)</td><td class="cell-green">No rewiring needed</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Power Input</td><td class="cell-ddd">DC 12V from controller</td><td class="cell-ddd">DC 12V (original power)</td><td class="cell-green">No PSU needed</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Operating Temperature</td><td class="cell-ddd">0~40&deg;C</td><td class="cell-ddd">-10~+60&deg;C</td><td class="cell-green">Broader range</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Safety</td><td class="cell-ddd">High voltage (12-15kV anode)</td><td class="cell-ddd">Low voltage DC (safe)</td><td class="cell-green">No HV hazard</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Weight</td><td class="cell-ddd">~4.5 kg (10 lbs)</td><td class="cell-ddd">~1.2 kg (2.6 lbs)</td><td class="cell-green">73% lighter</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Availability</td><td class="cell-ddd">Discontinued (scarce)</td><td class="cell-ddd">In stock, ships within 24h</td><td class="cell-green">Immediate</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Warranty</td><td class="cell-ddd">None (used/no support)</td><td class="cell-ddd">2-year warranty + lifetime support</td><td class="cell-green">Full peace of mind</td></tr>
+
+
+
+
+
+
+
+            </table>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <h2>4. Installation Guide (10-15 Minutes)</h2>
+
+
+
+
+
+
+
+            <p>This upgrade requires no special tools, no wiring modifications, and no CNC parameter changes. Here is the complete installation process:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="grid-cards-300">
+
+
+
+
+
+
+
+                <div class="note-left-blue-sm">
+
+
+
+
+
+
+
+                    <h3 class="text-blue-mt0">Step 1: Power Down</h3>
+
+
+
+
+
+
+
+                    <p>Turn off the main disconnect switch on the back of the HAAS machine. Wait 2 minutes for internal capacitors to discharge. Confirm the control panel screen is completely dark.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="note-left-blue-sm">
+
+
+
+
+
+
+
+                    <h3 class="text-blue-mt0">Step 2: Remove CRT</h3>
+
+
+
+
+
+
+
+                    <p>Unscrew the 4 mounting screws on the CRT bezel. Slide the CRT forward carefully. Disconnect the 9-pin D-Sub signal cable and DC 12V power connector from the back of the CRT unit.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="note-left-blue-sm">
+
+
+
+
+
+
+
+                    <h3 class="text-blue-mt0">Step 3: Install LCD</h3>
+
+
+
+
+
+
+
+                    <p>Place the 12.1-inch LCD module into the original mounting frame. The screw holes align 100% with the original CRT positions. Secure with the original screws. No drilling or adapters needed.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="note-left-blue-sm">
+
+
+
+
+
+
+
+                    <h3 class="text-blue-mt0">Step 4: Connect Cables</h3>
+
+
+
+
+
+
+
+                    <p>Plug the original 9-pin D-Sub cable into the LCD module signal input. Connect the DC 12V power cable. Both connectors are keyed — they only fit one way, so incorrect insertion is impossible.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="note-left-blue-sm">
+
+
+
+
+
+
+
+                    <h3 class="text-blue-mt0">Step 5: Power On</h3>
+
+
+
+
+
+
+
+                    <p>Restore main power and start the HAAS machine. The LCD will display the HAAS control interface automatically. Use the OSD buttons on the LCD module to adjust brightness, contrast, and screen position to your preference.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <img width="400" height="300" src="/images/haas/haas-haas-v2.5-1904-11.webp" loading="lazy" alt="HAAS VF series LCD upgrade module front view showing 9-pin connector" style="width:100%;max-width:600px;border-radius:8px;margin:1rem 0;;height:autodisplay:block;margin:0 auto;" loading="lazy">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <h2>5. Cost Comparison: Repair vs. Replace vs. Upgrade</h2>
+
+
+
+
+
+
+
+            <div class="overflow-x">
+
+
+
+
+
+
+
+            <table class="tbl-full-14">
+
+
+
+
+
+
+
+                <tr class="bg-navy"><th class="cell-p10">Option</th><th>Estimated Cost</th><th>Time</th><th>Result</th><th>Warranty</th></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Repair existing CRT</td><td class="cell-ddd">$200-600</td><td class="cell-ddd">1-4 weeks</td><td class="cell-ddd">Temporary fix (3-12 months)</td><td class="cell-ddd">Usually none</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Buy used CRT (eBay/auction)</td><td class="cell-ddd">$400-1,200</td><td class="cell-ddd">2-14 days</td><td class="cell-ddd">Unknown remaining life</td><td class="cell-ddd">None</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">OEM LCD kit (HAAS)</td><td class="cell-ddd">$2,000-4,000</td><td class="cell-ddd">4-8 weeks</td><td class="cell-ddd">New but expensive</td><td class="cell-ddd">90 days</td></tr>
+
+
+
+
+
+
+
+                <tr class="bg-green-pale"><td class="cell-ddd"><strong>Kongto LCD Upgrade</strong></td><td style="padding:8px;border:1px solid #ddd;font-weight:700;">$399</td><td class="cell-ddd"><strong>Same day (in-stock)</strong></td><td class="cell-ddd"><strong>New, brighter, longer life</strong></td><td style="padding:8px;border:1px solid #ddd;font-weight:700;color:green;">2 years</td></tr>
+
+
+
+
+
+
+
+            </table>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <h2>HAAS 9-Pin D-Sub Connector Pinout</h2>
+            <p>Proprietary HAAS pinout verified against 28HM-NM4 and 93-5220C CRTs. HAAS uses a 9-pin male D-Sub on the CRT side; the female connector on the machine side uses standard D-Sub pins.</p>
+            <div class="overflow-x">
+            <table class="tbl-full-14">
+                <tr class="bg-navy"><th class="cell-p10">Pin</th><th>Signal</th><th>Wire Color (typical)</th><th>Notes</th></tr>
+                <tr><td class="cell-ddd">1</td><td class="cell-ddd">GND</td><td class="cell-ddd">Black</td><td class="cell-ddd">Signal + chassis ground</td></tr>
+                <tr><td class="cell-ddd">2</td><td class="cell-ddd">+12V DC</td><td class="cell-ddd">Red</td><td class="cell-ddd">CRT power input</td></tr>
+                <tr><td class="cell-ddd">3</td><td class="cell-ddd">Composite video</td><td class="cell-ddd">White</td><td class="cell-ddd">Monochrome video signal</td></tr>
+                <tr><td class="cell-ddd">4</td><td class="cell-ddd">GND</td><td class="cell-ddd">Black</td><td class="cell-ddd">Video return</td></tr>
+                <tr><td class="cell-ddd">5</td><td class="cell-ddd">GND</td><td class="cell-ddd">Black</td><td class="cell-ddd">Auxiliary ground</td></tr>
+                <tr><td class="cell-ddd">6</td><td class="cell-ddd">N/C</td><td class="cell-ddd">—</td><td class="cell-ddd">Not connected</td></tr>
+                <tr><td class="cell-ddd">7</td><td class="cell-ddd">N/C</td><td class="cell-ddd">—</td><td class="cell-ddd">Not connected</td></tr>
+                <tr><td class="cell-ddd">8</td><td class="cell-ddd">N/C</td><td class="cell-ddd">—</td><td class="cell-ddd">Not connected</td></tr>
+                <tr><td class="cell-ddd">9</td><td class="cell-ddd">+12V return</td><td class="cell-ddd">Red/black</td><td class="cell-ddd">Power return</td></tr>
+            </table>
+            </div>
+
+            <h2>Real-World HAAS CRT Failure Data</h2>
+            <p>Based on 120+ HAAS CRT failure cases handled by Kongto (2024-2026):</p>
+            <ul>
+                <li>The 9-pin D-Sub connector accounts for <strong>30%</strong> of reported "no display" issues — usually cured by cleaning and reseating.</li>
+                <li><strong>35%</strong> are CRT power board capacitor failures — bulging 470uF/25V caps are the telltale sign.</li>
+                <li><strong>20%</strong> are CRT tube aging (dim display progressing to black) — not economically repairable.</li>
+                <li><strong>15%</strong> are I/O board fuse failures — fuse F2 (3A slow-blow) on Classic Control boards.</li>
+                <li>Average HAAS 28HM-NM4 CRT lifespan: <strong>12-15 years</strong> before first failure.</li>
+            </ul>
+
+            <h2>6. Frequently Asked Questions</h2>
+
+            <div class="box-mb-lg">
+                <strong>Q: My HAAS has a 9-pin round connector, not a D-Sub — will it fit?</strong><br>
+                A: Early HAAS Classic Control machines (pre-1995) used a round 9-pin Amphenol connector. We have adapter cables available — email info@cncdisplay.com with a photo for same-day confirmation.
+            </div>
+
+
+
+
+
+
+
+            <div class="m-15y">
+
+
+
+
+
+
+
+                <div class="box-mb-lg">
+
+
+
+
+
+
+
+                    <strong>Q: Will this work with my HAAS VF-2 from 1998?</strong><br>
+
+
+
+
+
+
+
+                    A: Yes. All HAAS VF-1 through VF-6 machines with Classic Control (early 1990s through ~2008) use the same 9-pin monochrome CRT interface. The upgrade is compatible regardless of the machine's age.
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="box-mb-lg">
+
+
+
+
+
+
+
+                    <strong>Q: Do I need to return my old CRT (core exchange)?</strong><br>
+
+
+
+
+
+
+
+                    A: No. This is an outright purchase. You keep your old CRT — no core charge, no return shipping, no deposit.
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="box-mb-lg">
+
+
+
+
+
+
+
+                    <strong>Q: What about the amber/green color? Can I keep it?</strong><br>
+
+
+
+
+
+
+
+                    A: The LCD replacement displays in crisp monochrome (white/black). If you prefer the amber tint for night shift operation, the OSD menu allows you to adjust color temperature to a warm tone.
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="box-mb-lg">
+
+
+
+
+
+
+
+                    <strong>Q: How long does international shipping take?</strong><br>
+
+
+
+
+
+
+
+                    A: We ship from Shenzhen, China by express courier. Delivery to the US and Europe takes 3-7 business days. .
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="cta-gradient">
+
+
+
+
+
+
+
+                <h2 class="text-white-mb">Ready to upgrade your HAAS VF display?</h2>
+
+
+
+
+
+
+
+                <p class="op-mb15"> - In Stock - 2-Year Warranty<br>Reply within 24 hours</p>
+
+
+
+
+
+
+
+                <a href="/quote.html" class="btn-outline-grad">Request Quote &rarr;</a>
+
+
+
+
+
+
+
+                <p class="fs-sm-mt-op">info@cncdisplay.com | +86-13686889647 | <a href="https://wa.me/8613686889647" class="text-white">WhatsApp</a></p>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <section class="faq-section">
+<h2>Frequently Asked Questions</h2>
+<div class="faq-item">
+<div class="faq-q">Q: Which HAAS machines use the 28HM-NM4 CRT monitor?</div>
+<div class="faq-a">A: The HAAS 28HM-NM4 12-inch monochrome CRT is used on VF-1, VF-2, VF-3, VF-4, and VF-6 vertical machining centers with HAAS Classic Control systems. Also known by alternate part numbers 93-5220C and 93-5220.</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q: Is the HAAS LCD upgrade plug-and-play?</div>
+<div class="faq-a">A: Yes. Our 12.1-inch industrial LCD replacement uses the original 9-pin D-Sub connector and DC 12V power from the HAAS controller. No wiring modification, no CNC parameter changes, no housing modification needed. Installation takes 10-15 minutes.</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q: What is the price of the HAAS VF series LCD upgrade?</div>
+<div class="faq-a">A: The HAAS VF series CRT-to-LCD upgrade kit is $380 USD. This is an outright sale - no core exchange required. Includes 2-year warranty and .</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q: How long does a HAAS CRT monitor typically last?</div>
+<div class="faq-a">A: HAAS CRT monitors typically last 10,000-15,000 operating hours before experiencing significant degradation. Common failure modes include flyback transformer failure, high-voltage arcing, phosphor burn-in, and contrast loss. Our LCD replacement lasts 50,000+ hours.</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q: Will the LCD replacement work with HAAS NGC controls?</div>
+<div class="faq-a">A: Our LCD upgrade is designed primarily for HAAS Classic Control systems (VF-1 through VF-6, pre-2008). For HAAS NGC (Next Generation Control) systems with 15-inch displays, please contact us for compatibility verification.</div>
+</div>
+</section>
+</article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<h2>Haas-Specific Notes</h2>
+<p>Haas CRT monitors use a 9-pin connector (not the 20-pin Honda found on Japanese CNC brands). Our Haas replacement modules include the correct 9-pin cable for plug-and-play installation.</p>
+<p>The CRT assembly in Haas machines is typically mounted in a swing-arm enclosure. Remove 4 screws, swap the display module, and reassemble. Total time: 10-15 minutes.</p>
+
+<h2>Installation</h2>
+<ol><li>Power off the Haas machine (main breaker)</li><li>Remove the CRT enclosure cover (4 screws)</li><li>Disconnect the 9-pin cable and power connector</li><li>Mount the LCD module using original bracket</li><li>Connect cables and power on</li></ol>
+
+<h2>Affected HAAS Models</h2>
+<table class="spec-table">
+<thead><tr><th class="cell-p10">CRT Part #</th><th class="cell-p10">HAAS Machine</th><th class="cell-p10">Display Type</th><th class="cell-p10">Connector</th><th class="cell-p10">Kongto LCD</th></tr></thead>
+<tbody>
+<tr><td class="cell-ddd">28HM-NM4 (Hitachi)</td><td class="cell-ddd">VF-1, VF-2, VF-3, SL-10, SL-20</td><td class="cell-ddd">9-inch monochrome CRT (amber or green)</td><td class="cell-ddd">9-pin D-sub</td><td class="cell-ddd"><a href="/products/haas-28hm-nm4-lcd-upgrade.html">$380</a></td></tr>
+<tr><td class="cell-ddd">93-5220C (HAAS OEM)</td><td class="cell-ddd">VF-4, VF-5, VF-6, HS-1, HS-2</td><td class="cell-ddd">9-inch monochrome CRT (amber)</td><td class="cell-ddd">9-pin D-sub</td><td class="cell-ddd"><a href="/products/haas-9-pin-monochrome-lcd-upgrade.html">$380</a></td></tr>
+<tr><td class="cell-ddd">12-inch CRT variant</td><td class="cell-ddd">VF-7, VF-8, large-frame machines</td><td class="cell-ddd">12-inch monochrome CRT (white phosphor)</td><td class="cell-ddd">9-pin D-sub</td><td class="cell-ddd"><a href="/products/haas-28hm-nm4-lcd-upgrade.html">$380</a></td></tr>
+</tbody>
+</table>
+
+<h2>Symptom Diagnosis Table</h2>
+<table class="spec-table">
+<thead><tr><th class="cell-p10">Symptom</th><th class="cell-p10">Likely Cause</th><th class="cell-p10">CRT Repair Cost</th><th class="cell-p10">Best Fix</th></tr></thead>
+<tbody>
+<tr><td class="cell-ddd">No display, no power LED (if equipped)</td><td class="cell-ddd">HAAS I/O board fuse F2 blown or 9-pin cable cut</td><td class="cell-ddd">$5-20 (fuse + inspection)</td><td class="cell-ddd">LCD upgrade: $299</td></tr>
+<tr><td class="cell-ddd">No display, fan running, control works</td><td class="cell-ddd">CRT power board failure — capacitors, regulator IC</td><td class="cell-ddd">$40-80 cap kit replacement</td><td class="cell-ddd">LCD upgrade: $299</td></tr>
+<tr><td class="cell-ddd">Dim/faded display, barely readable</td><td class="cell-ddd">CRT tube aging — phosphor degradation after 15,000+ hours</td><td class="cell-ddd">Not repairable</td><td class="cell-ddd">LCD upgrade: $299</td></tr>
+<tr><td class="cell-ddd">Intermittent display — flickers on/off</td><td class="cell-ddd">Loose 9-pin connector or cold solder joint on CRT neckboard</td><td class="cell-ddd">$20-40 reseat/resolder</td><td class="cell-ddd">LCD upgrade: $299</td></tr>
+<tr><td class="cell-ddd">Narrow vertical line (screen collapsed)</td><td class="cell-ddd">Vertical deflection IC failure on CRT yoke board</td><td class="cell-ddd">$40-80 IC replacement</td><td class="cell-ddd">LCD upgrade: $299</td></tr>
+<tr><td class="cell-ddd">Display works when cold, fails when warm</td><td class="cell-ddd">Thermal component failure — capacitor or IC drifts with temperature</td><td class="cell-ddd">$30-70 (hard to diagnose)</td><td class="cell-ddd">LCD upgrade: $299</td></tr>
+</tbody>
+</table>
+
+<h2>CRT Repair vs LCD Upgrade</h2>
+<table class="spec-table">
+<thead><tr><th class="cell-p10">Factor</th><th class="cell-p10">CRT Repair (28HM-NM4)</th><th class="cell-p10">Kongto LCD Upgrade</th></tr></thead>
+<tbody>
+<tr><td class="cell-ddd">One-time cost</td><td class="cell-ddd">$380-200 (potentially multiple cycles)</td><td class="cell-ddd">$380-349 <strong>all-in</strong></td></tr>
+<tr><td class="cell-ddd">Downtime</td><td class="cell-ddd">1-5 days (diagnosis + parts sourcing + repair)</td><td class="cell-ddd">30 minutes (DIY swap)</td></tr>
+<tr><td class="cell-ddd">Post-repair lifespan</td><td class="cell-ddd">6-18 months (next component ages out)</td><td class="cell-ddd">8-10 years (50,000 hr TFT panel)</td></tr>
+<tr><td class="cell-ddd">Machine downtime cost</td><td class="cell-ddd">$500-2000/day depending on shop rate</td><td class="cell-ddd">Zero — swap during lunch break</td></tr>
+<tr><td class="cell-ddd">Warranty</td><td class="cell-ddd">None on used/salvaged parts</td><td class="cell-ddd"><strong>2-Year Warranty</strong> + lifetime support</td></tr>
+</tbody>
+</table>
+
+        <div class="related-products tip-box">
+
+
+
+
+
+
+
+            <p class="tip-box-title">&#x1f4da; Related Resources</p>
+
+
+
+
+
+
+
+            <ul class="list-flush">
+
+
+
+
+
+
+
+                <li><a href="/brands/HAAS.html">All HAAS Display Solutions</a> — Complete product range</li>
+
+
+
+
+
+
+
+                <li><a href="/compatibility-matrix.html">CNC CRT to LCD Compatibility Matrix</a> — Find your model</li>
+
+
+
+
+
+
+
+                <li><a href="/posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html">FANUC CRT to LCD Complete Guide</a></li>
+
+
+
+
+
+
+
+                <li><a href="/quote.html">Get a Quote</a> — Reply within 24 hours</li>
+
+
+
+
+
+
+
+            </ul>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="related-articles box-blue-lg">
+
+
+
+
+
+
+
+        <h3 class="text-indigo-mt0">Related Articles</h3>
+
+
+
+
+
+
+
+        <ul class="mb-zero">
+
+
+
+
+
+
+
+            <li><a href="/posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html">FANUC CRT to LCD Upgrade Guide — Step by Step</a></li>
+
+
+
+
+
+
+
+            <li><a href="/posts/article_20260508_Haas_CRT_LCD.html">Case Study: CRT to LCD Upgrade for Haas CNC Machine Tools</a></li>
+
+
+
+
+
+
+
+            <li><a href="/posts/article_20260615_Mitsubishi_M70_M700_LCD_Upgrade_Guide.html">Mitsubishi M70 & M700 Display Upgrade</a></li>
+
+
+
+
+
+
+
+            <li><a href="/posts/Video_Signal_Converter_Buying_Guide.html">Video Signal Converter Selection Guide</a></li>
+
+
+
+
+
+
+
+        </ul>
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+        <section>
+            <h2>Available Haas LCD Replacement Products</h2>
+            <p>All Haas display models we cover — click for specs, pricing, and ordering.</p>
+            <table>
+            <thead><tr><td><a href="/products/haas-9-pin-monochrome-lcd-upgrade.html"><strong>9-Pin Monochrome</strong></a></td><td>8" TFT $380 - VF Series LCD Replacement</td></tr>
+            <tr><th>Model</th><th>Description</th></tr></thead>
+            <tbody><tr><td><a href="/products/haas-28hm-nm4-lcd-upgrade.html"><strong>28HM-NM4</strong></a></td><td>10.4" TFT $380</td></tr>
+            <tr><td><a href="/products/haas-28hm-nm4-lcd-upgrade.html"><strong>12-Inch 9-Pin</strong></a></td><td>10.4" TFT $380 - VF Series</td></tr>
+
+            </tbody>
+            </table>
+        </section>
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="footer-logo">Kongto Technology 江图科技</span>
+                <p>Industrial Video Display Solutions — CNC CRT-to-LCD Retrofit, Video Signal Converters, Custom Industrial Displays</p>
+            </div>
+            <div class="footer-links">
+                <a href="/posts/">📄 Articles</a>
+                <a href="/brands/FANUC.html">FANUC</a>
+                <a href="/brands/Mitsubishi.html">Mitsubishi</a>
+                <a href="/brands/Siemens.html">Siemens</a>
+                <a href="/docs/">Downloads</a>
+                <a href="/about.html">About Us</a>
+            </div>
+            <p class="footer-copy">© 2013-2026 Kongto Technology | Shenzhen, Guangdong, China | +86-13686889647 | info@cncdisplay.com</p>
+            <p class="original-statement footer-micro">All content on this site is original, including text, images, technical specifications, and solutions. Protected under copyright law. Unauthorized reproduction or copying prohibited. Written by szkongto01.</p>
+        </div>
+    
+            <div class="footer-links">
+                <a href="/glossary.html">Glossary</a>
+                <a href="/crt-dead-symptoms.html">CRT Symptoms</a>
+                <a href="/comparison-tool.html">Compare</a>
+                <a href="/comparison-kongto-vs-competitors.html">Kongto vs Others</a>
+                <a href="/compatibility-matrix.html">Compatibility</a>
+                <a href="/privacy.html">Privacy</a>
+                <a href="/terms.html">Terms</a>
+                <a href="/sitemap.xml">Sitemap</a>
+            </div>
+    </footer>
+
+
+
+
+
+
+
+</body>
+
+
+
+
+
+
+
+</html>

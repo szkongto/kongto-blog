@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a61l-0001-0093-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0093-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0093 9-inch CRT to LCD replacement panel - front view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0093-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0093 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0093-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0093 9-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0093-lcd-upgrade_label_3.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0093 9-inch product label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0093-lcd-upgrade_crt_4.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0093 9-inch original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mitsubishi-mdt962b-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt962b-lcd-upgrade_lcd_front_0.webp</image:loc>
+      <image:title>LCD front view — crisp 800x600 TFT display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt962b-lcd-upgrade_lcd_back_1.webp</image:loc>
+      <image:title>LCD back — connector interface and mounting</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt962b-lcd-upgrade_effect_2.webp</image:loc>
+      <image:title>LCD replacement effect — before vs after comparison</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt962b-lcd-upgrade_label_3.jpg</image:loc>
+      <image:title>CRT to LCD wiring diagram — connector pinout</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt962b-lcd-upgrade_crt_4.webp</image:loc>
+      <image:title>Original Mitsubishi CRT monitor — worn out display</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/siemens-6fc3988-7fa20-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-6fc3988-7fa20-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>SIEMENS 6FC3988-7FA20 9-inch CRT to LCD replacement panel - front view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-6fc3988-7fa20-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>SIEMENS 6FC3988-7FA20 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-6fc3988-7fa20-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>SIEMENS 6FC3988-7FA20 9-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-6fc3988-7fa20-lcd-upgrade_label_3.jpg</image:loc>
+      <image:title>SIEMENS 6FC3988-7FA20 9-inch CRT product label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-6fc3988-7fa20-lcd-upgrade_crt_4.jpg</image:loc>
+      <image:title>SIEMENS 6FC3988-7FA20 9-inch CRT original CRT monitor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-6fc3988-7fa20-lcd-upgrade_connector_5.jpg</image:loc>
+      <image:title>SIEMENS 6FC3988-7FA20 9-inch CRT to LCD replacement connector</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a61l-0001-0093-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/A6100010093_install_effect_2.webp</image:loc>
+      <image:title>FANUC A61L-0001-0093 LCD升级模块安装效果图</image:title>
+    </image:image>
+  </url>
+
+</urlset>

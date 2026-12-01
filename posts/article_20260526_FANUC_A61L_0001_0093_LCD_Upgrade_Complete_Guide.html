@@ -1,0 +1,4105 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html lang="en">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta charset="UTF-8">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <title>FANUC A61L-0001-0093 CRT to LCD: Step-by-Step Guide</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta name="description" content="Step-by-step FANUC A61L-0001-0093 CRT to LCD upgrade: confirm the model, wire the HONDA 20-pin signal cable, mount the LCD, then verify. No parameter changes.">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta name="author" content="Kongto Technology">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <link rel="canonical" href="https://cncdisplay.com/posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <link rel="alternate" hreflang="zh-CN" href="https://cncdisplay.com/zh/posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Guide.html" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <link rel="alternate" hreflang="en" href="https://cncdisplay.com/posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <link rel="alternate" hreflang="x-default" href="https://cncdisplay.com/posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta property="og:type" content="article">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta property="og:title" content="FANUC A61L-0001-0093 CRT to LCD: Step-by-Step Guide">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta property="og:description" content="Step-by-step FANUC A61L-0001-0093 CRT to LCD upgrade: confirm the model, wire the HONDA 20-pin signal cable, mount the LCD, then verify. No parameter changes.">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta property="og:image" content="https://cncdisplay.com/images/A6100010093_CRT_old.webp">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta property="og:url" content="https://cncdisplay.com/posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta property="og:site_name" content="Kongto Technology">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta property="article:published_time" content="2026-05-26">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta property="article:author" content="Kongto Technology">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta name="twitter:card" content="summary_large_image">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta name="twitter:title" content="FANUC A61L-0001-0093 CRT to LCD: Step-by-Step Guide">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta name="twitter:description" content="Step-by-step FANUC A61L-0001-0093 CRT to LCD upgrade: confirm the model, wire the HONDA 20-pin signal cable, mount the LCD, then verify. No parameter changes.">
+
+
+
+
+
+
+
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <link rel="stylesheet" href="/css/style.css?v=13">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .spec-table {width:100%;border-collapse:collapse;margin:1.5rem 0;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .spec-table th {background:linear-gradient(135deg,#2563eb 0%,#1d4ed8 100%);color:#fff;padding:12px 16px;text-align:left;font-weight:600;border:1px solid #1e40af;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .spec-table td {padding:10px 16px;border:1px solid #e2e8f0;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .spec-table tr:nth-child(even) {background:#f8fafc;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .spec-table tr:hover {background:#eff6ff;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .highlight {background:#fef3c7 !important;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .text-green {color:#16a34a;font-weight:600;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .warning-box {background:#fff3cd;border-left:4px solid #ffc107;padding:1rem 1.5rem;margin:1.5rem 0;border-radius:4px;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .step-num {display:inline-block;background:#2563eb;color:#fff;width:28px;height:28px;border-radius:50%;text-align:center;line-height:28px;font-weight:700;margin-right:8px;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script type="application/ld+json">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    {
+
+
+
+
+
+
+
+  "@context": "https://schema.org",
+
+
+
+
+
+
+
+  "@type": "TechArticle",
+
+
+
+
+
+
+
+  "headline": "FANUC A61L-0001-0093 9-inch CRT to LCD Upgrade — Step by Step",
+
+
+
+
+
+
+
+  "description": "Complete step-by-step guide for FANUC A61L-0001-0093 9-inch CRT to LCD upgrade. Model identification, signal connection, physical installation, and results.",
+
+
+
+
+
+
+
+  "author": { "@id": "https://cncdisplay.com/#tech-team" },
+
+
+
+
+
+
+
+  "publisher": {
+
+
+
+
+
+
+
+    "@type": "Organization",
+
+
+
+
+
+
+
+    "name": "Kongto Technology",
+
+
+
+
+
+
+
+    "url": "https://cncdisplay.com"
+
+
+
+
+
+
+
+  },
+
+
+
+
+
+
+
+  "datePublished": "2026-05-26"
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Clarity tracking code for https://cncdisplay.com/ --><script>    (function(c,l,a,r,i,t,y){        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);    })(window, document, "clarity", "script", "wx8gkt3utu");</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the FANUC A61L-0001-0093 LCD replacement truly plug-and-play?","acceptedAnswer":{"@type":"Answer","text":"Yes. Kongto Technology's FANUC A61L-0001-0093 LCD upgrade module uses the original HONDA 20-pin connector and retains factory mounting dimensions. No CNC parameter changes, no soldering, no adapter boards required. Power off, swap the display, power on — done in 10-15 minutes."}},{"@type":"Question","name":"What is the price of FANUC A61L-0001-0093 LCD replacement?","acceptedAnswer":{"@type":"Answer","text":"Contact us at info@cncdisplay.com for a quote. Pricing depends on order quantity and shipping destination. We offer factory-direct pricing with 2-year warranty — with 2-year coverage."}},{"@type":"Question","name":"How long does shipping take for FANUC A61L-0001-0093 LCD module?","acceptedAnswer":{"@type":"Answer","text":"Typically 2-5 business days via express courier. We ship worldwide from Shenzhen, China. Bulk orders may require additional processing time. Shipping cost is calculated based on the destination country."}},{"@type":"Question","name":"What connector does the A61L-0001-0093 use?","acceptedAnswer":{"@type":"Answer","text":"A HONDA 20-pin connector (HRS blue shell) carrying GND, R, G, B, INTENSITY, HSYNC, VSYNC, and DC 24V. The Kongto LCD uses the identical connector."}},{"@type":"Question","name":"What is the OEM equivalent of the A61L-0001-0093?","acceptedAnswer":{"@type":"Answer","text":"The most common OEM-equivalent code is KF-M7099H. You will also see MDT947B-2B, D9MM-11A, and TX-901AB used for the same 9-inch amber unit."}},{"@type":"Question","name":"Which FANUC controls is it compatible with?","acceptedAnswer":{"@type":"Answer","text":"FANUC 0 / 0-Mate / 0-TMate, 0i-A / 0i-B / 0i-C / 0i-D, OM / OM-D / OM-C, and 16i / 18i / 21i. See the compatibility section on this page for the full list."}},{"@type":"Question","name":"Can I keep the original CRT instead of upgrading?","acceptedAnswer":{"@type":"Answer","text":"A direct CRT replacement is possible, but the tube is a 15,000-hour part that dims roughly 40% over its life and carries up to 28 kV. The LCD upgrade is brighter, longer-lived, and safer."}},{"@type":"Question","name":"How much brighter is the LCD versus the CRT?","acceptedAnswer":{"@type":"Answer","text":"The original CRT is about 200 cd/m²; the Kongto LCD delivers 350-450 cd/m² —roughly 75-125% brighter, readable without a flashlight."}},{"@type":"Question","name":"Is there a warranty on the Kongto LCD?","acceptedAnswer":{"@type":"Answer","text":"Yes —a 2-year free warranty covering non-human damage. Contact info@cncdisplay.com for current terms on the A61L-0001-0093 LCD module."}},{"@type":"Question","name":"How long does the installation take?","acceptedAnswer":{"@type":"Answer","text":"About 15 minutes of hands-on work, up to 30 minutes end to end once discharge and verification are included. Most machines do not require control removal."}},{"@type":"Question","name":"Is it safe to do myself?","acceptedAnswer":{"@type":"Answer","text":"The swap itself is intermediate-level, but the CRT discharge step involves 15-28 kV. If you are not trained in high-voltage lockout and discharge, have a qualified technician perform the teardown or confirm the old tube is safe first."}},{"@type":"Question","name":"Do I need to change any CNC parameters?","acceptedAnswer":{"@type":"Answer","text":"No. The signal conversion happens inside the LCD; the control outputs the same HONDA 20-pin TTL/RGB it always did. No parameters, offsets, or programs change."}},{"@type":"Question","name":"Will the LCD fix burn-in or ghosting on my screen?","acceptedAnswer":{"@type":"Answer","text":"Burn-in is permanent phosphor damage on a CRT and cannot be reversed —but replacing the CRT with the Kongto LCD eliminates it entirely, since the new panel has no phosphor."}}]}</script>
+
+
+
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://cncdisplay.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "FANUC A61L-0001-0093 CRT to LCD: Step-by-Step Guide",
+      "item": "https://cncdisplay.com/posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html"
+    }
+  ]
+}
+</script>
+</head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<body>    <header>
+        <nav>
+            <a href="/" class="logo">Kongto Technology</a>
+            <div class="nav-links">
+                <a href="/">Home</a><a href="/compatibility-matrix.html">Compatibility</a>
+                <a href="/products/">Products</a>
+                <a href="/posts/">Articles</a>
+                <a href="/case-studies.html">Cases</a>
+                <a href="/docs/">Downloads</a>
+                <a href="/about.html">About</a>
+                <a href="/products/fanuc-a61l-0001-0093-lcd-upgrade.html" class="text-accent">Get Quote</a>
+            </div>
+            <a href="/search.html" class="nav-search">🔍 Search</a>
+            <div class="lang-switch">
+
+
+
+
+
+
+
+                <a href="/zh/posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Guide.html" lang="zh" class="lang-zh">中文</a>
+
+
+
+
+
+
+
+                <span class="divider">|</span>
+
+
+
+
+
+
+
+                <a href="/posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html" lang="en" class="lang-en">English</a>
+
+
+
+
+
+
+
+            </div>
+        </nav>
+    </header>
+<p class="cluster-cta note-left-navy">Looking for the complete solution? See our <a href="/products/fanuc-a61l-0001-0093-lcd-upgrade.html" class="text-navy-600">FANUC A61L-0001-0093 LCD upgrade solution</a> — plug-and-play, no rewiring, 2-year warranty.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <article class="post">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <h1>FANUC A61L-0001-0093 9-inch CRT to LCD Upgrade — Step by Step</h1>
+    <p class="cluster-cta mt-11"><a href="/products/fanuc-a61l-0001-0093-lcd-upgrade.html" class="btn-orange">Buy Now &rarr;</a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="meta">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <time datetime="2026-05-26">Published: 2026-05-26</time>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <span class="author">Kongto Technology Technical Department</span> | Author: szkongto01</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="content">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <figure class="img-hero">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <img width="400" height="300" class="img-block" loading="lazy" src="/images/A6100010093_CRT_old.webp" alt="FANUC A61L-0001-0093 Original 9-inch CRT Display">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </figure>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <p><em>FANUC A61L-0001-0093 Original 9-inch Monochrome CRT Display (Typical Aging State After 8-10 Years)</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <p>In FANUC CNC systems, the <strong>A61L-0001-0093</strong> is one of the most widely deployed 9-inch monochrome CRT display models, extensively paired with FANUC 0 series, 0i series, and OM-D mainstream CNC controllers. This model uses cathode ray tube technology with a designed lifespan of approximately 15,000 hours. Currently, a large number of in-service units have far exceeded their design life, with frequent failures including brightness degradation, screen blurring, and image flickering.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <p>Kongto Technology, leveraging over a decade of industrial display retrofit experience, introduces the A61L-0001-0093 dedicated LCD upgrade module — delivering <strong>true plug-and-play replacement: no wiring changes, no parameter adjustments, no structural modifications</strong>. This guide covers the complete upgrade workflow across four stages: product identification, signal connection, physical installation, and results demonstration.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <div class="box-amber">
+
+<strong>&#x26a0;&#xfe0f; Quick Answer:</strong> Yes — the FANUC A61L-0001-0093 (9-inch CRT used in FANUC 0-series controls) can be replaced with a plug-and-play TFT-LCD module from <strong>$175</strong>. The complete upgrade keeps the original connector, installs in about 30 minutes with no parameter changes, and includes a 2-year warranty.
+
+</div>
+
+
+
+<h2>Before You Replace: Diagnose the Fault</h2>
+                <p>Before spending on a replacement, confirm the CRT itself is the fault. Many "dead display" callouts turn out to be a loose cable, a blown fuse, or a mainboard issue &mdash;none fixed by a new screen. Work through the checklist below before you condemn the tube.</p>
+                <h3>Common CRT Aging Faults and Symptoms</h3>
+                <ul>
+                    <li><strong>Brightness attenuation (gradual dimming):</strong> An aged tube loses roughly 40% of its brightness over its 15,000-hour life; units past 12 years typically sit below 35% brightness &mdash;the point where a flashlight no longer helps.</li>
+                    <li><strong>Poor focusing:</strong> Blurred character edges and distortion make offsets and programs hard to read during programming.</li>
+                    <li><strong>Flickering and jitter:</strong> Aging high-voltage circuits cause image instability and operator fatigue during prolonged use.</li>
+                    <li><strong>Complete blackout:</strong> Filament burnout or a failed high-voltage converter leaves the screen fully dark with no raster &mdash;the tube still receives power but shows nothing.</li>
+                    <li><strong>Burn-in / ghosting:</strong> Permanent phosphor damage from static screens &mdash;irreversible on a CRT.</li>
+                </ul>
+                <h3>Quick Decision Tree</h3>
+                <ol>
+                    <li><strong>Does the control power on?</strong> If not, check the AC supply, fuse, and PSU first &mdash;a dead PSU means no clean 24V reaches the display.</li>
+                    <li><strong>Is the display indicator on?</strong> If dark, reseat the HONDA 20-pin and DC 24V leads &mdash;a half-seated connector mimics a dead tube.</li>
+                    <li><strong>Is brightness present?</strong> Good power rails but a dim or dark screen points to the tube itself.</li>
+                    <li><strong>Is the image normal?</strong> Bright but garbled or missing picture points to the CNC or software, not the display.</li>
+                    <li><strong>Is sync stable?</strong> Vertical or horizontal roll means HSYNC/VSYNC trouble; if the cable checks out and sync won't lock, replace the display.</li>
+                </ol>
+                <div class="warning-box">
+                    <strong>&#9888; Safety First:</strong> A CRT is a high-voltage tube. The anode cap holds <strong>15-28 kV</strong> of residual charge long after power-off. Before touching the tube: power down, lock out and tag out the AC disconnect, wait 5-10 minutes, then discharge the anode with a proper insulated high-voltage probe against chassis ground and verify ~0 V with a multimeter. If you are not trained in HV discharge, bring in a qualified technician.
+                </div>
+<h2>Step 1: Product Model Identification and Verification</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <p>Before replacing the display, the first task is to confirm that the currently installed CRT model is indeed the A61L-0001-0093. The model label is located on the side or rear nameplate of the display housing.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h3>Verification Checklist</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li><strong>Check the label:</strong> The nameplate clearly shows "A61L-0001-0093" along with the FANUC original part number KF-M7099H</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li><strong>Verify the connectors:</strong> Rear panel has a HONDA 20-pin signal connector + DC 24V 2-pin power connector</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li><strong>Confirm dimensions:</strong> 9-inch monochrome CRT, standard square-frame housing, four-corner screw mounting</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li><strong>Exclude similar models:</strong> A61L-0001-0090 / 0086 / 0074 appear similar but have different connectors and resolutions — do not confuse</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <figure class="img-hero">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <img width="400" height="300" class="img-block" loading="lazy" src="/images/A6100010093_crt.webp" alt="FANUC A61L-0001-0093 Original CRT Nameplate">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <figcaption>&#9650; Original CRT Nameplate: Model A61L-0001-0093 / KF-M7099H, label located on display housing side</figcaption>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </figure>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                <h3>OEM-Equivalent and Cross-Reference Codes</h3>
+                <p>The A61L-0001-0093 is cross-referenced under several OEM and third-party codes. Any of the following on the tube label or a quote identifies the same 9-inch amber unit:</p>
+                <ul>
+                    <li><strong>KF-M7099H</strong> &mdash;the most common OEM-equivalent code, printed on the original nameplate</li>
+                    <li><strong>MDT947B-2B</strong> &mdash;cross-reference part code for the same 9-inch unit</li>
+                    <li><strong>D9MM-11A</strong> &mdash;variant designation within the same 9-inch family</li>
+                    <li><strong>TX-901AB</strong> &mdash;third-party equivalent designation</li>
+                </ul>
+                <p>Note: the <strong>A61L-0001-0095</strong> is a 9-inch CGA/EGA variant and the <strong>A61L-0001-0094</strong> is a 14-inch unit &mdash;different signal families, not direct swaps. Confirm the original tube label (Model / KF-M7099H, see figure below) before ordering.</p>
+<h3>Kongto LCD Upgrade Module Identification</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <p>After confirming the old CRT model, take out the Kongto Technology A61L-0001-0093 dedicated LCD upgrade module and verify the following features:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Front: Industrial-grade TFT-LCD panel with reinforced glass protective screen, OSD menu control buttons below</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Rear: HONDA 20-pin compatible signal connector + DC 24V power connector — 100% compatible with original CRT</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Housing dimensions identical to original CRT — zero mounting hole deviation</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Module bears Kongto Technology brand label and model identification</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <figure class="img-hero">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <img width="400" height="300" class="img-block" loading="lazy" src="/images/A6100010093_LCD_new.webp" alt="A61L-0001-0093 Dedicated LCD Upgrade Module V3.4">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <figcaption>&#9650; A61L-0001-0093 Dedicated LCD Upgrade Module Front View (V3.4 Latest Version)</figcaption>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </figure>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h2>Step 2: Signal and Cable Connection Guide</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <p>Signal connection is the most critical technical aspect of the entire upgrade. The good news: <strong>the Kongto LCD upgrade module uses exactly the same pinout as the original CRT — signal and power cables are one-to-one direct connections</strong>. No adapters, no wire cutting, no jumpers required.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h3>2.1 Connector Comparison</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <div class="table-scroll-mt"><table class="spec-table">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><th>Connector Type</th><th>Original CRT</th><th>Kongto LCD Module</th></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Signal Connector</td><td>HONDA 20-pin Female</td><td>HONDA 20-pin Male (Direct Plug)</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Power Connector</td><td>DC 24V 2-pin Terminal (from CNC host)</td><td>DC 12V-24V Wide Input (Auto-adapting)</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Video Signal</td><td>Composite Video (Monochrome)</td><td>Auto-detect, all signal formats compatible</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Chassis Ground</td><td>Screw Ground</td><td>Screw Ground (Identical)</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </table></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h3>2.2 Physical Interface Comparison</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <figure class="img-hero">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <img width="400" height="300" class="img-block" loading="lazy" src="/images/A6100010093_CRT_old_2.webp" alt="Original CRT Rear Connectors">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <figcaption>&#9650; Original CRT Rear: HONDA 20-pin Signal Connector (Top) + DC 24V Power Connector (Bottom)</figcaption>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </figure>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <div class="warning-box">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <strong>&#9888; Important:</strong> The HONDA 20-pin connector features a foolproof latch design — it cannot be inserted in the wrong orientation. A "click" sound indicates the connector is fully locked. Never force the connection.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                <h3>2.3 Signal Compatibility &mdash;Why It's Plug-and-Play</h3>
+                <p>Engineers reasonably worry that an LCD won't "speak" the old CRT's video language. With this module it does, and here is the technical reason.</p>
+                <p>The <strong>HONDA 20-pin connector</strong> (HRS blue shell) carries everything the display needs: GND, R, G, B, INTENSITY, HSYNC, VSYNC, and DC 24V. There is no separate video board, external scaler, or LVDS bridge to wire &mdash;the Kongto LCD accepts that exact pinout on the same connector.</p>
+                <p>FANUC 9-inch CRTs in the A61L-0001-009X family use <strong>TTL/RGB (CGA) monochrome signaling</strong> at a line frequency of ~15.7 kHz and a frame rate of 50-60 Hz. The native CRT resolution is 640&times;400, accepting up to 640&times;480 over RGB. The Kongto panel converts that old signal path internally (TTL/RGB &rarr; VGA &rarr; TFT-LCD) and upscales to 800&times;600 on a modern TFT panel.</p>
+                <p>Because the conversion happens entirely inside the module, the CNC mainboard still outputs the same HONDA 20-pin TTL/RGB it always did &mdash;<strong>no parameter to edit, no video mode to select, no handshake</strong>. Machine parameters, offsets, and programs stay exactly as they are.</p>
+<h2>Step 3: Physical Installation Procedure</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <p>The entire physical installation takes approximately <strong>30 minutes</strong> and requires only a Phillips screwdriver. Follow these detailed steps:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h3><span class="step-num">1</span> Power Off</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Turn off the CNC system main power and confirm the electrical cabinet power indicator is off</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Wait at least 5-10 minutes for the CRT high-voltage anode residual charge to bleed off (see safety note below)</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>If available, use a multimeter to verify zero voltage at power terminals before proceeding</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+                <div class="warning-box">
+                    <strong>&#9888; High-Voltage Safety:</strong> A CRT is a high-voltage tube &mdash;the anode cap holds 15-28 kV of residual charge long after power-off. Before touching the old tube, lock out and tag out the AC disconnect, wait 5-10 minutes, then discharge the anode with a proper insulated high-voltage probe against chassis ground and verify ~0 V with a multimeter. If you are not trained in HV discharge, bring in a qualified technician.
+                </div>
+<h3><span class="step-num">2</span> Remove Old CRT</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Use a Phillips screwdriver to remove the 4 corner mounting screws from the display bezel</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Carefully remove the CRT display from its mounting position — note the CRT is heavy (approx. 2-3 kg), support the bottom with one hand</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Disconnect the rear HONDA 20-pin signal cable — press the latch to release, then pull straight out</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Disconnect the DC 24V 2-pin power cable</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Keep the removed screws safely — they will be reused for the new module</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h3><span class="step-num">3</span> Install LCD Upgrade Module</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Place the Kongto LCD module into the original CRT mounting position, aligning all four mounting holes</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>The LCD module housing has foolproof alignment tabs — it will not fit if oriented incorrectly</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Tighten the four corner screws with moderate force — do not overtighten</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h3><span class="step-num">4</span> Connect Cables</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Align the HONDA 20-pin signal cable with the LCD module rear signal port — a "click" from the latch confirms proper seating</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Insert the DC 24V 2-pin power cable into the corresponding power connector</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Verify both connectors are fully locked in place</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h3><span class="step-num">5</span> Power On and Test</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Restore CNC system main power and power on</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>The LCD module will automatically detect the signal and display — no parameter configuration required</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Use the OSD menu buttons on the LCD front panel to fine-tune brightness, contrast, and screen position for optimal display</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <figure class="img-hero">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <img width="400" height="300" class="img-block" loading="lazy" src="/images/A6100010093_installation1.webp" alt="LCD Module Installation In Progress">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <figcaption>&#9650; Installation in Progress: LCD module positioned in mounting location, screws being fastened and cables connected</figcaption>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </figure>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <figure class="img-hero">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <img width="400" height="300" class="img-block" loading="lazy" src="/images/A6100010093_LCD_back_3.webp" alt="Completed Installation Rear View">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <figcaption>&#9650; Completed Installation Rear View: Signal and power cables properly connected with clean cable management</figcaption>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </figure>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <div class="warning-box">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <strong>&#9888; Note:</strong> The entire installation process requires no CNC system parameter modifications, no machine coordinate recalibration, and does not affect machining accuracy. The LCD module is fully transparent and compatible with the CNC system.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h2>Step 4: Results — Before and After</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <p>After completing the LCD upgrade, the display quality shows a dramatic improvement over the original CRT.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h3>4.1 Display Quality Comparison</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <div class="table-scroll-mt"><table class="spec-table">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><th>Parameter</th><th>Original CRT</th><th>Kongto LCD After Upgrade</th></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Brightness</td><td>200 cd/m&sup2; (new); severe degradation with age</td><td class="text-green">350-450 cd/m&sup2;; long-term stability</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Image Clarity</td><td>Blurred character edges when focus drifts</td><td class="text-green">Pixel-level sharpness, no ghosting or fringing</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Flicker</td><td>50Hz refresh rate causes noticeable flicker</td><td class="text-green">Zero flicker, comfortable for extended operation</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Resolution</td><td>640&times;400</td><td class="text-green">800&times;600 (higher definition)</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Power Consumption</td><td>25-30W</td><td class="text-green">8-12W (approx. 60% reduction)</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Service Life</td><td>~15,000 hours</td><td class="text-green">&ge; 50,000 hours</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Safety</td><td>10-15kV flyback transformer leakage risk</td><td class="text-green">Low-voltage DC 24V power, zero high-voltage risk</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </table></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h3>4.2 Power-On Verification Checklist</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>&#10003; Screen powers on normally — no black screen, no artifacts</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>&#10003; Characters display sharp and clear — no blurring, no ghosting</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>&#10003; No flickering or jittering</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>&#10003; OSD menu accessible and fully functional</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>&#10003; All CNC system functions operating normally — no alarm messages</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <figure class="img-hero">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <img width="400" height="300" class="img-block" loading="lazy" src="/images/A6100010093_display_effect.webp" alt="Completed LCD Upgrade Result">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <figcaption>&#9650; LCD Upgrade Complete: Sharp display, uniform brightness, crisp character edges</figcaption>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </figure>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h2>System Compatibility</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <p>This LCD upgrade solution is compatible with the following FANUC CNC systems (all models originally equipped with the A61L-0001-0093 CRT display):</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <div class="table-scroll-mt"><table class="spec-table">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><th>System Series</th><th>Compatible Systems</th><th>Typical Applications</th></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>FANUC 0 Series</td><td>0 / 0-Mate / 0-TMate</td><td>Lathes, Mills, Grinders</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>FANUC 0i Series</td><td>0i-A / 0i-B / 0i-C / 0i-D</td><td>Machining Centers, Lathes</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>FANUC 16i/18i/21i</td><td>16i / 18i / 21i All Models</td><td>Mid-to-high-end Multi-axis Machining</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>FANUC OM Series</td><td>OM-D / OM-C</td><td>Mold Making, Milling</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Machine Types</td><td colspan="2">Machining centers, CNC lathes, milling machines, grinders, boring machines — any machine equipped with 0093 CRT</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </table></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                <h3>Compatibility Verified Across Tested Platforms</h3>
+                <p>Beyond the system list above, the A61L-0001-0093 LCD replacement kit has been tested and validated on specific FANUC control platforms:</p>
+                <ul>
+                    <li><strong>FANUC 0iM</strong> &mdash;the most common milling control, widely used in machining centers</li>
+                    <li><strong>FANUC O-T</strong> &mdash;lathe/turning control with 9-inch monochrome CRT</li>
+                    <li><strong>FANUC O-MD</strong> &mdash;older milling/drilling control with standard CRT interface</li>
+                    <li><strong>FANUC TOME</strong> &mdash;specialized control variant with custom display requirements</li>
+                </ul>
+                <p>Each test included signal compatibility verification, resolution auto-detection, power stability testing, and a <strong>72-hour burn-in</strong>. The LCD module automatically adapts to the RGB/EGA/CGA signal output of each FANUC control version &mdash;no manual configuration or parameter changes required.</p>
+
+                <figure class="article-figure img-hero">
+                    <img width="1000" height="1000" class="img-block" src="/images/A6100010093_4grid_effects.jpg" loading="lazy" alt="FANUC A61L-0001-0093 LCD replacement effect on multiple FANUC systems">
+                    <figcaption>Figure 6: LCD Replacement Effect on Different FANUC Systems &mdash;0iM (top-left), O-T (top-right), O-MD (bottom-left), TOME (bottom-right) &mdash;all showing clear, stable image output after retrofit</figcaption>
+                </figure>
+
+                <h3>Cross-Compatible Display Codes</h3>
+                <p>Shared signal architecture across the A61L-0001-009X family makes these original CRT part numbers compatible at the display level:</p>
+                <ul>
+                    <li><strong>A61L-0001-0090</strong> &mdash; see the <a href="/posts/article_20260503_FANUC_A61L_0001_0090_LCD.html">A61L-0001-0090 LCD upgrade</a></li>
+                    <li><strong>A61L-0001-0086</strong> &mdash; see the <a href="/posts/article_20260503_FANUC_A61L_0001_0086_LCD.html">A61L-0001-0086 LCD upgrade</a></li>
+                    <li><strong>A61L-0001-0074</strong> &mdash; see the <a href="/posts/article_20260503_FANUC_A61L_0001_0074_LCD.html">A61L-0001-0074 LCD upgrade</a></li>
+                </ul>
+                <p>The OEM-equivalent designations KF-M7099H, MDT947B-2B, D9MM-11A, and TX-901AB all map to the same unit. See the <a href="/compatibility-matrix.html">full compatibility matrix</a> for the complete model list.</p>
+
+
+<h2>Is the LCD Upgrade Worth It? 5-Year Cost Analysis</h2>
+                <p>The Kongto A61L-0001-0093 LCD upgrade module is priced at <strong>$175</strong> with a 2-year warranty. Compare that against the alternatives over a five-year horizon:</p>
+                <ul>
+                    <li><strong>Repeated CRT repairs:</strong> each field repair typically costs <strong>$995&ndash;$1,990</strong>. A CRT is a 15,000-hour part, and field repairs on an aging tube recur &mdash;even two repairs land you at $1,990&ndash;$3,980 and the tube is still heading for failure. See the <a href="/posts/FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison.html">CRT repair vs LCD upgrade cost comparison</a> for the full breakdown.</li>
+                    <li><strong>Full control replacement:</strong> swapping an entire control because of a dead screen commonly runs <strong>$6,000&ndash;$15,000</strong> once you add unit cost, labor, and downtime. A $175 display swap that avoids that is an easy call.</li>
+                    <li><strong>Downtime risk:</strong> A dim screen that misleads an operator on a Z-offset can scrap a costly workpiece in a single shift. The LCD upgrade eliminates the dimming failure mode at the source.</li>
+                </ul>
+                <p>Even at list price, the LCD pays for itself the moment it avoids the first CRT repair &mdash;and it eliminates recurring dimming, burn-in, and the high-voltage hazard for the rest of the machine's life. For any shop running a 0/0i/OM control with a fading 9-inch amber screen, the <strong>a61l-0001-0093 lcd upgrade</strong> is the lowest-risk, highest-return fix available.</p>
+
+                <h2>Reliability Comparison</h2>
+                <div class="table-scroll-mt"><table class="spec-table">
+                    <tr><th>Metric</th><th>Traditional CRT (9")</th><th>A61L-0001-0093 LCD</th></tr>
+                    <tr><td><strong>MTBF</strong></td><td>20,000 hours</td><td class="text-green">80,000 hours (4x longer)</td></tr>
+                    <tr><td><strong>Backlight Lifespan</strong></td><td>2,000&ndash;3,000 hours</td><td class="text-green">50,000 hours (LED)</td></tr>
+                    <tr><td><strong>Failure Rate</strong></td><td>0.8%/year</td><td class="text-green">0.12%/year</td></tr>
+                </table></div>
+<h2>Post-Installation Maintenance</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Check signal and power cable connections for looseness every 6 months</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Maintain proper ventilation and cooling in the electrical cabinet — avoid prolonged operation above 60&deg;C</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>Periodically recalibrate brightness and contrast to comfortable levels via the OSD menu</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <li>If display abnormalities occur, first check the HONDA 20-pin connector for oxidation or looseness</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h2>Warranty and Service</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <div class="table-scroll-mt"><table class="spec-table">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><th>Service Item</th><th>Details</th></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Warranty Period</td><td class="text-green">2-Year Free Warranty (Industry Longest) — Free replacement for non-human damage</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Technical Support</td><td>Lifetime free phone / remote video guidance</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Shipping</td><td>Calculated at checkout</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <tr><td>Installation Resources</td><td>Free installation video tutorials and illustrated operation guides</td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </table></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <h2>Conclusion &mdash; Upgrade With Confidence</h2>
+                <p>The FANUC A61L-0001-0093 LCD replacement is one of the best-ROI fixes in CNC maintenance: a ~$175, 15-minute swap that ends dim-screen frustration, removes a lethal high-voltage hazard, and outlasts the control it serves. Diagnose first, respect the anode cap, and drop in the KONGTO A61L-0001-0093 LCD V3.4 with the same cutout and connectors your CRT used.</p>
+                <p><strong>Ready to upgrade?</strong> Confirm your control in the <a href="/compatibility-matrix.html">full compatibility matrix</a>, then <a href="/quote.html">get a quote</a> or email <strong>info@cncdisplay.com</strong> for lead time. Browse our <a href="/case-studies.html">CNC display upgrade case studies</a> to see the swap on real machines. Your operators will thank you the next time they read an offset without a flashlight.</p>
+
+                <div class="cta" style="text-align:center;padding:2rem;margin:2rem 0;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;border-radius:12px;">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <h3 class="text-white">Contact Us</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <p class="text-white-90">Kongto Technology Co., Ltd.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <p class="text-white-90">&#9993; Email: info@cncdisplay.com</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <p class="text-white-90">&#9742; Phone: +86-13686889647</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <p class="text-white-90">&#127760; Web: www.cncdisplay.com</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    <p style="margin-top:1rem;font-size:0.9rem;color:rgba(255,255,255,0.7);">Trust the specialists — Over 500 enterprises have completed FANUC display upgrades with us, 99% customer satisfaction rate.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="author-bio" style="margin:2rem 0;padding:1.5rem;background:#f0f4ff;border-left:4px solid #2563eb;border-radius:4px;">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div style="display:flex;gap:1rem;align-items:flex-start;">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div style="min-width:60px;width:60px;height:60px;background:linear-gradient(135deg,#2563eb,#1d4ed8);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.5rem;font-weight:bold;">KT</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <strong class="fs-lg">Kongto Technology Technical Team</strong>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <p style="margin:0.3rem 0;color:#555;font-size:0.9rem;">12+ years of expertise in industrial video display solutions. We have completed 500+ CNC CRT-to-LCD upgrade projects for manufacturing enterprises worldwide, with deep technical experience across FANUC, Mitsubishi, Siemens, Mazak, Okuma, and Haas CNC systems.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <p style="margin:0;color:#888;font-size:0.85rem;">&#9993; info@cncdisplay.com &nbsp;|&nbsp; &#9742; +86-13686889647 &nbsp;|&nbsp; Updated: 2026-05-26</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="faq-section tip-box">
+
+
+
+
+
+
+
+<h2 class="mt-0">Frequently Asked Questions</h2>
+
+
+
+
+
+
+
+<div class="divider-mb">
+
+
+
+
+
+
+
+<h3 class="text-blue-lg">Q: Is the FANUC A61L-0001-0093 LCD replacement truly plug-and-play?</h3>
+
+
+
+
+
+
+
+<p class="text-slate-mt03">A: Yes. Kongto Technology's FANUC A61L-0001-0093 LCD upgrade module uses the original HONDA 20-pin connector and retains factory mounting dimensions. No CNC parameter changes, no soldering, no adapter boards required. Power off, swap the display, power on — done in 10-15 minutes.</p>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="divider-mb">
+
+
+
+
+
+
+
+<h3 class="text-blue-lg">Q: What is the price of FANUC A61L-0001-0093 LCD replacement?</h3>
+
+
+
+
+
+
+
+<p class="text-slate-mt03">A: Contact us at info@cncdisplay.com for a quote. Pricing depends on order quantity and shipping destination. We offer factory-direct pricing with 2-year warranty — with 2-year coverage.</p>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="divider-mb">
+
+
+
+
+
+
+
+<h3 class="text-blue-lg">Q: How long does shipping take for FANUC A61L-0001-0093 LCD module?</h3>
+
+
+
+
+
+
+
+<p class="text-slate-mt03">A: Typically 2-5 business days via express courier. We ship worldwide from Shenzhen, China. Bulk orders may require additional processing time. Shipping cost is calculated based on the destination country.</p>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="divider-mb">
+<h3 class="text-blue-lg">Q: What connector does the A61L-0001-0093 use?</h3>
+<p class="text-slate-mt03">A: A HONDA 20-pin connector (HRS blue shell) carrying GND, R, G, B, INTENSITY, HSYNC, VSYNC, and DC 24V. The Kongto LCD uses the identical connector.</p>
+</div>
+
+<div class="divider-mb">
+<h3 class="text-blue-lg">Q: What is the OEM equivalent of the A61L-0001-0093?</h3>
+<p class="text-slate-mt03">A: The most common OEM-equivalent code is KF-M7099H. You will also see MDT947B-2B, D9MM-11A, and TX-901AB used for the same 9-inch amber unit.</p>
+</div>
+
+<div class="divider-mb">
+<h3 class="text-blue-lg">Q: Which FANUC controls is it compatible with?</h3>
+<p class="text-slate-mt03">A: FANUC 0 / 0-Mate / 0-TMate, 0i-A / 0i-B / 0i-C / 0i-D, OM / OM-D / OM-C, and 16i / 18i / 21i. See the compatibility section on this page for the full list.</p>
+</div>
+
+<div class="divider-mb">
+<h3 class="text-blue-lg">Q: Can I keep the original CRT instead of upgrading?</h3>
+<p class="text-slate-mt03">A: A direct CRT replacement is possible, but the tube is a 15,000-hour part that dims roughly 40% over its life and carries up to 28 kV. The LCD upgrade is brighter, longer-lived, and safer.</p>
+</div>
+
+<div class="divider-mb">
+<h3 class="text-blue-lg">Q: How much brighter is the LCD versus the CRT?</h3>
+<p class="text-slate-mt03">A: The original CRT is about 200 cd/m&sup2;; the Kongto LCD delivers 350-450 cd/m&sup2; &mdash;roughly 75-125% brighter, readable without a flashlight.</p>
+</div>
+
+<div class="divider-mb">
+<h3 class="text-blue-lg">Q: Is there a warranty on the Kongto LCD?</h3>
+<p class="text-slate-mt03">A: Yes &mdash;a 2-year free warranty covering non-human damage. Contact info@cncdisplay.com for current terms on the A61L-0001-0093 LCD module.</p>
+</div>
+
+<div class="divider-mb">
+<h3 class="text-blue-lg">Q: How long does the installation take?</h3>
+<p class="text-slate-mt03">A: About 15 minutes of hands-on work, up to 30 minutes end to end once discharge and verification are included. Most machines do not require control removal.</p>
+</div>
+
+<div class="divider-mb">
+<h3 class="text-blue-lg">Q: Is it safe to do myself?</h3>
+<p class="text-slate-mt03">A: The swap itself is intermediate-level, but the CRT discharge step involves 15-28 kV. If you are not trained in high-voltage lockout and discharge, have a qualified technician perform the teardown or confirm the old tube is safe first.</p>
+</div>
+
+<div class="divider-mb">
+<h3 class="text-blue-lg">Q: Do I need to change any CNC parameters?</h3>
+<p class="text-slate-mt03">A: No. The signal conversion happens inside the LCD; the control outputs the same HONDA 20-pin TTL/RGB it always did. No parameters, offsets, or programs change.</p>
+</div>
+
+<div class="divider-mb">
+<h3 class="text-blue-lg">Q: Will the LCD fix burn-in or ghosting on my screen?</h3>
+<p class="text-slate-mt03">A: Burn-in is permanent phosphor damage on a CRT and cannot be reversed &mdash;but replacing the CRT with the Kongto LCD eliminates it entirely, since the new panel has no phosphor.</p>
+</div>
+
+</section>
+
+
+
+
+
+
+
+<section class="related-articles card-lg">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <h3 class="mt-0">Related Articles</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <ul class="grid-gap05"><li><a href="/posts/article_20260503_FANUC_D9MM_11A_0093_LCD.html">FANUC D9MM-11A (A61L-0001-0093) 9-inch CRT to LCD Retrofit | Kongto</a></li><li><a href="/posts/FANUC_A61L_0001_0093_Display_FAQ_Solutions.html">FANUC A61L-0001-0093 Display FAQ Solutions | Kongto</a></li><li><a href="/posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html">FANUC CRT to LCD Upgrade Complete Guide | Kongto Technology</a></li></ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</section>    
+
+
+
+
+
+
+
+        <div class="related-products tip-box">
+
+
+
+
+
+
+
+            <p class="tip-box-title">📘 Related Resources</p>
+
+
+
+
+
+
+
+            <ul class="list-flush">
+
+
+
+
+
+
+
+                <li><a href="/compatibility-matrix.html">95+ Model Compatibility Matrix</a> — Find your CRT model</li>
+
+
+
+
+
+
+
+                <li><a href="/brands/">Browse by Brand</a> — FANUC/Mitsubishi/Siemens/Mazak/Okuma/Haas</li>
+
+
+
+
+
+
+
+                <li><a href="/quote.html">Get a Quote</a> — Reply within 24 hours</li>
+
+
+
+
+
+
+
+            </ul>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="footer-logo">Kongto Technology 江图科技</span>
+                <p>Industrial Video Display Solutions — CNC CRT-to-LCD Retrofit, Video Signal Converters, Custom Industrial Displays</p>
+            </div>
+            <div class="footer-links">
+                <a href="/posts/">📄 Articles</a>
+                <a href="/brands/FANUC.html">FANUC</a>
+                <a href="/brands/Mitsubishi.html">Mitsubishi</a>
+                <a href="/brands/Siemens.html">Siemens</a>
+                <a href="/docs/">Downloads</a>
+                <a href="/about.html">About Us</a>
+            </div>
+            <p class="footer-copy">© 2013-2026 Kongto Technology | Shenzhen, Guangdong, China | +86-13686889647 | info@cncdisplay.com</p>
+            <p class="original-statement footer-micro">All content on this site is original, including text, images, technical specifications, and solutions. Protected under copyright law. Unauthorized reproduction or copying prohibited. Written by szkongto01.</p>
+        </div>
+    
+            <div class="footer-links">
+                <a href="/glossary.html">Glossary</a>
+                <a href="/crt-dead-symptoms.html">CRT Symptoms</a>
+                <a href="/comparison-tool.html">Compare</a>
+                <a href="/comparison-kongto-vs-competitors.html">Kongto vs Others</a>
+                <a href="/compatibility-matrix.html">Compatibility</a>
+                <a href="/privacy.html">Privacy</a>
+                <a href="/terms.html">Terms</a>
+                <a href="/sitemap.xml">Sitemap</a>
+            </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

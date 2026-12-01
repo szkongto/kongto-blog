@@ -1,0 +1,1649 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+<html lang="en">
+
+
+
+
+
+
+
+<head>
+
+
+
+
+
+
+
+    <meta charset="UTF-8">
+
+
+
+
+
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+
+
+
+    <title>FANUC A61L Series CRT to LCD Upgrade Guide | 0072-0097</title>
+
+
+
+
+
+
+
+    <meta name="description" content="Complete FANUC A61L-0001 series CRT to LCD upgrade guide. Covers models 0072 through 0097. Honda 20-pin interface, plug-and-play installation.">
+
+
+
+
+
+
+
+    <link rel="canonical" href="https://cncdisplay.com/posts/fanuc-a61l-series-crt-to-lcd-complete-guide.html">
+
+
+
+
+
+
+
+    <link rel="alternate" hreflang="en" href="https://cncdisplay.com/posts/fanuc-a61l-series-crt-to-lcd-complete-guide.html">
+
+
+
+
+
+
+
+    <link rel="alternate" hreflang="x-default" href="https://cncdisplay.com/posts/fanuc-a61l-series-crt-to-lcd-complete-guide.html">
+
+
+
+
+
+
+
+	    <link rel="alternate" hreflang="zh-CN" href="https://cncdisplay.com/zh/posts/fanuc-a61l-series-crt-to-lcd-complete-guide.html" />
+
+
+
+
+
+
+
+    <link rel="stylesheet" href="/css/style.css?v=13">
+
+
+
+
+
+
+
+    <meta property="og:type" content="article">
+
+
+
+
+
+
+
+    <meta property="og:title" content="FANUC A61L Series CRT to LCD Upgrade Guide">
+
+
+
+
+
+
+
+    <meta property="og:description" content="Complete FANUC A61L-0001 series CRT to LCD upgrade guide. Covers 0072-0097. Honda 20-pin plug-and-play, 30-min install.">
+
+
+
+
+
+
+
+    <meta property="og:image" content="https://cncdisplay.com/images/A6100010093_install_effect_2.webp">
+
+
+
+
+
+
+
+    <meta property="og:site_name" content="Kongto Technology">
+
+
+
+
+
+
+
+    <meta name="twitter:card" content="summary_large_image">
+
+
+
+
+
+
+
+    <meta name="twitter:title" content="FANUC A61L Series CRT to LCD Upgrade Guide">
+
+
+
+
+
+
+
+    <meta name="twitter:image" content="https://cncdisplay.com/images/A6100010093_install_effect_2.jpg">
+
+
+
+
+
+
+
+    <meta http-equiv="X-Content-Type-Options" content="nosniff"><meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script type="application/ld+json">
+
+
+
+
+
+
+
+    {
+
+
+
+
+
+
+
+      "@context": "https://schema.org",
+
+
+
+
+
+
+
+      "@type": "TechArticle",
+
+
+
+
+
+
+
+      "headline": "FANUC A61L Series CRT to LCD Upgrade Guide",
+
+
+
+
+
+
+
+      "description": "Complete FANUC A61L-0001 series CRT-to-LCD upgrade reference covering models 0072 through 0097, D9MM-11A, and compatible FANUC CNC systems.",
+
+
+
+
+
+
+
+      "author": {"@type": "Organization", "name": "Kongto Technology"},
+
+
+
+
+
+
+
+      "publisher": {"@type": "Organization", "name": "Kongto Technology"},
+
+
+
+
+
+
+
+      "datePublished": "2026-06-27",
+
+
+
+
+
+
+
+      "image": "https://cncdisplay.com/images/A6100010093_install_effect_2.jpg"
+
+
+
+
+
+
+
+    }
+
+
+
+
+
+
+
+    </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which FANUC A61L models can be upgraded to LCD?","acceptedAnswer":{"@type":"Answer","text":"All FANUC A61L-0001 series CRT displays from 0072 through 0097, plus D9MM-11A, can be upgraded to industrial LCD. This includes monochrome 9-inch, monochrome 8.4-inch, color 14-inch, and color 12-inch variants."}},{"@type":"Question","name":"What connector does FANUC A61L use?","acceptedAnswer":{"@type":"Answer","text":"FANUC A61L-0001 series CRT displays use the Honda MR-20M 20-pin connector (also called HONDA 20-pin). Our LCD modules use the same connector — 100% compatible, no adapter or wiring modification needed."}},{"@type":"Question","name":"Is the FANUC LCD upgrade plug-and-play?","acceptedAnswer":{"@type":"Answer","text":"Yes. All Kongto LCD modules are direct drop-in replacements using the original Honda 20-pin signal cable. The LCD module input is DC 24V on 9-inch monochrome models and AC 100-240V wide input on 9-inch color and 14-inch models; the original CRT supply follows its unit nameplate. No CNC parameter changes, no housing modifications. Installation takes 30 minutes."}},{"@type":"Question","name":"Which FANUC CNC systems are compatible?","acceptedAnswer":{"@type":"Answer","text":"FANUC Series 0, 0-Mate, 0i-A/B/C/D, 6M/6T, 10/11/12, 15T, 16i/18i/21i, 30i, Power Mate, and OM-D/OM-C are all compatible. Different A61L models correspond to specific system series — see our compatibility matrix for exact matching."}},{"@type":"Question","name":"What is the warranty on FANUC LCD upgrades?","acceptedAnswer":{"@type":"Answer","text":"All Kongto FANUC LCD upgrade modules come with a 2-year warranty, lifetime technical support, and . Price range $175-$350 depending on model."}}]}</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <style>
+
+
+
+
+
+
+
+        .product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:0.75rem;margin:1rem 0;}
+
+
+
+
+
+
+
+        .product-grid a{display:block;padding:0.75rem;background:#fff;border:1px solid #e2e8f0;border-radius:8px;text-decoration:none;color:#333;font-size:0.9rem;transition:all 0.2s;}
+
+
+
+
+
+
+
+        .product-grid a:hover{border-color:#FF6600;box-shadow:0 2px 8px rgba(255,102,0,0.15);}
+
+
+
+
+
+
+
+        .p-price{color:#FF6600;font-weight:700;}
+
+
+
+
+
+
+
+    </style>
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+
+<body>
+
+
+
+
+
+
+
+    <header>
+        <nav>
+            <a href="/" class="logo">Kongto Technology</a>
+            <div class="nav-links">
+                <a href="/">Home</a><a href="/compatibility-matrix.html">Compatibility</a>
+                <a href="/products/">Products</a>
+                <a href="/posts/">Articles</a>
+                <a href="/case-studies.html">Cases</a>
+                <a href="/docs/">Downloads</a>
+                <a href="/about.html">About</a>
+                <a href="/quote.html" class="text-accent">Get Quote</a>
+            </div>
+            <a href="/search.html" class="nav-search">🔍 Search</a>
+            <div class="lang-switch">
+
+
+
+
+
+
+
+                <span class="divider">&#x4e2d;&#x6587; |</span>
+
+
+
+
+
+
+
+                <a href="/posts/fanuc-a61l-series-crt-to-lcd-complete-guide.html" lang="en" class="lang-en">English</a>
+
+
+
+
+
+
+
+            </div>
+        </nav>
+    </header>
+
+
+
+
+
+
+
+    <main class="w-max980-pad">
+
+
+
+
+
+
+
+        <article>
+
+
+
+
+
+
+
+            <h1>FANUC A61L-0001 Series CRT to LCD Upgrade Guide</h1>
+    <p class="cluster-cta mt-11"><a href="/quote.html" class="btn-orange">Buy Now &rarr;</a></p>
+
+
+
+
+
+
+
+            <p class="meta text-small">Published: June 27, 2026 | Category: <a href="/brands/FANUC.html">FANUC LCD Retrofit</a> | Author: szkongto01</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <img src="/images/A6100010093_install_effect_2.webp" loading="lazy" alt="FANUC A61L-0001-0093 LCD upgrade module installed on FANUC CNC machine" style="width:100%;height:auto;border-radius:12px;margin:1.5rem 0;display:block;margin:0 auto;" loading="lazy">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <p><strong>FANUC is the world's largest CNC system manufacturer</strong>, and its A61L-0001 series CRT displays were used across millions of machines worldwide — from the Series 0 and 0i to the 16i/18i/21i controls. These CRTs are now fully discontinued, and in-service units are failing at an accelerating rate.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <p>This guide covers every A61L-0001 model from <strong>0072 through 0097</strong>, including the D9MM-11A variant. You'll find model-specific specifications, compatible CNC system lists, a complete cross-reference table, pricing, installation instructions, and links to dedicated product pages for each model.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="box-amber">
+
+
+
+
+
+
+
+                <strong>&#x26a0;&#xfe0f; Quick Reference:</strong> All FANUC A61L-0001 CRT displays use the <strong>Honda MR-20M 20-pin connector</strong> and a supply the LCD module takes directly — <strong>DC 24V on 9-inch monochrome models, AC 100-240V wide input on 9-inch color and 14-inch models</strong> (the original CRT follows its own nameplate). Our LCD modules replace them directly — plug-and-play, <strong>no wiring modifications, no CNC parameter changes</strong>. Prices range from <strong>$175</strong> to <strong>$480</strong>. All include 2-year warranty.
+
+
+
+
+
+
+
+                <div class="mt-075"><a href="/compatibility-matrix.html" class="btn-blue-sm">View Full Compatibility Matrix &rarr;</a></div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <h2>Complete A61L-0001 Model Cross-Reference</h2>
+
+
+
+
+
+
+
+            <p>Use the table below to find your specific FANUC CRT model and its compatible LCD replacement. Click any model number for detailed product information.</p>
+
+
+
+
+
+
+
+            <div class="overflow-x">
+
+
+
+
+
+
+
+            <table style="width:100%;border-collapse:collapse;font-size:13px;margin:1rem 0;">
+
+
+
+
+
+
+
+                <tr class="bg-navy"><th class="cell-p8">Model</th><th>CRT Type</th><th>Size</th><th>Resolution</th><th>Interface</th><th>LCD Size</th><th>Price</th><th>Compatible FANUC Systems</th></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd-6"><a href="/products/fanuc-a61l-0001-0072-lcd-upgrade.html">A61L-0001-0072</a></td><td class="cell-ddd-6">Monochrome</td><td>9"</td><td>640x400</td><td>Honda 20-pin</td><td>8" LCD</td><td><span class="p-price">$480</span></td><td>6M, 6T, 6-MA, 6-TA</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd-6"><a href="/products/fanuc-a61l-0001-0074-lcd-upgrade.html">A61L-0001-0074</a></td><td class="cell-ddd-6">Color CRT</td><td>14"</td><td>640x480</td><td>Honda 20-pin</td><td>12.1" LCD</td><td><span class="p-price">$299</span></td><td>15T, 10, 10TE-F</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd-6"><a href="/products/fanuc-a61l-0001-0076-lcd-upgrade.html">A61L-0001-0076</a></td><td class="cell-ddd-6">Monochrome</td><td>9"</td><td>640x400</td><td>Honda 20-pin</td><td>8" LCD</td><td><span class="p-price">$280</span></td><td>6, 6B, 6BII</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd-6"><a href="/products/fanuc-a61l-0001-0086-lcd-upgrade.html">A61L-0001-0086</a></td><td class="cell-ddd-6">Monochrome</td><td>9"</td><td>640x400</td><td>Honda 20-pin</td><td>8" LCD</td><td><span class="p-price">$280</span></td><td>6, 10, 11, 0-M, 0-T</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd-6"><a href="/products/fanuc-a61l-0001-0090-lcd-upgrade.html">A61L-0001-0090</a></td><td class="cell-ddd-6">Monochrome</td><td>9"</td><td>640x400</td><td>Honda 20-pin</td><td>8" LCD</td><td><span class="p-price">$350</span></td><td>0T, 0M, Series 6</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd-6"><a href="/products/fanuc-a61l-0001-0092-lcd-upgrade.html">A61L-0001-0092</a></td><td class="cell-ddd-6">Monochrome</td><td>9"</td><td>640x400</td><td>Honda 20-pin</td><td>8" LCD</td><td><span class="p-price">$280</span></td><td>6M, 6T, 6-MA/B, 6-TA/B</td></tr>
+
+
+
+
+
+
+
+                <tr class="bg-green-pale"><td class="cell-ddd-6"><a href="/products/fanuc-a61l-0001-0093-lcd-upgrade.html">A61L-0001-0093</a></td><td class="cell-ddd-6">Monochrome</td><td>9"</td><td>640x400</td><td>Honda 20-pin</td><td>8" LCD</td><td><span class="p-price">$175</span></td><td>0, 0i, 16i, 18i, 21i, OM-D</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd-6"><a href="/products/fanuc-a61l-0001-0094-lcd-upgrade.html">A61L-0001-0094</a></td><td class="cell-ddd-6">Color CRT</td><td>14"</td><td>640x480</td><td>Honda 20-pin</td><td>12.1" LCD</td><td><span class="p-price">$299</span></td><td>6, 10, 11, 12</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd-6"><a href="/products/fanuc-a61l-0001-0095-lcd-upgrade.html">A61L-0001-0095</a></td><td class="cell-ddd-6">Color CRT</td><td>9"</td><td>640x400</td><td>Honda 20-pin</td><td>8" LCD</td><td><span class="p-price">$199</span></td><td>0, 0i, 15, 16, 18, 21</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd-6"><a href="/products/fanuc-a61l-0001-0096-lcd-upgrade.html">A61L-0001-0096</a></td><td class="cell-ddd-6">Color CRT</td><td>14"</td><td>640x480</td><td>Honda 20-pin</td><td>12.1" LCD</td><td><span class="p-price">$350</span></td><td>15T, 16, 18, 20, 21 / Toshiba D14CM</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd-6"><a href="/products/fanuc-a61l-0001-0097-lcd-upgrade.html">A61L-0001-0097</a></td><td class="cell-ddd-6">Color CRT</td><td>14"</td><td>640x480</td><td>Honda 20-pin</td><td>12.1" LCD</td><td><span class="p-price">$350</span></td><td>0, 0-Mate, 0i Mate</td></tr>
+
+
+
+
+
+
+
+            </table>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <h2>FANUC A61L Product Pages (Click for Details)</h2>
+
+
+
+
+
+
+
+            <div class="product-grid">
+
+
+
+
+
+
+
+                <a href="/products/fanuc-a61l-0001-0072-lcd-upgrade.html"><strong>A61L-0001-0072</strong><br>9" Mono→8" LCD <span class="p-price">$480</span></a>
+
+
+
+
+
+
+
+                <a href="/products/fanuc-a61l-0001-0074-lcd-upgrade.html"><strong>A61L-0001-0074</strong><br>14" Color→12" LCD <span class="p-price">$299</span></a>
+
+
+
+
+
+
+
+                <a href="/products/fanuc-a61l-0001-0076-lcd-upgrade.html"><strong>A61L-0001-0076</strong><br>9" Mono→8" LCD <span class="p-price">$280</span></a>
+
+
+
+
+
+
+
+                <a href="/products/fanuc-a61l-0001-0086-lcd-upgrade.html"><strong>A61L-0001-0086</strong><br>9" Mono→8" LCD <span class="p-price">$280</span></a>
+
+
+
+
+
+
+
+                <a href="/products/fanuc-a61l-0001-0090-lcd-upgrade.html"><strong>A61L-0001-0090</strong><br>9" Mono→8" LCD <span class="p-price">$350</span></a>
+
+
+
+
+
+
+
+                <a href="/products/fanuc-a61l-0001-0092-lcd-upgrade.html"><strong>A61L-0001-0092</strong><br>9" Mono→8" LCD <span class="p-price">$280</span></a>
+
+
+
+
+
+
+
+                <a href="/products/fanuc-a61l-0001-0093-lcd-upgrade.html"><strong>A61L-0001-0093</strong><br>9" Mono→8" LCD <span class="p-price">$175</span></a>
+
+
+
+
+
+
+
+                <a href="/products/fanuc-a61l-0001-0094-lcd-upgrade.html"><strong>A61L-0001-0094</strong><br>14" Color→12" LCD <span class="p-price">$299</span></a>
+
+
+
+
+
+
+
+                <a href="/products/fanuc-a61l-0001-0095-lcd-upgrade.html"><strong>A61L-0001-0095</strong><br>9" Color→8" LCD <span class="p-price">$199</span></a>
+
+
+
+
+
+
+
+                <a href="/products/fanuc-a61l-0001-0096-lcd-upgrade.html"><strong>A61L-0001-0096</strong><br>14" Color→12" LCD <span class="p-price">$350</span></a>
+
+
+
+
+
+
+
+                <a href="/products/fanuc-a61l-0001-0097-lcd-upgrade.html"><strong>A61L-0001-0097</strong><br>14" Color→12" LCD <span class="p-price">$350</span></a>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <h2>CRT Failure Symptoms on FANUC Systems</h2>
+
+
+
+
+
+
+
+            <div class="overflow-x">
+
+
+
+
+
+
+
+            <table class="tbl-full-14">
+
+
+
+
+
+
+
+                <tr class="bg-navy"><th class="cell-p10">Symptom</th><th>Likely Cause</th><th>Affected Models</th><th>Solution</th></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Dim/faded display</td><td>CRT phosphor wear</td><td>All A61L</td><td>LCD upgrade</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">No display (black screen)</td><td>HV circuit / flyback failure</td><td>0072-0097</td><td>LCD upgrade</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Flickering image</td><td>Flyback transformer</td><td>All A61L</td><td>LCD upgrade</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Color distortion (color models)</td><td>Color driver circuit</td><td>0074, 0094, 0096, 0097</td><td>LCD upgrade</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Shrinking raster</td><td>Deflection/Yoke failure</td><td>All A61L</td><td>LCD upgrade</td></tr>
+
+
+
+
+
+
+
+            </table>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <h2>Technical Specification Comparison</h2>
+
+
+
+
+
+
+
+            <div class="overflow-x">
+
+
+
+
+
+
+
+            <table class="tbl-full-14">
+
+
+
+
+
+
+
+                <tr class="bg-navy"><th class="cell-p10">Specification</th><th>Original FANUC CRT</th><th>Kongto LCD Upgrade</th></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Display Tech</td><td>CRT (monochrome or color)</td><td>Industrial TFT-LCD</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Resolution</td><td>640x400 / 640x480</td><td>800x600</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Brightness</td><td>~200 cd/m2</td><td>350-450 cd/m2</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Lifespan</td><td>~15,000 hours</td><td>50,000+ hours</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Power</td><td>25-30W</td><td>8-12W</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Interface</td><td>Honda MR-20M 20-pin</td><td>Honda 20-pin (direct)</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Power Supply</td><td>DC 24V (9-inch mono) / AC 100-240V (9-inch color and 14-inch)</td><td>Matches the original supply</td></tr>
+
+
+
+
+
+
+
+                <tr><td class="cell-ddd">Safety</td><td>10-15kV (HV hazard)</td><td>Low voltage DC</td></tr>
+
+
+
+
+
+
+
+            </table>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <h2>Installation Guide</h2>
+
+
+
+
+
+
+
+            <div class="grid-cards-300">
+
+
+
+
+
+
+
+                <div class="note-left-blue-sm">
+
+
+
+
+
+
+
+                    <h3 class="text-blue-mt0">1. Power Down</h3>
+
+
+
+
+
+
+
+                    <p>Turn off CNC main power. Remove CRT housing (4 screws). Disconnect the Honda 20-pin signal cable and the display power cable.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="note-left-blue-sm">
+
+
+
+
+
+
+
+                    <h3 class="text-blue-mt0">2. Install LCD</h3>
+
+
+
+
+
+
+
+                    <p>Place LCD module into original CRT position. Holes align 100%. Secure with original screws. No drilling needed.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="note-left-blue-sm">
+
+
+
+
+
+
+
+                    <h3 class="text-blue-mt0">3. Connect</h3>
+
+
+
+
+
+
+
+                    <p>Plug the Honda 20-pin cable into the LCD. Connect the display power cable. Keyed connectors prevent incorrect insertion.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="note-left-blue-sm">
+
+
+
+
+
+
+
+                    <h3 class="text-blue-mt0">4. Power On</h3>
+
+
+
+
+
+
+
+                    <p>Restore power. LCD displays automatically. Adjust via OSD buttons. Total time: ~30 minutes.</p>
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <h2>Frequently Asked Questions</h2>
+
+
+
+
+
+
+
+            <div class="m-15y">
+
+
+
+
+
+
+
+                <div class="box-mb">
+
+
+
+
+
+
+
+                    <strong>Q: How do I identify which A61L model I have?</strong><br>
+
+
+
+
+
+
+
+                    A: Check the label on the back or side of your CRT monitor. The model number is printed as "A61L-0001-XXXX". You can also cross-reference your FANUC CNC system model against our <a href="/compatibility-matrix.html">compatibility matrix</a>.
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="box-mb">
+
+
+
+
+
+
+
+                    <strong>Q: Can I upgrade a color CRT to LCD?</strong><br>
+
+
+
+
+
+
+
+                    A: Yes. Models 0074, 0094, 0096, and 0097 are color CRTs (14-inch). They are replaced with 12.1-inch color TFT-LCD modules. Same Honda 20-pin interface, and they run on the original AC 100-240V mains supply.
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="box-mb">
+
+
+
+
+
+
+
+                    <strong>Q: What if my model isn't listed?</strong><br>
+
+
+
+
+
+
+
+                    A: Contact us with your CRT model number and a photo of the label. We offer custom solutions for non-standard models including KTV custom industrial displays.
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="box-mb">
+
+
+
+
+
+
+
+                    <strong>Q: Do you ship internationally?</strong><br>
+
+
+
+
+
+
+
+                    A: Yes. Worldwide shipping by express courier. Delivery to US/EU: 3-7 business days. Ships within 24 hours of order.
+
+
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <div class="cta-gradient">
+
+
+
+
+
+
+
+                <h2 class="text-white-mb">Need help finding your FANUC model?</h2>
+
+
+
+
+
+
+
+                <p class="op-mb15">We've upgraded 500+ FANUC machines worldwide. Reply within 24 hours.</p>
+
+
+
+
+
+
+
+                <a href="/quote.html" class="btn-outline-grad">Get a Quote &rarr;</a>
+
+
+
+
+
+
+
+                <p class="fs-sm-mt-op">info@cncdisplay.com | <a href="https://wa.me/8613686889647" class="text-white">WhatsApp</a></p>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+        <section class="faq-section">
+<h2>Frequently Asked Questions</h2>
+<div class="faq-item">
+<div class="faq-q">Q: Which FANUC A61L models can be upgraded to LCD?</div>
+<div class="faq-a">A: All FANUC A61L-0001 series CRT displays from 0072 through 0097, plus D9MM-11A, can be upgraded to industrial LCD. This includes monochrome 9-inch, monochrome 8.4-inch, color 14-inch, and color 12-inch variants.</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q: What connector does FANUC A61L use?</div>
+<div class="faq-a">A: FANUC A61L-0001 series CRT displays use the Honda MR-20M 20-pin connector (also called HONDA 20-pin). Our LCD modules use the same connector — 100% compatible, no adapter or wiring modification needed.</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q: Is the FANUC LCD upgrade plug-and-play?</div>
+<div class="faq-a">A: Yes. All Kongto LCD modules are direct drop-in replacements using the original Honda 20-pin signal cable. The LCD module input is DC 24V on 9-inch monochrome models and AC 100-240V wide input on 9-inch color and 14-inch models; the original CRT supply follows its unit nameplate. No CNC parameter changes, no housing modifications. Installation takes 30 minutes.</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q: Which FANUC CNC systems are compatible?</div>
+<div class="faq-a">A: FANUC Series 0, 0-Mate, 0i-A/B/C/D, 6M/6T, 10/11/12, 15T, 16i/18i/21i, 30i, Power Mate, and OM-D/OM-C are all compatible. Different A61L models correspond to specific system series — see our compatibility matrix for exact matching.</div>
+</div>
+<div class="faq-item">
+<div class="faq-q">Q: What is the warranty on FANUC LCD upgrades?</div>
+<div class="faq-a">A: All Kongto FANUC LCD upgrade modules come with a 2-year warranty, lifetime technical support, and . Price range $175-$350 depending on model.</div>
+</div>
+</section>
+</article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="related-products tip-box">
+
+
+
+
+
+
+
+            <p class="tip-box-title">&#x1f4da; Related Resources</p>
+
+
+
+
+
+
+
+            <ul class="list-flush">
+
+
+
+
+
+
+
+                <li><a href="/brands/FANUC.html">All FANUC Display Solutions</a></li>
+
+
+
+
+
+
+
+                <li><a href="/compatibility-matrix.html">95+ Model Compatibility Matrix</a></li>
+
+
+
+
+
+
+
+                <li><a href="/posts/haas-vf-series-crt-monitor-troubleshooting-lcd-upgrade-guide.html">HAAS VF Series CRT to LCD Guide</a></li>
+
+
+
+
+
+
+
+                <li><a href="/posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html">FANUC CRT to LCD Detailed Guide</a></li>
+
+
+
+
+
+
+
+            </ul>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+    <div class="related-articles box-blue-lg">
+
+
+
+
+
+
+
+        <h3 class="text-indigo-mt0">Related Articles</h3>
+
+
+
+
+
+
+
+        <ul class="mb-zero">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <li><a href="/posts/fanuc-display-compatibility-complete-guide.html">FANUC CNC Display Complete Compatibility Guide</a></li>
+
+
+
+
+
+
+
+            <li><a href="/posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html">FANUC A61L-0001-0093 9-inch CRT to LCD Complete Replacement Guide</a></li>
+
+
+
+
+
+
+
+            <li><a href="/posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html">FANUC CRT to LCD Upgrade Complete Guide — Product & Installation Guide</a></li>
+
+
+
+
+
+
+
+        </ul>
+
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </main>
+
+
+
+
+
+
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="footer-logo">Kongto Technology 江图科技</span>
+                <p>Industrial Video Display Solutions — CNC CRT-to-LCD Retrofit, Video Signal Converters, Custom Industrial Displays</p>
+            </div>
+            <div class="footer-links">
+                <a href="/posts/">📄 Articles</a>
+                <a href="/brands/FANUC.html">FANUC</a>
+                <a href="/brands/Mitsubishi.html">Mitsubishi</a>
+                <a href="/brands/Siemens.html">Siemens</a>
+                <a href="/docs/">Downloads</a>
+                <a href="/about.html">About Us</a>
+            </div>
+            <p class="footer-copy">© 2013-2026 Kongto Technology | Shenzhen, Guangdong, China | +86-13686889647 | info@cncdisplay.com</p>
+            <p class="original-statement footer-micro">All content on this site is original, including text, images, technical specifications, and solutions. Protected under copyright law. Unauthorized reproduction or copying prohibited. Written by szkongto01.</p>
+        </div>
+    
+            <div class="footer-links">
+                <a href="/glossary.html">Glossary</a>
+                <a href="/crt-dead-symptoms.html">CRT Symptoms</a>
+                <a href="/comparison-tool.html">Compare</a>
+                <a href="/comparison-kongto-vs-competitors.html">Kongto vs Others</a>
+                <a href="/compatibility-matrix.html">Compatibility</a>
+                <a href="/privacy.html">Privacy</a>
+                <a href="/terms.html">Terms</a>
+                <a href="/sitemap.xml">Sitemap</a>
+            </div>
+    </footer>
+
+
+
+
+
+
+
+</body>
+
+
+
+
+
+
+
+</html>

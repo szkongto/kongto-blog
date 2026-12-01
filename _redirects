@@ -1,0 +1,616 @@
+# 301 Redirects - CNC Display Solutions
+# Screaming Frog audit fixes (2026-06-29)
+
+# /guides/ -> /docs/ 规范路径统一
+/guides/ttl-rgb-signal-pinout-guide.html /posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html 301
+/zh/guides/ttl-rgb-signal-pinout-guide.html /zh/posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html 301
+/products/kt809-industrial-converter.html /posts/article_20260509_KT809_industrial_converter.html 301
+/products/kt819-industrial-converter.html /posts/article_20260509_KT819_industrial_converter.html 301
+# (removed — self-redirect, source is the real article page)
+/posts/article_20260501_FANUC_CRT_to_LCD_Complete_Guide.html /posts/FANUC_CRT_Maintenance_vs_LCD_Upgrade_Module_Comparison.html 301
+/posts/article_20260501_FANUC_CRT_to_LCD_Kongto_Case_Study.html /posts/FANUC_CRT_Maintenance_vs_LCD_Upgrade_Module_Comparison.html 301
+/posts/article_20260501_Industrial_CNC_Display_Troubleshooting.html /posts/Industrial_CNC_Display_Troubleshooting_Repair_Guide.html 301
+/posts/article_20260501_Industrial_RGBHV_Retrofit_CGA_EGA_to_HD.html /posts/Industrial_RGBHV_Signal_Analysis_CGA_EGA_to_HD_Display.html 301
+/posts/article_20260501_Industrial_Video_Display_Smart_Factory.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/posts/article_20260501_Kongto_Industrial_Video_Display_Catalog.html /posts/Kongto_Technology_Industrial_Video_Display_Product_Catalog.html 301
+/posts/article_20260501_Video_Signal_Converter_Series_CGA_EGA_VGA.html /posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Manual.html 301
+/posts/article_20260501_Video_Signal_Converters_in_CNC.html /posts/Video_Signal_Converters_in_CNC_Numerical_Control_Systems.html 301
+/posts/article_20260501_cga_ega_to_rgbhv_guide.html /posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html 301
+/posts/cnc-crt-to-lcd-cost-comparison.html /posts/comparison_20260501_fanuc_crt_vs_lcd_display_repair_upgrade_comparison.html 301
+/posts/cnc-display-installation-guide.html /posts/FANUC_CRT_Maintenance_vs_LCD_Upgrade_Module_Comparison.html 301
+/posts/haas-vf-crt-lcd-replacement-guide.html /products/haas-28hm-nm4-lcd-upgrade.html 301
+/posts/mazak-cd1472-lcd-replacement-guide.html /products/mazak-cd1472-lcd-upgrade.html 301
+/posts/mazak-dr5614-lcd-replacement.html /products/mazak-dr5614-lcd-upgrade.html 301
+/posts/mitsubishi-mdt962b-lcd-replacement-guide.html /products/mitsubishi-mdt962b-lcd-upgrade.html 301
+/posts/okuma-osp-crt-lcd-replacement-guide.html /posts/okuma-osp-crt-to-lcd-upgrade-guide.html 301
+/posts/siemens-6fc3998-lcd-replacement-guide.html /products/siemens-6fc3988-7fa20-lcd-upgrade.html 301
+/posts/siemens-sm0901-nfp-lcd-replacement.html /products/siemens-sm0901-lcd-upgrade.html 301
+/posts/article_20260507_Mazak_CD1472D1M_LCD替换方案.html /posts/article_20260507_Mazak_CD1472D1M_LCD_Replacement.html 301
+/posts/article_20260522_Mazak_DR5614_LCD_CRT替代方案.html /posts/Mazak_DR5614_LCD_CNC_CRT_Replacement.html 301
+/posts/article_20260507_MDT1283B_LCD替换方案.html /zh/posts/article_20260507_MDT1283B_LCD.html 301
+# Percent-encoded versions for Cloudflare Pages compatibility
+
+# === Auto-generated redirects for broken link fixes ===
+/article_20260501_CGA_EGA显示器改造为RGBHV工业显示器实战指南.html /posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html 301
+/article_20260501_工业显示器RGBHV改造全攻略_从CGA_EGA到高清显示.html /posts/Industrial_RGBHV_Signal_Analysis_CGA_EGA_to_HD_Display.html 301
+/docs/fanuc-crt-to-lcd-upgrade-tech.pptx /docs/FANUC_CRT_to_LCD_Upgrade_Technical_Sharing.pptx 301
+
+# Chinese-URL article redirects (broken internal links)
+/posts/article_20260506_%E4%B8%89%E8%8F%B1MDT962B%E5%B7%A5%E4%B8%9A%E6%B6%B2%E6%99%B6%E6%98%BE%E7%A4%BA%E5%99%A8CRT%E6%9B%BF%E4%BB%A3%E6%96%B9%E6%A1%88.html /zh/posts/article_20260506_mitsubishi_mdt962b_crt_lcd_replacement.html 301
+/posts/article_20260507_Mazak_CD1472D1M_LCD%E6%9B%BF%E6%8D%A2%E6%96%B9%E6%A1%88.html /posts/article_20260507_Mazak_CD1472D1M_LCD_Replacement.html 301
+/posts/article_20260507_MDT1283B_LCD%E6%9B%BF%E6%8D%A2%E6%96%B9%E6%A1%88.html /zh/posts/article_20260507_MDT1283B_LCD.html 301
+/posts/article_20260522_Mazak_DR5614_LCD_CRT%E6%9B%BF%E4%BB%A3%E6%96%B9%E6%A1%88.html /posts/Mazak_DR5614_LCD_CNC_CRT_Replacement.html 301
+/posts/article_20260508_KTV104_%E9%9D%9E%E6%A0%87%E8%AE%A2%E5%88%B6%E5%B7%A5%E4%B8%9A%E6%98%BE%E7%A4%BA%E5%99%A8.html /zh/posts/article_20260508_KTV104_custom_industrial_display.html 301
+/posts/article_20260508_KTV148_%E9%9D%9E%E6%A0%87%E8%AE%A2%E5%88%B6%E5%B7%A5%E4%B8%9A%E6%98%BE%E7%A4%BA%E5%99%A8.html /zh/posts/custom_industrial_display_series.html 301
+/posts/article_20260508_KTV800M_%E9%9D%9E%E6%A0%87%E8%AE%A2%E5%88%B6%E5%B7%A5%E4%B8%9A%E6%98%BE%E7%A4%BA%E5%99%A8.html /zh/posts/article_20260508_KTV800M_custom_industrial_display.html 301
+/posts/article_20260509_GBS-8219_RGB%E8%BD%ACVGA%E5%B7%A5%E4%B8%9A%E4%BF%A1%E5%8F%B7%E8%BD%AC%E6%8D%A2%E5%99%A8.html /posts/article_20260509_GBS-8219_RGB_to_VGA_converter.html 301
+/posts/article_20260509_KT809_%E5%B7%A5%E4%B8%9A%E8%BD%AC%E6%8D%A2%E5%99%A8.html /posts/article_20260509_KT809_industrial_converter.html 301
+/posts/article_20260509_KT819_%E5%B7%A5%E4%B8%9A%E8%BD%AC%E6%8D%A2%E5%99%A8.html /posts/article_20260509_KT819_industrial_converter.html 301
+/posts/faq_20260501_FANUC_0i%E7%B3%BB%E7%BB%9F%E6%98%BE%E7%A4%BA%E5%99%A8%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88.html /zh/posts/fanuc-0i-display-faq-zh.html 301
+/posts/faq_20260501_FANUC_0i%E7%B3%BB%E7%BB%9F%E6%98%BE%E7%A4%BA%E5%99%A8.html /zh/posts/fanuc-0i-display-faq-zh.html 301
+/posts/article_20260506_%E4%B8%89%E8%8F%B1BM09DF%E5%B7%A5%E4%B8%9A%E6%98%BE%E7%A4%BA%E5%B1%8FE60%E6%95%B0%E6%8E%A7%E7%B3%BB%E7%BB%9FTFT%E6%9B%BF%E4%BB%A3.html /posts/article_20260506_Mitsubishi_BM09DF_Industrial_Display_E60_TFT_Replacement.html 301
+/posts/article_20260501_FANUC_0i%E7%B3%BB%E7%BB%9F%E6%98%BE%E7%A4%BA%E5%99%A8%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88.html /zh/posts/fanuc-0i-display-faq-zh.html 301
+/posts/faq_20260501_%E6%95%B0%E6%8E%A7%E6%9C%BA%E5%BA%8A%E6%98%BE%E7%A4%BA%E5%99%A8%E6%9B%B4%E6%8D%A2%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98TOP10.html /zh/posts/faq_20260501_CNC_display_replacement_FAQ.html 301
+/posts/comparison_20260501_%E5%B7%A5%E4%B8%9A%E8%A7%86%E9%A2%91%E4%BF%A1%E5%8F%B7%E8%BD%AC%E6%8D%A2%E5%99%A8%E9%80%89%E5%9E%8B%E6%8C%87%E5%8D%97_VGA%E8%BD%ACVIDEO_vs_HDMI%E8%BD%ACVGA.html /posts/Video_Signal_Converter_Buying_Guide.html 301
+/posts/Shenzhen_Kongto_FANUC_LCD_Retrofit_Press_Release.html /posts/press_release_20260501_fanuc_lcd_kongto_launch_cnc_display_upgrade_solution.html 301
+/posts/article_20260501_%E5%B7%A5%E4%B8%9A%E8%A7%A6%E6%91%B8%E5%B1%8F%E4%B8%8E%E5%B7%A5%E6%8E%A7%E6%98%BE%E7%A4%BA%E5%99%A8%E7%9A%84%E5%8C%BA%E5%88%AB%E5%8F%8A%E9%80%89%E5%9E%8B%E5%BB%BA%E8%AE%AE.html /posts/Industrial_Display_Procurement_Selection_Guide.html 301
+/posts/%E9%9D%9E%E6%A0%87%E8%AE%A2%E5%88%B6%E6%98%BE%E7%A4%BA%E5%99%A8%E7%B3%BB%E5%88%97.html /posts/custom_industrial_display_series.html 301
+/posts/article_20260501_FANUC_A61L_0001_0093_LCD%E6%B6%B2%E6%99%B6%E6%98%BE%E7%A4%BA%E5%99%A8_%E8%AE%A9%E8%80%81%E6%97%A7CNC%E6%95%B0%E6%8E%A7%E7%B3%BB%E7%BB%9F%E7%84%95%E5%8F%91%E6%96%B0%E6%B4%BB%E5%8A%9B.html /posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html 301
+/posts/article_20260506_Mitsubishi_FCUA-CT100_Interface_Guide.html /posts/article_20260615_Mitsubishi_CNC_Display_Troubleshooting.html 301
+/posts/article_20260523_Mitsubishi_MDT962B_Series_CRT_LCD_Upgrade_Solution.html三菱MDT962B系列CRT升级LCD液晶全面替换方案.html /posts/article_20260523_Mitsubishi_MDT962B_Series_CRT_LCD_Upgrade_Solution.html 301
+/posts/article_20260526_Mitsubishi_M70_M700_LCD_Upgrade_Guide.html /posts/article_20260615_Mitsubishi_M70_M700_LCD_Upgrade_Guide.html 301
+/posts/article_20260615_Siemens_Display_Upgrade_Cost_ROI_Analysis.html /posts/siemens-display-upgrade-cost-roi-analysis.html 301
+/posts/comparison_20260501_工业视频信号转换器选型指南_VGA转VIDEO_vs_HDMI转VGA.html /posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html 301
+/posts/faq_20260501_二手显示器回收问题TOP10.html /posts/FANUC_0i_System_Display_FAQ_Solutions.html 301
+/posts/数控显示器升级市场动态与产品速递.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/posts/江图科技推出FANUC数控显示器LCD升级解决方案.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/sitemap.html /sitemap.xml 301
+/images/siemens-sm0901-upgrade-kit.jpg /zh/posts/siemens-sinumerik-display-troubleshooting-zh.html 301
+/posts/article_20260501_FANUC_0i系统显示器常见问题与解决方案.html /zh/posts/fanuc-0i-display-faq-zh.html 301
+/posts/article_20260501_FANUC_A61L_0001_0093_LCD.html /posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html 301
+/posts/article_20260501_FANUC数控显示器CRT升级LCD完整指南.html /posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html 301
+/posts/article_20260501_工业数控设备显示器故障诊断与维修全攻略.html /posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html 301
+/posts/article_20260501_工业视频信号转换器在CNC数控系统中的应用.html /posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Manual.html 301
+/posts/article_20260501_工业视频显示在智能工厂中的关键角色与江图科技方案.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/posts/article_20260506_%E4%B8%89%E8%8F%B1FCUA-CT100%E5%B7%A5%E4%B8%9A%E6%98%BE%E7%A4%BA%E5%99%A8M500_M520%E6%95%B0%E6%8E%A7%E7%B3%BB%E7%BB%9FTFT%E6%9B%BF%E4%BB%A3.html /products/mitsubishi-mdt962b-lcd-upgrade.html 301
+/posts/article_20260506_Mitsubishi_BM09DF_Industrial_Display.html /posts/article_20260506_Mitsubishi_BM09DF_Industrial_Display_E60_TFT_Replacement.html 301
+/posts/article_20260507_Sharp_AIQA8DSP40_LCD替换方案.html /posts/article_20260507_Sharp_AIQA8DSP40_LCD_Replacement.html 301
+/posts/article_20260508_KTV104_非标订制工业显示器.html /posts/article_20260508_KTV104_custom_industrial_display.html 301
+/posts/article_20260508_KTV148_非标订制工业显示器.html /posts/article_20260508_KTV148_custom_industrial_display.html 301
+/posts/article_20260508_KTV800M_非标订制工业显示器.html /posts/article_20260508_KTV800M_custom_industrial_display.html 301
+/posts/article_20260508_KTV804_非标订制工业显示器.html /posts/article_20260508_KTV804_custom_industrial_display.html 301
+/posts/article_20260514_FANUC_A61L-0001-0093_LCD液晶显示器升级方案.html /posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html 301
+/posts/article_20260503_FANUC_A61L_0001_0093_LCD.html /posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html 301
+/posts/fanuc-a61l-0001-0093-crt-lcd-upgrade.html /posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html 301
+/posts/article_20260522_FANUC_A61L_0001_0097_LCD_CRT替代方案.html /posts/FANUC_A61L_0001_0097_LCD_CNC_CRT_Replacement.html 301
+/posts/comparison_20260501_工业视频信号转换器选购指南_VGA转VIDEO_vs_HDMI转VGA.html /posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html 301
+/posts/custom-industrial-display-series-zh.html /posts/Kongto_Technology_Industrial_Video_Display_Product_Catalog.html 301
+/posts/faq_20260501_FANUC_A61L_0001_0093.html /posts/FANUC_A61L_0001_0093_Display_FAQ_Solutions.html 301
+/posts/gbs-8219-rgb-to-vga-converter.html /posts/article_20260509_GBS-8219_RGB_to_VGA_converter.html 301
+/posts/kt809-industrial-converter.html /posts/article_20260509_KT809_industrial_converter.html 301
+/posts/kt819-industrial-converter.html /posts/article_20260509_KT819_industrial_converter.html 301
+/posts/used-display-recycling-faq-top10-zh.html /zh/posts/faq_20260501_CNC_display_replacement_FAQ.html 301
+/posts/非标订制显示器系列.html /posts/Kongto_Technology_Industrial_Video_Display_Product_Catalog.html 301
+
+# Redirect shells deleted → Worker 301
+
+# Deleted EN stub pages → product pages (GSC discovered-not-indexed 404s)
+/posts/fanuc-a61l-0001-0074-lcd-replacement.html /products/fanuc-a61l-0001-0074-lcd-upgrade.html 301
+/posts/fanuc-a61l-0001-0086-lcd-replacement.html /products/fanuc-a61l-0001-0086-lcd-upgrade.html 301
+/posts/fanuc-a61l-0001-0090-lcd-replacement.html /products/fanuc-a61l-0001-0090-lcd-upgrade.html 301
+/posts/fanuc-a61l-0001-0092-lcd-replacement.html /products/fanuc-a61l-0001-0092-lcd-upgrade.html 301
+/posts/fanuc-a61l-0001-0094-lcd-replacement.html /products/fanuc-a61l-0001-0094-lcd-upgrade.html 301
+/posts/fanuc-a61l-0001-0095-lcd-replacement.html /products/fanuc-a61l-0001-0095-lcd-upgrade.html 301
+/posts/mazak-cd1472d1m-lcd-replacement.html /products/mazak-cd1472-lcd-upgrade.html 301
+/posts/mazak-mdt-1283b-lcd-replacement.html /products/mazak-mdt1283b-lcd-upgrade.html 301
+/posts/mitsubishi-bm09df-lcd-replacement.html /products/mitsubishi-bm09df-lcd-upgrade.html 301
+/posts/mitsubishi-mdt962b-lcd-replacement.html /products/mitsubishi-mdt962b-lcd-upgrade.html 301
+/posts/okuma-osp-crt-lcd-replacement.html /posts/okuma-osp-crt-to-lcd-upgrade-guide.html 301
+/posts/sharp-aiqa8dsp40-lcd-replacement.html /products/mazak-aiqa8dsp40-lcd-upgrade.html 301
+/posts/siemens-6fc3998-7fa20-lcd-replacement.html /products/siemens-6fc3988-7fa20-lcd-upgrade.html 301
+/posts/siemens-sm0901-lcd-replacement.html /products/siemens-sm0901-lcd-upgrade.html 301
+
+# Final remaining 404s — Chinese-named URLs that don't exist on disk
+/posts/article_20260509_GBS-8219_RGB转VGA工业信号转换器.html /posts/article_20260509_GBS-8219_RGB_to_VGA_converter.html 301
+/posts/article_20260509_KT819_工业转换器.html /posts/article_20260509_KT819_industrial_converter.html 301
+/posts/article_20260508_KTV104_非标定制工业显示器.html /zh/posts/article_20260508_KTV104_custom_industrial_display.html 301
+/posts/article_20260508_KTV148_非标定制工业显示器.html /zh/posts/custom_industrial_display_series.html 301
+/posts/article_20260508_KTV800M_非标定制工业显示器.html /zh/posts/article_20260508_KTV800M_custom_industrial_display.html 301
+/posts/article_20260508_KTV804_非标定制工业显示器.html /zh/posts/article_20260508_KTV804_custom_industrial_display.html 301
+/posts/faq_20260501_FANUC_0i系统显示器常见问题与解决方案.html /posts/FANUC_0i_System_Display_FAQ_Solutions.html 301
+/posts/faq_20260501_FANUC_0i系统显示器.html /zh/posts/fanuc-0i-display-faq-solutions-zh.html 301
+/posts/press_release_20260501_南京中晶科技推出FANUC全系列显示器LCDUpgrade /posts/press_release_20260501_fanuc_lcd_kongto_launch_cnc_display_upgrade_solution.html 301
+/posts/非标定制显示器系列.html /zh/posts/custom_industrial_display_series.html 301
+/posts/custom_industrial_display_series_CN.html /zh/posts/custom_industrial_display_series.html 301
+/posts/faq_20260501_数控机床显示器更换常见问题TOP10.html /posts/FANUC_0i_System_Display_FAQ_Solutions.html 301
+
+/posts/faq_20260501_FANUC_A61L_0001_0093显示器常见故障及解决方案.html /posts/FANUC_A61L_0001_0093_Display_FAQ_Solutions.html 301
+/posts/article_20260501_工业显示器RGBHV改造全攻略_从CGA_EGA到高清显示.html /posts/Industrial_RGBHV_Signal_Analysis_CGA_EGA_to_HD_Display.html 301
+/posts/article_20260506_三菱BM09DF工业显示屏E60数控系统TFT替代.html /posts/article_20260506_Mitsubishi_BM09DF_Industrial_Display_E60_TFT_Replacement.html 301
+/posts/article_20260506_三菱FCUA-CT100工业显示器M500_M520数控系统TFT替代.html /posts/article_20260506_Mitsubishi_FCUA-CT100_Industrial_Display_M500_M520_TFT_Replacement.html 301
+/posts/article_20260506_三菱MDT962B工业液晶显示器CRT替代方案.html /posts/article_20260506_Mitsubishi_MDT962B_Industrial_LCD_CRT_Replacement.html 301
+/posts/article_20260523_三菱MDT962B系列CRT升级LCD液晶全面替换方案.html /posts/article_20260523_Mitsubishi_MDT962B_Series_CRT_LCD_Upgrade_Solution.html 301
+/posts/press_release_20260501_江图科技推出FANUC数控显示器LCD升级解决方案.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/posts/social_20260501_数控显示器升级市场动态与产品速递.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+
+# === Phase 5: Content duplicate 301s ===
+/posts/article_20260509_GBS_8219_RGB_to_VGA_Converter_CN.html  /posts/article_20260509_GBS-8219_RGB_to_VGA_converter.html  301
+/posts/article_20260509_KT809_Industrial_Converter_CN.html  /posts/article_20260509_KT809_industrial_converter.html  301
+/posts/article_20260509_KT819_Industrial_Converter_CN.html  /posts/article_20260509_KT819_industrial_converter.html  301
+/brands/FANUC /brands/FANUC.html 301
+/brands/HAAS /brands/HAAS.html 301
+/brands/MAZAK /brands/MAZAK.html 301
+/brands/Mitsubishi /brands/Mitsubishi.html 301
+/brands/OKUMA /brands/OKUMA.html 301
+/brands/Siemens /brands/Siemens.html 301
+# === GSC 404 fixes (59 entries) ===
+# Generated: 2026-07-04
+/article_20260501_FANUC_0i系统显示器常见问题与解决方档.html /posts/FANUC_0i_System_Display_FAQ_Solutions.html 301
+/comparison_20260501_FANUC_CRT显示器维修_vs_LCD升级模块成本对比.html /posts/FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison.html 301
+/comparison_20260501_工业视频信号转换器选购指南_VGA转VIDEO_vs_HDMI转VGA.html /posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html 301
+/docs/CNC_CRT_to_LCD_Cross_数控换液晶对照全表.pdf /docs/cnc-crt-to-lcd-cross-reference-CN.pdf 301
+/docs/FANUC_A61L-0093_CRT显示器故障解析与LCD改造方案.pdf /docs/FANUC_A61L-0001-0093_CRT_to_LCD.pdf 301
+/docs/三菱M64_E60_M500_M520_数控系统显示器SL804.pdf /docs/mitsubishi-m64-cnc-display-sl804-CN.pdf 301
+/docs/数控CRT转LCD替换型号总表（全品牌优化版）.pdf /docs/cnc-crt-to-lcd-model-list-CN.pdf 301
+/docs/马扎克_Mazak_CD1472_D1M_A1QA8DSP40_MDT-1283B_数控机床显示器.pdf /docs/mazak-cd1472-crt-lcd-display-CN.pdf 301
+/docs/CNC_CRT_to_LCD_Complete_Guide_Kongto_Technology.pdf /docs/CNC_CRT_to_LCD_Complete_Guide_Kongto_Technology-EN.pdf 301
+/docs/MDT-1283_CRT_to_LCD_V2.62.pdf /docs/MDT-1283_CRT_to_LCD_V2.62-EN.pdf 301
+/docs/cnc-crt-to-lcd-complete-guide-kongto.pdf /docs/cnc-crt-to-lcd-complete-guide-kongto-CN.pdf 301
+/docs/cnc-crt-to-lcd-cross-reference.pdf /docs/cnc-crt-to-lcd-cross-reference-CN.pdf 301
+/docs/cnc-crt-to-lcd-model-list.pdf /docs/cnc-crt-to-lcd-model-list-CN.pdf 301
+/docs/fanuc-a61l-0093-crt-fault-lcd-guide.pdf /docs/fanuc-a61l-0093-crt-fault-lcd-guide-CN.pdf 301
+/docs/fanuc-a61l-0093-crt-lcd-teardown.pdf /docs/fanuc-a61l-0093-crt-lcd-teardown-CN.pdf 301
+/docs/mazak-cd1472-crt-lcd-display.pdf /docs/mazak-cd1472-crt-lcd-display-CN.pdf 301
+/docs/mitsubishi-m64-cnc-display-sl804.pdf /docs/mitsubishi-m64-cnc-display-sl804-CN.pdf 301
+/posts/article_20260501_FANUC_A61L_0001_0093_LCD液晶显示器_让老旧CNC数控系统焕发新活力.html /posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html 301
+/posts/article_20260501_如何将FANUC_CRT显示器改装为LCD_深圳市江图科技有限公司实战案例.html /posts/How_to_Retrofit_FANUC_CRT_to_LCD_Kongto_Case_Study.html 301
+/posts/article_20260501_工业显示器RGBHV信号全解析_从CGA_EGA到高清显示.html /posts/Industrial_RGBHV_Signal_Analysis_CGA_EGA_to_HD_Display.html 301
+/posts/article_20260501_工业视频信号转换器系列_CGA_EGA转VGA_RGB转VGA解决方案.html /zh/posts/video-signal-converter-series-cga-ega-to-vga-zh.html 301
+/posts/article_20260501_江图科技工业视频显示产品目录_LCD显示器_转换器_触摸屏.html /posts/Kongto_Technology_Industrial_Video_Display_Product_Catalog.html 301
+/posts/article_20260501_深圳中图科技工业视频显示器产品目录_LCD显示器_转接卡_控制器.html /posts/Kongto_Technology_Industrial_Video_Display_Product_Catalog.html 301
+/posts/article_20260509_KT809_工业转换器.html /posts/article_20260509_KT809_industrial_converter.html 301
+/posts/comparison_20260501_FANUC_CRT显示器维修_vs_LCD升级模块成本对比.html /posts/FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison.html 301
+/posts/mazak-c5470ns-lcd-replacement.html /posts/article_20260508_Mazak_C5470NS.html 301
+/posts/mitsubishi-fcua-ct100-lcd-replacement.html /posts/article_20260506_Mitsubishi_FCUA-CT100_Industrial_Display_M500_M520_TFT_Replacement.html 301
+/faq_20260501_FANUC_0i系统显示器.html /posts/FANUC_0i_System_Display_FAQ_Solutions.html 301
+/faq_20260501_FANUC_0i系统显示器常见问题与解决方案.html /posts/FANUC_0i_System_Display_FAQ_Solutions.html 301
+/faq_20260501_FANUC_A61L_0001_0093.html /posts/FANUC_A61L_0001_0093_Display_FAQ_Solutions.html 301
+/faq_20260501_FANUC_A61L_0001_0093显示器常见故障及解决方案.html /posts/FANUC_A61L_0001_0093_Display_FAQ_Solutions.html 301
+/faq_20260501_数控机床显示器更换常见问题TOP10.html /posts/FANUC_0i_System_Display_FAQ_Solutions.html 301
+/mitsubishi-cnc-display-troubleshooting-zh.html /posts/article_20260615_Mitsubishi_CNC_Display_Troubleshooting.html 301
+/mitsubishi-crt-vs-lcd-comparison-zh.html /posts/article_20260615_Mitsubishi_CRT_vs_LCD_Comparison.html 301
+/mitsubishi-m70-m700-crt-lcd-upgrade-zh.html /posts/article_20260615_Mitsubishi_M70_M700_LCD_Upgrade_Guide.html 301
+/posts/article_20260501_CGA_EGA显示器改装为RGBHV工业显示器实战指南.html /posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html 301
+/posts/article_20260501_CGA_EGA显示器改造为RGBHV工业显示器实战指南.html /posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html 301
+/posts/article_20260501_FANUC显示器从CRT到LCD升级指南.html /posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html 301
+/posts/article_20260501_如何将FANUC_CRT显示器改装为LCD_深圳中图科技有限公司实战案例.html /posts/How_to_Retrofit_FANUC_CRT_to_LCD_Kongto_Case_Study.html 301
+/posts/article_20260501_工业控制设备显示器故障排除与维护全攻略.html /posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html 301
+/posts/article_20260501_工业视频信号转换系统_CGA_EGA转VGA_RGB转VGA解决方案.html /posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Manual.html 301
+/posts/article_20260501_工业触摸屏与工控显示器的区别及选型建议.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/posts/comparison_20260501_FANUC_CRT显示维护_vs_LCD升级模组对比.html /posts/FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison.html 301
+/posts/faq_20260501_FANUC_0i系统显示异常排查大全.html /posts/FANUC_0i_System_Display_Abnormality_Troubleshooting.html 301
+/posts/faq_20260501_FANUC_A61L_0001_0093显示异常问题故障排除.html /posts/FANUC_A61L_0001_0093_Display_Abnormality_Troubleshooting.html 301
+/posts/mitsubishi-cnc-display-troubleshooting-zh.html /posts/article_20260615_Mitsubishi_CNC_Display_Troubleshooting.html 301
+/posts/mitsubishi-crt-vs-lcd-comparison-zh.html /posts/article_20260615_Mitsubishi_CRT_vs_LCD_Comparison.html 301
+/posts/mitsubishi-m70-m700-crt-lcd-upgrade-zh.html /posts/article_20260615_Mitsubishi_M70_M700_LCD_Upgrade_Guide.html 301
+/posts/social_20260501_工业显示器市场动态与品牌对比.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/press_release_20260501_江图科技推出FANUC数控显示器LCD升级解决方案.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/social_20260501_数控显示器升级市场动态与产品速递.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/used-display-recycling-faq-top10-zh.html /zh/posts/faq_20260501_CNC_display_replacement_FAQ.html 301
+# === End GSC 404 fixes ===
+
+# GSC "auto redirect" missing file fixes
+/posts/haas-vf-crt-lcd-replacement.html /posts/haas-vf-series-crt-monitor-troubleshooting-lcd-upgrade-guide.html 301
+/posts/article_20260501_cnc_industrial_video_signal-converter_in_system.html /posts/Video_Signal_Converters_in_CNC_Numerical_Control_Systems.html 301
+/posts/article_20260501_cga_ega_vga_rgb_vga_industrial_video_signal-converter_solution.html /posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Manual.html 301
+/posts/press_release_20260501_南京中晶科技发布FANUC全系列显示器LCDUpgrade%20Solutions.html /posts/press_release_20260501_fanuc_lcd_kongto_launch_cnc_display_upgrade_solution.html 301
+/posts/article_20260501_lcd_kongto_industrial_video_display_catalog_converter.html /posts/Kongto_Technology_Industrial_Video_Display_Product_Catalog.html 301
+
+# Double-slash URL fixes
+
+# Phase 0b: EN articles → root (EN now at root)
+/posts/Beijing_Zhongbo_FANUC_LCD_Upgrade_Press_Release.html /posts/press_release_20260501_fanuc_lcd_kongto_launch_cnc_display_upgrade_solution.html 301
+/posts/Nanjing_Zhongjing_FANUC_LCD_Upgrade_Press_Release.html /posts/press_release_20260501_fanuc_lcd_kongto_launch_cnc_display_upgrade_solution.html 301
+/posts/Shenzhen_Zhongtu_FANUC_LCD_Retrofit_Press_Release.html /posts/press_release_20260501_fanuc_lcd_kongto_launch_cnc_display_upgrade_solution.html 301
+/posts/article_20260507_Mazak_CD1472D1M_LCD.html /posts/article_20260507_Mazak_CD1472D1M_LCD_Replacement.html 301
+/posts/article_20260522_Mazak_DR5614_LCD_CRT.html /posts/Mazak_DR5614_LCD_CNC_CRT_Replacement.html 301
+/posts/article_20260523_mdt962b_crt_lcd_upgrade_complete_replacement_solution.html /posts/article_20260523_Mitsubishi_MDT962B_Series_CRT_LCD_Upgrade_Solution.html 301
+
+# Missing PPTX
+/docs/FANUC_CRT至LCD升级改造技术分享.pptx /docs/FANUC_CRT_to_LCD_Upgrade_Technical_Sharing.pptx 301
+
+# Phase 0b: /en/docs/ → /docs/
+/en/docs/ /docs/ 301
+/en/docs/index.html /docs/ 301
+/en/docs/CNC_CRT_to_LCD_Complete_Guide_Kongto_Technology.pdf /docs/CNC_CRT_to_LCD_Complete_Guide_Kongto_Technology-EN.pdf 301
+/en/docs/CNC_to_LCD_Model_List.docx /docs/CNC_to_LCD_Model_List.docx 301
+/en/docs/FANUC_A61L-0001-0093_CRT_to_LCD.pdf /docs/FANUC_A61L-0001-0093_CRT_to_LCD.pdf 301
+/en/docs/FANUC_A61L-0001-0096.pdf /docs/FANUC_A61L-0001-0096.pdf 301
+/en/docs/FANUC_CRT_to_LCD_Upgrade_Technical_Sharing.pptx /docs/FANUC_CRT_to_LCD_Upgrade_Technical_Sharing.pptx 301
+/en/docs/Kongto_CRT_LCD_Upgrade_Guide.pdf /docs/Kongto_CRT_LCD_Upgrade_Guide.pdf 301
+/en/docs/MDT-1283_CRT_to_LCD_V2.62.pdf /docs/MDT-1283_CRT_to_LCD_V2.62-EN.pdf 301
+# /en/ -> / (EN site is at root, not /en/)
+# Individual /en/ pages already handled by meta-refresh in en/*.html
+
+# === Missing product pages redirects (broken links in GEO/articles) ===
+/products/heidenhain-be411-lcd-upgrade.html /products/heidenhain-bc110-lcd-upgrade.html 301
+/products/heidenhain-be211-lcd-upgrade.html /products/heidenhain-bc110-lcd-upgrade.html 301
+/products/fanuc-om-d-display-lcd-upgrade.html /brands/FANUC.html 301
+/products/okuma-osp-crt-lcd-upgrade.html /brands/OKUMA.html 301
+/products/siemens-6fc3998-7fa20-lcd-upgrade.html /products/siemens-6fc3988-7fa20-lcd-upgrade.html 301
+/products/fanuc-16i-18i-21i-lcd-upgrade.html /brands/FANUC.html 301
+/products/fanuc-a61l-0001-0077-lcd-upgrade.html /brands/FANUC.html 301
+/products/fanuc-a61l-0001-0078-lcd-upgrade.html /brands/FANUC.html 301
+/products/fanuc-a61l-0001-0087-lcd-upgrade.html /brands/FANUC.html 301
+/products/fanuc-a61l-0001-0136-lcd-upgrade.html /brands/FANUC.html 301
+/products/mazak-cd1472-d2m-lcd-upgrade.html /products/mazak-cd1472-lcd-upgrade.html 301
+/products/mazak-cd0910-dm-lcd-upgrade.html /brands/MAZAK.html 301
+/products/mazak-cd1283-d1m-lcd-upgrade.html /products/mazak-mdt1283b-lcd-upgrade.html 301
+/products/mazak-du3461g-l-lcd-upgrade.html /brands/MAZAK.html 301
+/products/mazak-t3021-ah-lcd-upgrade.html /brands/MAZAK.html 301
+/products/okuma-osp5020-crt-lcd-upgrade.html /products/okuma-osp5020-lcd-upgrade.html 301
+
+# === Missing zh product pages ===
+/zh/products/okuma-osp-crt-lcd-upgrade.html /zh/products/okuma-osp5000-lcd-upgrade.html 301
+
+# === KTV article case fix (links use _Custom_Industrial_Display.html, files have _custom_industrial_display.html) ===
+/posts/article_20260508_KTV104_Custom_Industrial_Display.html /posts/article_20260508_KTV104_custom_industrial_display.html 301
+/posts/article_20260508_KTV148_Custom_Industrial_Display.html /posts/article_20260508_KTV148_custom_industrial_display.html 301
+/posts/article_20260508_KTV800M_Custom_Industrial_Display.html /posts/article_20260508_KTV800M_custom_industrial_display.html 301
+/posts/article_20260508_KTV804_Custom_Industrial_Display.html /posts/article_20260508_KTV804_custom_industrial_display.html 301
+/posts/article_20260507_MDT1283B_LCD.html /posts/article_20260507_MDT1283B_LCD_Replacement.html 301
+/posts/article_20260507_Mazak_CD1472D1M_LCD_upgrade.html /posts/article_20260507_Mazak_CD1472D1M_LCD_Replacement.html 301
+/posts/article_20260507_MDT1283B_LCD_upgrade.html /posts/article_20260507_MDT1283B_LCD_Replacement.html 301
+/posts/faq_20260501_CNC_Display_Replacement_FAQ_TOP10_CN.html /zh/posts/faq_20260501_CNC_display_replacement_FAQ.html 301
+/posts/article_20260522_Mazak_DR5614_LCD_CRT_upgrade.html /posts/Mazak_DR5614_LCD_CNC_CRT_Replacement.html 301
+/zh/posts/Industrial_CNCDisplay_Troubleshooting_Repair_Guide.html /zh/posts/Industrial_CNC_Display_Troubleshooting_Repair_Guide.html 301
+
+# === Missing zh posts ===
+/zh/posts/fanuc-crt-to-lcd-step-by-step-guide.html /posts/fanuc-crt-to-lcd-step-by-step-guide.html 301
+
+# === Missing images (restored from old Worker rules) ===
+/images/mitsubishi-lcd-replacement.jpg /products/mitsubishi-bm09df-lcd-upgrade.html 301
+
+
+# === GSC 404 batch fix (2026-07-28): missing .html, date-paths, old blog URLs ===
+/products/a61l-0001-0093 /products/fanuc-a61l-0001-0093-lcd-upgrade.html 301
+/products/a61l-0001-0094 /products/fanuc-a61l-0001-0094-lcd-upgrade.html 301
+/products/mdt962b /products/mitsubishi-mdt962b-lcd-upgrade.html 301
+/products/a61l-0001-0093/upgrade_guide/2026-06-28 /products/fanuc-a61l-0001-0093-lcd-upgrade.html 301
+/products/a61l-0001-0093/compatibility/2026-06-28 /products/fanuc-a61l-0001-0093-lcd-upgrade.html 301
+/posts/buy-fanuc-a61l-online-2026-07-06 /products/fanuc-a61l-0001-0093-lcd-upgrade.html 301
+/posts/mazak-monitor-replacement-2026-07-06 /brands/MAZAK.html 301
+/posts/cnc-operator-panel-display-issue-2026-06-30 /posts/cnc-crt-troubleshooting-hub.html 301
+/posts/article_20260523_Mitsubishi_MDT962B_Series_CRT_LCD_Upgrade_Solution /posts/article_20260523_Mitsubishi_MDT962B_Series_CRT_LCD_Upgrade_Solution.html 301
+/posts/article_20260501_FANUC_0i系统显示器常见问题与解决方档.html /zh/posts/fanuc-0i-display-faq-zh.html 301
+
+# === Compatibility matrix missing product redirects ===
+/products/fanuc-c14c-1472df-lcd-upgrade.html /products/fanuc-a61l-0001-0094-lcd-upgrade.html 301
+/products/siemens-6fc5354-lcd-upgrade.html /products/siemens-6fc3988-7fa20-lcd-upgrade.html 301
+/products/siemens-sc1200-lcd-upgrade.html /products/siemens-sm1200-lcd-upgrade.html 301
+/products/okuma-osp500l-g-lcd-upgrade.html /products/okuma-osp5000-lcd-upgrade.html 301
+/products/heidenhain-bc120-lcd-upgrade.html /products/heidenhain-bc110-lcd-upgrade.html 301
+
+# === Old naming convention redirects (2026-07-31) ===
+/posts/fanuc-a61l-0001-0093-display-faq-en.html /posts/FANUC_A61L_0001_0093_Display_FAQ_Solutions.html 301
+/posts/cga-ega-to-rgbhv-industrial-display-retrofit-guide-zh.html /zh/posts/article_20260501_cga_ega_rgbhv_display_retrofit_to_industrial_practical_guide.html 301
+/posts/fanuc-0i-display-faq-solutions-zh.html /zh/posts/fanuc-0i-display-faq-solutions-zh.html 301
+/posts/fanuc-0i-display-faq-zh.html /zh/posts/fanuc-0i-display-faq-zh.html 301
+/posts/fanuc-a61l-0001-0093-display-faq-zh.html /zh/posts/fanuc-a61l-0001-0093-display-faq-zh.html 301
+/posts/fanuc-a61l-0001-0093-lcd-upgrade-guide-v2-zh.html /zh/posts/fanuc-a61l-0001-0093-lcd-upgrade-guide-v2-zh.html 301
+/posts/fanuc-crt-repair-vs-lcd-upgrade-cost-comparison-zh.html /posts/FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison.html 301
+/posts/fanuc-crt-to-lcd-kongto-case-study-zh.html /zh/posts/fanuc-crt-to-lcd-kongto-case-study-zh.html 301
+/posts/fanuc-crt-to-lcd-upgrade-complete-guide-zh.html /zh/posts/fanuc-crt-to-lcd-upgrade-complete-guide-zh.html 301
+/posts/industrial-cnc-display-troubleshooting-repair-guide-zh.html /zh/posts/industrial-cnc-display-troubleshooting-repair-guide-zh.html 301
+/posts/industrial-rgbhv-retrofit-cga-ega-to-hd-zh.html /zh/posts/industrial-rgbhv-retrofit-cga-ega-to-hd-zh.html 301
+/posts/industrial-video-display-smart-factory-kongto-zh.html /zh/posts/industrial-video-display-smart-factory-kongto-zh.html 301
+/posts/kongto-industrial-video-display-catalog-zh.html /zh/posts/kongto-industrial-video-display-catalog-zh.html 301
+/posts/mitsubishi-mdt962b-crt-lcd-replacement-zh.html /zh/posts/article_20260506_mitsubishi_mdt962b_crt_lcd_replacement.html 301
+/posts/mitsubishi-mdt962b-series-crt-lcd-upgrade-solution-zh.html /zh/posts/mitsubishi-mdt962b-series-crt-lcd-upgrade-solution-zh.html 301
+/posts/siemens-display-upgrade-cost-roi-analysis-zh.html /zh/posts/siemens-display-upgrade-cost-roi-analysis-zh.html 301
+/posts/siemens-sinumerik-display-troubleshooting-zh.html /zh/posts/siemens-sinumerik-display-troubleshooting-zh.html 301
+/posts/siemens-vs-fanuc-cnc-display-comparison-zh.html /zh/posts/siemens-vs-fanuc-cnc-display-comparison-zh.html 301
+/posts/video-signal-converter-buying-guide-zh.html /zh/posts/video-signal-converter-buying-guide-zh.html 301
+/posts/video-signal-converter-series-cga-ega-to-vga-zh.html /zh/posts/video-signal-converter-series-cga-ega-to-vga-zh.html 301
+/posts/video-signal-converters-in-cnc-zh.html /zh/posts/video-signal-converters-in-cnc-zh.html 301
+/zh/posts/article_20260507_Siemens_6FC3998-7FA20_LCD.html /zh/posts/article_20260507_Siemens_6FC3988-7FA20_LCD.html 301
+/en/posts/article_20260507_Siemens_6FC3998-7FA20_LCD.html /posts/article_20260507_Siemens_6FC3988-7FA20_LCD.html 301
+/posts/article_20260507_Siemens_6FC3998-7FA20_LCD.html /posts/article_20260507_Siemens_6FC3988-7FA20_LCD.html 301
+
+# 2026-08-08: 修复 meta-refresh 自循环壳页 (全站审计)
+/posts/article_20260507_Sharp_AIQA8DSP40_LCD.html /posts/article_20260507_Sharp_AIQA8DSP40_LCD_Replacement.html 301
+/posts/article_20260507_Sharp_AIQA8DSP40_LCD_upgrade.html /posts/article_20260507_Sharp_AIQA8DSP40_LCD_Replacement.html 301
+/posts/article_20260522_FANUC_A61L_0001_0097_LCD_CRT.html /posts/FANUC_A61L_0001_0097_LCD_CNC_CRT_Replacement.html 301
+/posts/article_20260522_FANUC_A61L_0001_0097_LCD_CRT_upgrade.html /posts/FANUC_A61L_0001_0097_LCD_CNC_CRT_Replacement.html 301
+/zh/posts/article_20260507_Sharp_AIQA8DSP40_LCD_upgrade.html /zh/posts/article_20260507_Sharp_AIQA8DSP40_LCD_Replacement.html 301
+/zh/posts/article_20260522_FANUC_A61L_0001_0097_LCD_CRT_upgrade.html /posts/FANUC_A61L_0001_0097_LCD_CNC_CRT_Replacement.html 301
+
+# 2026-08-08: 大写 Converter 变体 404 → 小写真文章 (审计遗留)
+/posts/article_20260509_GBS-8219_RGB_to_VGA_Converter.html /posts/article_20260509_GBS-8219_RGB_to_VGA_converter.html 301
+/posts/article_20260509_KT809_Industrial_Converter.html /posts/article_20260509_KT809_industrial_converter.html 301
+/posts/article_20260509_KT819_Industrial_Converter.html /posts/article_20260509_KT819_industrial_converter.html 301
+# 2026-08-08: /index.html 重复 URL → 目录形式 (审计遗留)
+/index.html / 301
+/products/index.html /products/ 301
+/posts/index.html /posts/ 301
+/docs/index.html /docs/ 301
+/brands/index.html /brands/ 301
+/zh/index.html /zh/ 301
+/zh/products/index.html /zh/products/ 301
+/zh/posts/index.html /zh/posts/ 301
+/zh/docs/index.html /zh/docs/ 301
+/zh/brands/index.html /zh/brands/ 301
+/posts/article_20260506_mitsubishi_bm09df_e60_lcd_replacement.html /posts/article_20260506_Mitsubishi_BM09DF_Industrial_Display_E60_TFT_Replacement.html 301
+/posts/article_20260506_mitsubishi_fcua_ct100_m500_lcd_replacement.html /posts/article_20260506_Mitsubishi_FCUA-CT100_Industrial_Display_M500_M520_TFT_Replacement.html 301
+/posts/article_20260506_mitsubishi_mdt962b_crt_lcd_replacement.html /posts/article_20260506_Mitsubishi_MDT962B_Industrial_LCD_CRT_Replacement.html 301
+/zh/posts/article_20260508_KTV104_Custom_Industrial_Display_CN.html /zh/posts/article_20260508_KTV104_custom_industrial_display.html 301
+/zh/posts/article_20260508_KTV800M_Custom_Industrial_Display_CN.html /zh/posts/article_20260508_KTV800M_custom_industrial_display.html 301
+/zh/posts/article_20260508_KTV804_Custom_Industrial_Display_CN.html /zh/posts/article_20260508_KTV804_custom_industrial_display.html 301
+/zh/posts/article_20260509_GBS_8219_RGB_to_VGA_Converter_CN.html /zh/posts/article_20260509_GBS-8219_RGB_to_VGA_converter.html 301
+/zh/posts/article_20260509_KT819_Industrial_Converter_CN.html /zh/posts/article_20260509_KT819_industrial_converter.html 301
+/zh/posts/cga-ega-to-rgbhv-industrial-display-retrofit-guide-zh.html /zh/posts/article_20260501_cga_ega_rgbhv_display_retrofit_to_industrial_practical_guide.html 301
+/zh/posts/mitsubishi-mdt962b-crt-lcd-replacement-zh.html /zh/posts/article_20260506_mitsubishi_mdt962b_crt_lcd_replacement.html 301
+/zh/posts/article_20260509_KT809_Industrial_Converter_CN.html /zh/posts/article_20260509_KT809_industrial_converter.html 301
+/zh/posts/custom_industrial_display_series_CN.html /zh/posts/custom_industrial_display_series.html 301
+/zh/products/fanuc-mdt947b-1a-lcd-upgrade.html /zh/products/fanuc-a61l-0001-0092-lcd-upgrade.html 301
+/zh/products/haas-9-pin-monochrome-lcd-upgrade.html /products/haas-9-pin-monochrome-lcd-upgrade.html 301
+/zh/products/haas-9pin-mono-crt-lcd-upgrade.html /products/haas-9-pin-monochrome-lcd-upgrade.html 301
+/zh/products/heidenhain-bc110-lcd-upgrade.html /products/heidenhain-bc110-lcd-upgrade.html 301
+/zh/products/mazak-mdt1283b-1a-lcd-upgrade.html /zh/products/mazak-mdt1283b-lcd-upgrade.html 301
+/zh/products/mitsubishi-mdt947b-lcd-upgrade.html /products/mitsubishi-mdt947b-lcd-upgrade.html 301
+/zh/products/okuma-osp7000-crt-lcd-upgrade.html /products/okuma-osp7000-crt-lcd-upgrade.html 301
+/zh/products/toshiba-d15cm-lcd-upgrade.html /products/toshiba-d15cm-lcd-upgrade.html 301
+/products/mitsubishi-tx-1450ab-lcd-upgrade.html /products/fanuc-a61l-0001-0074-lcd-upgrade.html 301
+/zh/products/mitsubishi-tx-1450ab-lcd-upgrade.html /zh/products/fanuc-a61l-0001-0074-lcd-upgrade.html 301
+# 2026-09-14 品牌纠正: KF-M7099H 是 Matsushita 件号(与 FANUC A61L-0001-0093 / Toshiba D9MM-11A 同一款), 非 Mitsubishi → slug 改名
+/products/mitsubishi-kf-m7099h-lcd-upgrade.html /products/matsushita-kf-m7099h-lcd-upgrade.html 301
+/zh/products/mitsubishi-kf-m7099h-lcd-upgrade.html /zh/products/matsushita-kf-m7099h-lcd-upgrade.html 301
+# 同批图库改名(仅该产品页引用), 老图 URL 补 301 防已收录图片 404
+/images/mitsubishi-kf-m7099h-lcd-upgrade_lcd_front_0.jpg /images/matsushita-kf-m7099h-lcd-upgrade_lcd_front_0.jpg 301
+/images/mitsubishi-kf-m7099h-lcd-upgrade_effect_1.jpg /images/matsushita-kf-m7099h-lcd-upgrade_effect_1.jpg 301
+/images/mitsubishi-kf-m7099h-lcd-upgrade_label_2.jpg /images/matsushita-kf-m7099h-lcd-upgrade_label_2.jpg 301
+/images/mitsubishi-kf-m7099h-lcd-upgrade_crt_3.jpg /images/matsushita-kf-m7099h-lcd-upgrade_crt_3.jpg 301
+/posts/Industrial_CNCDisplay_Troubleshooting_Repair_Guide.html /posts/Industrial_CNC_Display_Troubleshooting_Repair_Guide.html 301
+/posts/Industrial_Controller_Display_Troubleshooting_Maintenance_Guide.html /posts/Industrial_CNC_Display_Troubleshooting_Repair_Guide.html 301
+/posts/Industrial_RGBHV_Retrofit_Guide_CGA_EGA_to_HD.html /posts/Industrial_RGBHV_Signal_Analysis_CGA_EGA_to_HD_Display.html 301
+/posts/Industrial_Touchscreen_vs_Display_Difference_Selection.html /posts/Industrial_Display_Procurement_Selection_Guide.html 301
+/posts/Industrial_Video_Display_Smart_Factory_Kongto_Solution.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/posts/Shenzhen_Zhongtu_Industrial_Video_Display_Catalog.html /posts/Kongto_Technology_Industrial_Video_Display_Product_Catalog.html 301
+/posts/Shenzhen_Kongto_Industrial_Video_Display_Product_Catalog.html /posts/Kongto_Technology_Industrial_Video_Display_Product_Catalog.html 301
+/posts/Used_Display_Recycling_FAQ_TOP10.html /posts/Used_Industrial_Display_Recycling_FAQ_TOP10.html 301
+/posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Solution.html /posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Manual.html 301
+/posts/Video_Signal_Converter_Selection_Guide.html /posts/Video_Signal_Converter_Buying_Guide.html 301
+/posts/Video_Signal_Converters_in_CN_Control_Systems.html /posts/Video_Signal_Converters_in_CNC_Numerical_Control_Systems.html 301
+/posts/article_20260501_cga_ega_rgbhv_display_retrofit_to_industrial_practical_guide.html /posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html 301
+/posts/article_20260501_rgbhv_cga_ega_industrial_display_retrofit_complete-guide_from_to.html /posts/Industrial_RGBHV_Signal_Analysis_CGA_EGA_to_HD_Display.html 301
+/zh/posts/article_20260501_rgbhv_cga_ega_industrial_display_retrofit_complete-guide_from_to.html /zh/posts/industrial-rgbhv-retrofit-cga-ega-to-hd-zh.html 301
+/posts/article_20260508_KTV104_Custom_Industrial_Display_CN.html /zh/posts/article_20260508_KTV104_custom_industrial_display.html 301
+/posts/article_20260508_KTV148_Custom_Industrial_Display_CN.html /zh/posts/custom_industrial_display_series.html 301
+/posts/article_20260508_KTV800M_Custom_Industrial_Display_CN.html /zh/posts/article_20260508_KTV800M_custom_industrial_display.html 301
+/posts/article_20260508_KTV804_Custom_Industrial_Display_CN.html /zh/posts/article_20260508_KTV804_custom_industrial_display.html 301
+/posts/article_20260508_Mazak_C5470NS_CRT_LCD_Case.html /posts/article_20260508_Mazak_C5470NS.html 301
+/posts/article_20260521_FANUC_A61L_0001_0096_LCD.html /zh/posts/article_20260521_FANUC_A61L_0001_0096_LCD.html 301
+/posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Guide.html /zh/posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Guide.html 301
+/posts/faq_20260501_CNC_display_replacement_FAQ.html /zh/posts/faq_20260501_CNC_display_replacement_FAQ.html 301
+/posts/social_20260501_cnc_display_upgrade_market-trends_and_product-update.html /zh/posts/social_20260501_cnc_display_upgrade_market-trends_and_product-update.html 301
+/zh/posts/Beijing_Zhongbo_FANUC_LCD_Upgrade_Press_Release.html /posts/press_release_20260501_fanuc_lcd_kongto_launch_cnc_display_upgrade_solution.html 301
+/zh/posts/FANUC_0i_System_Display_Abnormality_Troubleshooting.html /posts/FANUC_0i_System_Display_Abnormality_Troubleshooting.html 301
+/zh/posts/FANUC_0i_System_Display_FAQ_Solutions.html /posts/FANUC_0i_System_Display_FAQ_Solutions.html 301
+/zh/posts/FANUC_A61L_0001_0093_Display_Abnormality_Troubleshooting.html /zh/products/fanuc-a61l-0001-0093-lcd-upgrade.html 301
+/zh/posts/FANUC_A61L_0001_0093_Display_FAQ_Solutions.html /zh/products/fanuc-a61l-0001-0093-lcd-upgrade.html 301
+/zh/posts/FANUC_A61L_0001_0093_LCD_CNC_Upgrade_Replacement.html /zh/products/fanuc-a61l-0001-0093-lcd-upgrade.html 301
+/zh/posts/FANUC_A61L_0001_0093_LCD_Display_Breathe_New_Life_CNC.html /zh/posts/article_20260503_FANUC_A61L_0001_0093_LCD.html 301
+/zh/posts/FANUC_A61L_0001_0096_LCD_CNC_Upgrade_Replacement.html /posts/FANUC_A61L_0001_0096_LCD_CNC_Upgrade_Replacement.html 301
+/zh/posts/FANUC_A61L_0001_0097_LCD_CNC_CRT_Replacement.html /posts/FANUC_A61L_0001_0097_LCD_CNC_CRT_Replacement.html 301
+/zh/posts/FANUC_CRT_Maintenance_vs_LCD_Upgrade_Module_Comparison.html /posts/FANUC_CRT_Maintenance_vs_LCD_Upgrade_Module_Comparison.html 301
+/zh/posts/FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison.html /posts/FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison.html 301
+/zh/posts/FANUC_CRT_Repair_vs_LCD_Upgrade_Cost_Comparison.html /posts/FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison.html 301
+/zh/posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html /posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html 301
+/zh/posts/FANUC_CRT_to_LCD_Upgrade_Guide.html /posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html 301
+/zh/posts/How_to_Retrofit_FANUC_CRT_to_LCD_Kongto_Case_Study.html /posts/How_to_Retrofit_FANUC_CRT_to_LCD_Kongto_Case_Study.html 301
+/zh/posts/Industrial_Controller_Display_Troubleshooting_Maintenance_Guide.html /zh/posts/Industrial_CNC_Display_Troubleshooting_Repair_Guide.html 301
+/zh/posts/Industrial_Display_Market_Trends_Brand_Comparison.html /zh/posts/social_20260501_cnc_display_upgrade_market-trends_and_product-update.html 301
+/zh/posts/Industrial_RGBHV_Retrofit_Guide_CGA_EGA_to_HD.html /zh/posts/Industrial_RGBHV_Signal_Analysis_CGA_EGA_to_HD_Display.html 301
+/zh/posts/Industrial_Touchscreen_vs_Display_Difference_Selection.html /zh/posts/Industrial_Display_Procurement_Selection_Guide.html 301
+/zh/posts/Industrial_Video_Display_Smart_Factory_Kongto_Solution.html /zh/posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/zh/posts/Kongto_Technology_Industrial_Video_Display_Product_Catalog.html /posts/Kongto_Technology_Industrial_Video_Display_Product_Catalog.html 301
+/zh/posts/Mazak_DR5614_LCD_CNC_CRT_Replacement.html /posts/Mazak_DR5614_LCD_CNC_CRT_Replacement.html 301
+/zh/posts/Nanjing_Zhongjing_FANUC_LCD_Upgrade_Press_Release.html /posts/press_release_20260501_fanuc_lcd_kongto_launch_cnc_display_upgrade_solution.html 301
+/zh/posts/Shenzhen_Zhongtu_FANUC_LCD_Retrofit_Press_Release.html /posts/press_release_20260501_fanuc_lcd_kongto_launch_cnc_display_upgrade_solution.html 301
+/zh/posts/Shenzhen_Zhongtu_Industrial_Video_Display_Catalog.html /posts/Kongto_Technology_Industrial_Video_Display_Product_Catalog.html 301
+/zh/posts/Used_Display_Recycling_FAQ_TOP10.html /posts/Used_Industrial_Display_Recycling_FAQ_TOP10.html 301
+/zh/posts/Used_Industrial_Display_Recycling_FAQ_TOP10.html /zh/posts/faq_20260501_CNC_display_replacement_FAQ.html 301
+/zh/posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Solution.html /zh/posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Manual.html 301
+/zh/posts/Video_Signal_Converter_Selection_Guide.html /zh/posts/Video_Signal_Converter_Buying_Guide.html 301
+/zh/posts/Video_Signal_Converter_Series_CGA_EGA_to_VGA_Solution.html /zh/posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Manual.html 301
+/zh/posts/Video_Signal_Converters_in_CN_Control_Systems.html /zh/posts/Video_Signal_Converters_in_CNC_Numerical_Control_Systems.html 301
+/zh/posts/article_20260501_FANUC_A61L_0001_0093_LCD.html /zh/products/fanuc-a61l-0001-0093-lcd-upgrade.html 301
+/zh/posts/article_20260501_fanuc_crt_lcd_cnc_display_upgrade_guide.html /posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html 301
+/zh/posts/article_20260501_fanuc_crt_lcd_display_to_kongto_practical_case-study.html /posts/How_to_Retrofit_FANUC_CRT_to_LCD_Kongto_Case_Study.html 301
+/zh/posts/article_20260506_Mitsubishi_BM09DF_Industrial_Display.html /posts/article_20260506_Mitsubishi_BM09DF_Industrial_Display_E60_TFT_Replacement.html 301
+/zh/posts/article_20260506_Mitsubishi_BM09DF_Industrial_Display_E60_TFT_Replacement.html /zh/posts/article_20260506_mitsubishi_bm09df_e60_lcd_replacement.html 301
+/zh/posts/article_20260506_Mitsubishi_MDT962B_Industrial_LCD_CRT_Replacement.html /zh/posts/article_20260506_mitsubishi_mdt962b_crt_lcd_replacement.html 301
+/zh/posts/article_20260507_MDT1283B_LCD_Replacement.html /posts/article_20260507_MDT1283B_LCD_Replacement.html 301
+/zh/posts/article_20260507_MDT1283B_LCD_upgrade.html /zh/posts/article_20260507_MDT1283B_LCD.html 301
+/zh/posts/article_20260507_Mazak_CD1472D1M_LCD_Replacement.html /zh/posts/article_20260507_Mazak_CD1472D1M_LCD.html 301
+/zh/posts/article_20260507_Mazak_CD1472D1M_LCD_upgrade.html /posts/article_20260507_Mazak_CD1472D1M_LCD_Replacement.html 301
+/zh/posts/article_20260508_Haas_CRT_LCD.html /zh/posts/article_20260508_Haas_CRT_LCD_Case.html 301
+/zh/posts/article_20260508_KTV148_Custom_Industrial_Display_CN.html /zh/posts/custom_industrial_display_series.html 301
+/zh/posts/article_20260508_Mazak_C5470NS.html /posts/article_20260508_Mazak_C5470NS.html 301
+/zh/posts/article_20260522_Mazak_DR5614_LCD_CRT_upgrade.html /posts/Mazak_DR5614_LCD_CNC_CRT_Replacement.html 301
+/zh/posts/article_20260523_Mitsubishi_MDT962B_Series_CRT_LCD_Upgrade_Solution.html /posts/article_20260523_Mitsubishi_MDT962B_Series_CRT_LCD_Upgrade_Solution.html 301
+/zh/posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html /zh/products/fanuc-a61l-0001-0093-lcd-upgrade.html 301
+/zh/posts/article_20260615_Mitsubishi_CNC_Display_Troubleshooting.html /posts/article_20260615_Mitsubishi_CNC_Display_Troubleshooting.html 301
+/zh/posts/article_20260615_Mitsubishi_CRT_vs_LCD_Comparison.html /posts/article_20260615_Mitsubishi_CRT_vs_LCD_Comparison.html 301
+/zh/posts/article_20260615_Mitsubishi_M70_M700_LCD_Upgrade_Guide.html /posts/article_20260615_Mitsubishi_M70_M700_LCD_Upgrade_Guide.html 301
+/zh/posts/comparison_20260501_fanuc_crt_vs_lcd_display_repair_upgrade_comparison.html /posts/comparison_20260501_fanuc_crt_vs_lcd_display_repair_upgrade_comparison.html 301
+/zh/posts/comparison_20260501_video_converter_buying_guide.html /zh/posts/Video_Signal_Converter_Buying_Guide.html 301
+/zh/posts/custom-industrial-display-series-zh.html /zh/posts/custom_industrial_display_series.html 301
+/zh/posts/fanuc-cnc-display-troubleshooting-decision-tree.html /posts/fanuc-cnc-display-troubleshooting-decision-tree.html 301
+/zh/posts/fanuc-display-compatibility-complete-guide.html /posts/fanuc-display-compatibility-complete-guide.html 301
+/zh/posts/faq_20260501_CNC_Display_Replacement_FAQ_TOP10_CN.html /zh/posts/faq_20260501_CNC_display_replacement_FAQ.html 301
+/zh/posts/faq_20260501_FANUC_0idisplay_faq.html /posts/faq_20260501_FANUC_0idisplay_faq.html 301
+/zh/posts/faq_20260501_fanuc_a61l_0001_0093_display_faq.html /zh/posts/article_20260503_FANUC_A61L_0001_0093_LCD.html 301
+/zh/posts/gbs-8219-rgb-to-vga-converter.html /zh/posts/article_20260509_GBS-8219_RGB_to_VGA_converter.html 301
+/zh/posts/kt809-industrial-converter.html /zh/posts/article_20260509_KT809_industrial_converter.html 301
+/zh/posts/kt819-industrial-converter.html /zh/posts/article_20260509_KT819_industrial_converter.html 301
+/zh/posts/mitsubishi-mdt962b-cnc-crt-to-lcd-upgrade-guide.html /zh/posts/mitsubishi-mdt962b-series-crt-lcd-upgrade-solution-zh.html 301
+/zh/posts/okuma-osp-crt-to-lcd-upgrade-guide.html /zh/posts/article_20260508_Okuma_5000_5020_CRT_LCD.html 301
+/zh/posts/siemens-display-upgrade-cost-roi-analysis.html /posts/siemens-display-upgrade-cost-roi-analysis.html 301
+/zh/posts/siemens-sinumerik-cnc-display-upgrade-complete-guide.html /posts/siemens-sinumerik-crt-to-lcd-upgrade-guide.html 301
+/zh/posts/siemens-sinumerik-crt-to-lcd-upgrade-guide.html /zh/posts/siemens-sinumerik-840c-crt-lcd-upgrade-zh.html 301
+/zh/posts/siemens-sinumerik-display-troubleshooting-guide.html /posts/siemens-sinumerik-crt-to-lcd-upgrade-guide.html 301
+/zh/posts/siemens-vs-fanuc-cnc-display-comparison.html /posts/siemens-vs-fanuc-cnc-display-comparison.html 301
+/zh/posts/used-display-recycling-faq-top10-zh.html /zh/posts/faq_20260501_CNC_display_replacement_FAQ.html 301
+/zh/products/9mvb3-0a/index.html /products/ 301
+/zh/products/a61l-0001-0094/index.html /products/fanuc-a61l-0001-0094-lcd-upgrade.html 301
+# 2026-11-27 删 stub 后补：目录形式与 index.html 形式是两条不同 URL，
+# Worker 只做精确匹配，不补这条则 /zh/products/x/ 从 200 变 404（实测）。
+/zh/products/9mvb3-0a/ /products/ 301
+/zh/products/a61l-0001-0094/ /products/fanuc-a61l-0001-0094-lcd-upgrade.html 301
+# 2026-11-27 实测 404 补承接：以下 20 条 URL 当前返回 404（历史删页未做 301），
+# 目标取自同型号现存页或 EN 页既有规则；zh 有同型号页时优先指 zh。
+/products/9mvb3-0a/index.html /products/ 301
+/products/9mvb3-0a/ /products/ 301
+/products/mazak-mdt947-lcd-upgrade.html /products/mitsubishi-mdt947b-lcd-upgrade.html 301
+/zh/products/fanuc-16i-18i-21i-lcd-upgrade.html /brands/FANUC.html 301
+/zh/products/fanuc-a61l-0001-0077-lcd-upgrade.html /brands/FANUC.html 301
+/zh/products/fanuc-a61l-0001-0078-lcd-upgrade.html /brands/FANUC.html 301
+/zh/products/fanuc-a61l-0001-0087-lcd-upgrade.html /brands/FANUC.html 301
+/zh/products/fanuc-om-d-display-lcd-upgrade.html /brands/FANUC.html 301
+/zh/products/heidenhain-be211-lcd-upgrade.html /products/heidenhain-bc110-lcd-upgrade.html 301
+/zh/products/heidenhain-be411-lcd-upgrade.html /products/heidenhain-bc110-lcd-upgrade.html 301
+/zh/products/mazak-cd0910-dm-lcd-upgrade.html /brands/MAZAK.html 301
+/zh/products/mazak-cd1283-d1m-lcd-upgrade.html /zh/products/mazak-mdt1283b-lcd-upgrade.html 301
+/zh/products/mazak-cd1472-d2m-lcd-upgrade.html /zh/products/mazak-cd1472-lcd-upgrade.html 301
+/zh/products/mazak-du3461g-l-lcd-upgrade.html /brands/MAZAK.html 301
+/zh/products/mazak-t3021-ah-lcd-upgrade.html /brands/MAZAK.html 301
+/zh/products/okuma-osp5020-crt-lcd-upgrade.html /zh/products/okuma-osp5020-lcd-upgrade.html 301
+/zh/products/siemens-6fc3998-7fa20-lcd-upgrade.html /zh/products/siemens-6fc3988-7fa20-lcd-upgrade.html 301
+/zh/products/siemens-8.4-inch-crt-lcd-upgrade.html /products/siemens-8.4-inch-crt-lcd-upgrade.html 301
+# 2026-11-29 删页承接：系统类页面（非显示器型号）撤下后，301 到同主题活页。
+# 6FC5103/6FC5203 无同主题内容，指品牌页；其余指同系统 CRT→LCD 指南。
+/products/siemens-6fc5103-lcd-upgrade.html /brands/Siemens.html 301
+/products/siemens-6fc5203-lcd-upgrade.html /brands/Siemens.html 301
+/products/fanuc-0m-0t-crt-lcd-upgrade.html /posts/fanuc-0m-0t-crt-to-lcd-upgrade-guide.html 301
+/products/siemens-810t-820t-lcd-upgrade.html /posts/siemens-810t-820t-crt-lcd-upgrade-guide.html 301
+/products/siemens-840c-840d-880-lcd-upgrade.html /posts/siemens-sinumerik-840c-crt-lcd-upgrade.html 301
+/zh/products/siemens-6fc5103-lcd-upgrade.html /zh/brands/Siemens.html 301
+/zh/products/siemens-6fc5203-lcd-upgrade.html /zh/brands/Siemens.html 301
+/zh/products/siemens-810t-820t-lcd-upgrade.html /zh/posts/siemens-810t-820t-crt-lcd-upgrade-guide.html 301
+/zh/products/siemens-840c-840d-880-lcd-upgrade.html /zh/posts/siemens-sinumerik-840c-crt-lcd-upgrade-zh.html 301
+# 2026-08-09 0093/0074 崩盘修复：合并双文章页 + 修0074 404
+/posts/FANUC_A61L_0001_0093_LCD_CNC_Upgrade_Replacement.html /posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html 301
+/posts/FANUC_A61L_0001_0074_LCD_CNC_Upgrade_Replacement.html /posts/article_20260503_FANUC_A61L_0001_0074_LCD.html 301
+# 2026-08-10 0093 蚕食池收敛：薄模板文章页(与B重复无独有价值) 301→B权威页
+/posts/article_20260501_fanuc_a61l_0001_0093_lcd_cnc_lcd_display_system_revitalize.html /posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html 301
+/zh/posts/article_20260501_fanuc_a61l_0001_0093_lcd_cnc_lcd_display_system_revitalize.html /zh/posts/article_20260503_FANUC_A61L_0001_0093_LCD.html 301
+/posts/FANUC_A61L_0001_0093_LCD_Display_Breathe_New_Life_CNC.html /posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html 301
+/posts/fanuc-a61l-0001-0074-crt-lcd-upgrade.html /posts/article_20260503_FANUC_A61L_0001_0074_LCD.html 301
+/posts/fanuc-a61l-0001-0074-lcd-upgrade.html /posts/article_20260503_FANUC_A61L_0001_0074_LCD.html 301
+/zh/docs/cnc-crt-to-lcd-complete-guide-kongto.pdf /docs/cnc-crt-to-lcd-complete-guide-kongto-CN.pdf 301
+/zh/docs/cnc-crt-to-lcd-cross-reference.pdf /docs/cnc-crt-to-lcd-cross-reference-CN.pdf 301
+/zh/docs/cnc-crt-to-lcd-model-list.pdf /docs/cnc-crt-to-lcd-model-list-CN.pdf 301
+/zh/docs/fanuc-a61l-0093-crt-fault-lcd-guide.pdf /docs/fanuc-a61l-0093-crt-fault-lcd-guide-CN.pdf 301
+/zh/docs/fanuc-a61l-0093-crt-lcd-teardown.pdf /docs/fanuc-a61l-0093-crt-lcd-teardown-CN.pdf 301
+/zh/docs/mazak-cd1472-crt-lcd-display.pdf /docs/mazak-cd1472-crt-lcd-display-CN.pdf 301
+/zh/docs/mitsubishi-m64-cnc-display-sl804.pdf /docs/mitsubishi-m64-cnc-display-sl804-CN.pdf 301
+# 2026-08-17 GSC 224页"自动重定向"真404修复：7条缺失旧URL补规则(活站逐条验证曾404)
+/posts/Custom_Industrial_Display_Series.htmlarticle_20260508_KTV148_Custom_Industrial_Display.html /posts/article_20260508_KTV148_custom_industrial_display.html 301
+/en/posts/Custom_Industrial_Display_Series.htmlarticle_20260508_KTV148_Custom_Industrial_Display.html /posts/article_20260508_KTV148_custom_industrial_display.html 301
+/en/posts/FANUC_A61L_0001_0095_LCD_CNC_Upgrade_Replacement.html /products/fanuc-a61l-0001-0095-lcd-upgrade.html 301
+/en/posts/article_20260501_FANUC_A61L_0001_0093_LCD_Revitalize_CNC.html /posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html 301
+/en/posts/fanuc-a61l-0001-0093-lcd-replacement.html /posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html 301
+/posts/article_20260506_Mitsubishi_BM09DF_E60_TFT_Replacement_CN.html /posts/article_20260506_Mitsubishi_BM09DF_Industrial_Display_E60_TFT_Replacement.html 301
+/en/posts/fanuc-a61l-0001-0097-lcd-replacement.html /posts/FANUC_A61L_0001_0097_LCD_CNC_CRT_Replacement.html 301
+/posts/mitsubishi-bm09df-lcd-replacement-zh-content.html /zh/posts/article_20260506_mitsubishi_bm09df_e60_lcd_replacement.html 301
+/en/posts/mitsubishi-bm09df-lcd-replacement-zh-content.html /zh/posts/article_20260506_mitsubishi_bm09df_e60_lcd_replacement.html 301
+# 2026-09-01 GSC 404 修复：8条en壳页断链 + 13条真404 → 正确落点
+/en/posts/article_20260501_industrial_video_display_in_smart-factory_key-role_and_kongto.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/en/posts/article_20260501_工业视频显示技术架构中的关键色彩与扫描线技术.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/en/posts/article_20260501_工业视频信号转换器在CNC控制系统中的应用.html /posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Manual.html 301
+/en/posts/article_20260501_工业显示器采购与工业显示器选型和进阶.html /posts/Industrial_Display_Procurement_Selection_Guide.html 301
+/en/posts/comparison_20260501_FANUC_CRTcrt_repair_vs_lcd_cost_comparison.html /posts/FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison.html 301
+/en/posts/faq_20260501_FANUC_0i系统显示异常排查大全.html /posts/FANUC_0i_System_Display_Abnormality_Troubleshooting.html 301
+/en/posts/faq_20260501_二手工业显示器回收常见问题TOP10.html /posts/Used_Industrial_Display_Recycling_FAQ_TOP10.html 301
+/en/posts/press_release_20260501_南京中晶科技发布FANUC全系列显示器LCDUpgrade%20Solutions.html /posts/press_release_20260501_fanuc_lcd_kongto_launch_cnc_display_upgrade_solution.html 301
+/posts/retrofitting-old-cnc-display-2026-07-02 /posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html 301
+/products/6fc3988-7fa20/troubleshooting /products/siemens-6fc3988-7fa20-lcd-upgrade.html 301
+/capture-order /contact.html 301
+/create-order /contact.html 301
+/press_release_20260501_fanuc_lcd_kongto_launch_cnc_display_upgrade_solution.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/comparison_20260501_fanuc_crt_vs_lcd_display_repair_upgrade_comparison.html /posts/FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison.html 301
+/faq_20260501_fanuc_a61l_0001_0093_display_faq.html /posts/FANUC_A61L_0001_0093_Display_FAQ_Solutions.html 301
+/posts/faq_20260501_fanuc_a61l_0001_0093_display_faq.html /posts/FANUC_A61L_0001_0093_Display_FAQ_Solutions.html 301
+/docs/技术干货_FANUC_A61L-0001-0093_CRT升级液晶全流程拆解.pdf /docs/fanuc-a61l-0093-crt-lcd-teardown-CN.pdf 301
+/posts/Video_Signal_Converter_Series_CGA_EGA_to_VGA_Solution.html /posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Manual.html 301
+/docs/老旧数控机床CRT改液晶全攻略_江图科技_.pdf /docs/cnc-crt-to-lcd-complete-guide-kongto-CN.pdf 301
+/posts/article_20260506_Mitsubishi_FCUA_CT100_M500_M520_TFT_Replacement_CN.html /posts/article_20260506_Mitsubishi_FCUA-CT100_Industrial_Display_M500_M520_TFT_Replacement.html 301
+/posts/press_release_20260501_Kongto%20Technology推出FANUC数控显示器LCD升级解决方案.html /posts/Industrial_Video_Display_Color_Scanning_Technology.html 301
+/posts/article_20260501_工业视频信号转换器在CNC控制系统中的应用.html /posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Manual.html 301
+/posts/mitsubishi-fcua-ct100-lcd-replacement-zh-content.html /zh/products/mitsubishi-fcua-ct100-lcd-upgrade.html 301
+# 2026-09-01 FANUC comparison 簇 301 合并：合并对象 → 权威页
+/posts/FANUC_CRT_to_LCD_Upgrade_Guide.html /posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html 301
+/posts/article_20260501_fanuc_crt_lcd_cnc_display_upgrade_guide.html /posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html 301
+/posts/article_20260501_fanuc_crt_lcd_display_to_kongto_practical_case-study.html /posts/How_to_Retrofit_FANUC_CRT_to_LCD_Kongto_Case_Study.html 301
+# 2026-09-01 P1 去冗余：cost comparison 簇 3 篇合并 → FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison 权威
+/posts/FANUC_CRT_Repair_vs_LCD_Upgrade_Cost_Comparison.html /posts/FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison.html 301
+/posts/cnc-monitor-replace-vs-repair-cost.html /posts/FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison.html 301
+/posts/crt-repair-vs-lcd-cost-truth.html /posts/FANUC_CRT_Repair_vs_LCD_Retrofit_Cost_Comparison.html 301
+# 2026-09-02 P1 去冗余 Cluster 3: 10个薄品牌指南页(guides/knowledge) 301 → posts 权威页
+/guides/fanuc-crt-to-lcd-guide.html /posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html 301
+/knowledge/fanuc-crt-to-lcd-replacement-guide.html /posts/FANUC_CRT_to_LCD_Upgrade_Complete_Guide.html 301
+/guides/mazak-crt-to-lcd-guide.html /posts/mazak-mazatrol-crt-to-lcd-upgrade-guide.html 301
+/knowledge/mazak-crt-to-lcd-retrofit-guide.html /posts/mazak-mazatrol-crt-to-lcd-upgrade-guide.html 301
+/guides/mitsubishi-crt-to-lcd-guide.html /posts/mitsubishi-mdt962b-cnc-crt-to-lcd-upgrade-guide.html 301
+/knowledge/mitsubishi-cnc-display-replacement-guide.html /posts/mitsubishi-mdt962b-cnc-crt-to-lcd-upgrade-guide.html 301
+/guides/siemens-crt-to-lcd-guide.html /posts/siemens-sinumerik-crt-to-lcd-upgrade-guide.html 301
+/knowledge/siemens-crt-to-lcd-upgrade-guide.html /posts/siemens-sinumerik-crt-to-lcd-upgrade-guide.html 301
+/knowledge/haas-crt-monitor-replacement-guide.html /posts/haas-vf-series-crt-monitor-troubleshooting-lcd-upgrade-guide.html 301
+/knowledge/okuma-crt-to-lcd-replacement-guide.html /posts/okuma-osp-crt-to-lcd-upgrade-guide.html 301
+# 2026-09-02 P1 去冗余 Cluster 4: Siemens 2合并源(complete-guide/troubleshooting) 301 → crt-to-lcd 权威页
+/posts/siemens-sinumerik-cnc-display-upgrade-complete-guide.html /posts/siemens-sinumerik-crt-to-lcd-upgrade-guide.html 301
+/posts/siemens-sinumerik-display-troubleshooting-guide.html /posts/siemens-sinumerik-crt-to-lcd-upgrade-guide.html 301
+# 2026-09-02 P1 去冗余 Cluster 5: mazak-mdt1283b-1a 产品页 301 → mazak-mdt1283b 权威页(desc 已含 MDT1283B-1A/MDT-1283-02, 零信息丢失)
+/products/mazak-mdt1283b-1a-lcd-upgrade.html /products/mazak-mdt1283b-lcd-upgrade.html 301
+# 2026-09-02 P1 去冗余 Cluster 6: Haas 9-pin 两处合并 → 权威页(文章=vf-series guide, 产品=9-pin-monochrome)
+/posts/haas-crt-monitor-troubleshooting.html /posts/haas-vf-series-crt-monitor-troubleshooting-lcd-upgrade-guide.html 301
+/products/haas-9pin-mono-crt-lcd-upgrade.html /products/haas-9-pin-monochrome-lcd-upgrade.html 301
+# 2026-09-02 GSC重复规范 404修复: FCUA-CT100 zh 混合大小写旧URL → 小写孪生(无内链/非sitemap, 历史URL补301)
+/zh/posts/article_20260506_Mitsubishi_FCUA-CT100_Industrial_Display_M500_M520_TFT_Replacement.html /zh/posts/article_20260506_mitsubishi_fcua_ct100_m500_lcd_replacement.html 301
+# 2026-09-02 GSC 404修复: faq FANUC_0i GBK乱码URL(解码=绯荤粺鏄剧ず寮傚父鎺掓煡澶у叏, 实为"系统显示异常排查大全") → Troubleshooting权威页
+/posts/faq_20260501_FANUC_0i%E7%BB%AF%E8%8D%A4%E7%B2%BA%E9%8F%84%E5%89%A7%E3%81%9A%E5%AF%AE%E5%82%9A%E7%88%B6%E9%8E%BA%E6%8E%93%E7%85%A1%E6%BE%B6%D1%83%E5%8F%8F.html /posts/FANUC_0i_System_Display_Abnormality_Troubleshooting.html 301
+/en/posts/faq_20260501_FANUC_0i%E7%BB%AF%E8%8D%A4%E7%B2%BA%E9%8F%84%E5%89%A7%E3%81%9A%E5%AF%AE%E5%82%9A%E7%88%B6%E9%8E%BA%E6%8E%93%E7%85%A1%E6%BE%B6%D1%83%E5%8F%8F.html /posts/FANUC_0i_System_Display_Abnormality_Troubleshooting.html 301
+# 2026-09-02 GSC 404修复: 0093 LCD旧文章 焅发错字URL → 0093权威 Complete_Guide
+/posts/article_20260501_FANUC_A61L_0001_0093_LCD液晶显示器_让老旧CNC数控系统焅发新活力.html /posts/article_20260526_FANUC_A61L_0001_0093_LCD_Upgrade_Complete_Guide.html 301
+# 2026-09-26 GSC 404修复: Custom_Industrial_Display_Series 首字母大写变体(GitHub Pages 区分大小写, 实际文件为小写) → 小写孪生
+/posts/Custom_Industrial_Display_Series.html /posts/custom_industrial_display_series.html 301
+/en/posts/Custom_Industrial_Display_Series.html /posts/custom_industrial_display_series.html 301
+# 2026-09-26 GSC 404修复: zh/workers 目录已移出仓库(522ff7e1, Pages path:'.' 永不发布), 该 URL 无文件可恢复 → zh 联系页
+/zh/workers/paypal-button-template.html /zh/contact.html 301
+# 2026-09-27 清理批量生成的孤儿 hub 页(782dd39c, 站内零引用/92天零展示) -> 同题已有落地页
+/hub/wholesale-industrial-lcd-monitors.html /wholesale.html 301
+/hub/cnc-monitor-suppliers.html /oem-supplier.html 301
+/hub/aftermarket-cnc-display-manufacturer.html /oem-supplier.html 301
+/hub/buy-cnc-monitor-replacement.html /products/ 301
+
+# 2026-09-27 合并 4 个 92 天 0 展示的同题薄页（CGA/EGA/TTL/RGB to VGA 信号转换）
+/posts/ttl-to-vga-signal-converter-cnc.html /posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Manual.html 301
+/posts/cga-ega-to-vga-industrial-converter.html /posts/Video_Signal_Conversion_System_CGA_EGA_to_VGA_Manual.html 301
+/posts/rgb-to-vga-industrial-converter-cnc.html /posts/Video_Signal_Converter_Buying_Guide.html 301
+/posts/comparison_20260501_video_converter_buying_guide.html /posts/Video_Signal_Converter_Buying_Guide.html 301
+# 2026-11-28 双斜杠外链兜底：Cloudflare 先把 // 归一化，worker 收到的已是 /products/products/...
+/products/products/fanuc-a02b-0200-c071-lcd-upgrade.html /products/fanuc-a02b-0200-c071-lcd-upgrade.html 301
+
+# 2026-11-29 撞库合并：MDT947B-1A 与 A61L-0001-0092 是同一块显示器（同一铭牌两个件号，
+# 0092 页已含件号识别段）→ 薄页 301 到 0092
+/products/fanuc-mdt947b-1a-lcd-upgrade.html /products/fanuc-a61l-0001-0092-lcd-upgrade.html 301
+# 2026-11-29 撞库合并：HAAS 12寸 9针 与 28HM-NM4 / 93-5220C 是同一块 12寸显示器 → 28hm 页
+/products/haas-12inch-9pin-crt-lcd-upgrade.html /products/haas-28hm-nm4-lcd-upgrade.html 301
+/zh/products/haas-12inch-9pin-crt-lcd-upgrade.html /zh/products/haas-28hm-nm4-lcd-upgrade.html 301
+
+# 2026-11-29 撞库合并：TX-1450ABA 铭牌 P/N=A61L-0001-0074#A、TX-1450AB5 铭牌 P/N=A61L-0001-0094
+# (实物铭牌合集照片 D:/工作资料/KONGTO/产品图片/FANUC/FANC系列标签型号集.jpg)。
+# 薄页拿裸 TX-1450AB 当型号卖，既不含件号也没写清两个变体，0074 页 FAQ 已逐条区分 → 301 到 0074
+/products/matsushita-tx1450ab-lcd-upgrade.html /products/fanuc-a61l-0001-0074-lcd-upgrade.html 301
+/zh/products/matsushita-tx1450ab-lcd-upgrade.html /zh/products/fanuc-a61l-0001-0074-lcd-upgrade.html 301

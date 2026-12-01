@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>FANUC CRT Screen Flickering Fix | Diagnosis & LCD Swap</title>
+<meta name="description" content="Fix flickering FANUC CRT displays. Diagnose causes: failing caps, flyback transformer, sync loss. Permanent LCD fix, plug-and-play, no parameter changes.">
+<link rel="canonical" href="https://cncdisplay.com/posts/fanuc-screen-flickering-crt-lcd-fix.html">
+<link rel="alternate" hreflang="en" href="https://cncdisplay.com/posts/fanuc-screen-flickering-crt-lcd-fix.html">
+<link rel="alternate" hreflang="x-default" href="https://cncdisplay.com/posts/fanuc-screen-flickering-crt-lcd-fix.html">
+<link rel="stylesheet" href="/css/style.css?v=13">
+<meta property="og:title" content="FANUC CRT Screen Flickering Fix — Complete Diagnosis & LCD Upgrade Guide">
+<meta property="og:description" content="Does your FANUC CRT display flicker, roll, or shake? Diagnose the root cause and learn why LCD replacement is the permanent fix. HONDA 20-pin plug-and-play.">
+<meta property="og:image" content="https://cncdisplay.com/images/fanuc-a61l-0001-0093-lcd-upgrade_lcd_front_0.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does flickering damage my CNC machine?","acceptedAnswer":{"@type":"Answer","text":"No — the flickering is in the CRT display only, not the CNC control. Your machine continues running. However, a failing flyback can cause arcing that trips HV shutdown, making the display go black."}},{"@type":"Question","name":"Can I use any LCD screen as replacement?","acceptedAnswer":{"@type":"Answer","text":"No. FANUC CRTs use specific video timing and signal levels (RGB TTL, 15.75 kHz). A generic LCD needs a signal converter. Kongto kits include matched driver boards pre-configured for FANUC."}},{"@type":"Question","name":"How long does shipping take?","acceptedAnswer":{"@type":"Answer","text":"International express shipping: 3-7 days worldwide. US, UK, Germany, Australia typically 4-6 business days. Stock ships within 24 hours."}},{"@type":"Question","name":"What if the LCD kit doesn't fit my machine?","acceptedAnswer":{"@type":"Answer","text":". Email a photo of your CRT label before ordering."}}]}</script>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.8;color:#1d1d1f;background:#fff;margin:0}
+article{max-width:800px;margin:2rem auto;padding:0 1.5rem}
+h1{font-size:2rem;color:#1a1a2e;margin-bottom:0.5rem}
+h2{font-size:1.4rem;color:#1a1a2e;margin:2rem 0 1rem;border-bottom:2px solid #e2e8f0;padding-bottom:0.5rem}
+.warning-box{background:#fff7ed;padding:1.25rem;border-radius:8px;border-left:4px solid #f97316;margin:1rem 0}
+.spec-table{width:100%;border-collapse:collapse;margin:1rem 0}
+.spec-table th{background:#1a1a2e;color:#fff;padding:10px 12px;text-align:left;border:1px solid #333}
+.spec-table td{padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top}
+.cta-box{background:#f0f7ff;border:2px solid #2563eb;border-radius:12px;padding:2rem;text-align:center;margin:2rem 0}
+.cta-btn{display:inline-block;background:#2563eb;color:#fff;padding:14px 32px;border-radius:8px;font-weight:700;font-size:1.1rem;text-decoration:none}
+.cta-btn:hover{background:#1d4ed8}
+.faq-item{border:1px solid #e2e8f0;border-radius:8px;margin:0.5rem 0;overflow:hidden}
+.faq-q{padding:14px 18px;font-weight:600;color:#1e40af;background:#f8fafc}
+.faq-a{padding:14px 18px;border-top:1px solid #e2e8f0}
+</style>
+</head>
+<body>
+
+<header>
+        <nav>
+            <a href="/" class="logo">Kongto Technology</a>
+            <div class="nav-links">
+                <a href="/">Home</a><a href="/compatibility-matrix.html">Compatibility</a>
+                <a href="/products/">Products</a>
+                <a href="/posts/">Articles</a>
+                <a href="/case-studies.html">Cases</a>
+                <a href="/docs/">Downloads</a>
+                <a href="/about.html">About</a>
+                <a href="/quote.html" class="text-accent">Get Quote</a>
+            </div>
+            <a href="/search.html" class="nav-search">🔍 Search</a>
+            <div class="lang-switch">
+<a href="/posts/fanuc-screen-flickering-crt-lcd-fix.html" lang="en">English</a>
+</div>
+        </nav>
+    </header>
+
+<article>
+
+<h1>FANUC CRT Screen Flickering — Diagnose the Cause & Upgrade to LCD</h1>
+    <p class="cluster-cta mt-11"><a href="/quote.html" class="btn-orange">Buy Now &rarr;</a></p>
+
+<p><strong>FANUC CRT flickering</strong> is one of the most common failure modes on legacy CNC machines. The screen rolls, shakes, or flashes intermittently — making it impossible to read tool positions, program blocks, or alarms. Over 60% of FANUC 0/0i/16i/18i/21i series displays older than 12 years develop this issue.</p>
+
+<p>This guide walks through a 4-step diagnosis and explains why LCD replacement — not CRT repair — is the cost-effective permanent fix.</p>
+
+<div class="warning-box">
+<p><strong>CRT high-voltage warning:</strong> CRT anode voltages reach 15-28 kV and remain charged after power-off. Always discharge before handling. If unsure, hire a qualified technician.</p>
+</div>
+
+<div class="box-amber">
+<strong>&#x26a0;&#xfe0f; Quick Answer:</strong> FANUC A61L-0001 CRTs (9-inch, 12-inch, or 14-inch models) are replaced with a matching industrial TFT-LCD module using the original Honda MR-20M 20-pin interface. LED backlight, plug-and-play, no parameter changes. From <strong>$175</strong> outright. 2-year warranty.
+</div>
+<h2>Why Your FANUC CRT is Flickering</h2>
+
+<p>CRT flickering has three primary causes:</p>
+
+<table class="spec-table">
+<thead><tr><th>Symptom</th><th>Most Likely Cause</th><th>CRT Repair</th><th>LCD Fix</th></tr></thead>
+<tbody>
+<tr><td>Vertical roll (picture scrolls up/down)</td><td>Vertical sync signal loss / deflection IC failure</td><td>$50-100, temporary</td><td>Permanent</td></tr>
+<tr><td>Horizontal shake/jitter</td><td>Failing electrolytic capacitors in power supply (dried after 10-15 yr)</td><td>$15-30 (cap kit), 2-5 yr life</td><td>Permanent</td></tr>
+<tr><td>Full-screen brightness flash</td><td>Flyback transformer HV arcing / CRT socket corrosion</td><td>$80-200, hard to source parts</td><td>Permanent</td></tr>
+<tr><td>Intermittent flickering</td><td>Loose HONDA 20-pin connector, cold solder joint</td><td>$30-80, if found early</td><td>Permanent</td></tr>
+</tbody>
+</table>
+
+<h2>The 4-Step Diagnosis Routine</h2>
+
+<h3>Step 1: Observe the flickering pattern</h3>
+<p>Vertical roll = sync signal path problem. Horizontal shake = power supply capacitors. Full flash = flyback transformer HV. Take a 30-second phone video to identify the pattern.</p>
+
+<h3>Step 2: Check the HONDA 20-pin cable</h3>
+<p>FANUC A61L CRTs use a standard HONDA 20-pin connector. Reseat both ends. Look for bent pins or corrosion. A poor connection is the cheapest fix — but even if it works, CRT wear continues.</p>
+
+<h3>Step 3: Listen for audio cues</h3>
+<ul>
+<li><strong>Normal:</strong> Faint 15.75 kHz whine — CRT is working</li>
+<li><strong>Buzzing/sizzling:</strong> Flyback transformer arcing — needs replacement soon</li>
+<li><strong>Ticking/clicking:</strong> HV shutdown cycling — immediate replacement needed</li>
+<li><strong>Silent:</strong> No HV — CRT is dead</li>
+</ul>
+
+<h3>Step 4: Test with a substitute display</h3>
+<p>Connect a known-working display to the same CNC control. If it works cleanly, the problem is in your CRT — not the CNC system. A Kongto LCD test unit can confirm this in 5 minutes.</p>
+
+<h2>CRT Repair vs LCD Upgrade — Cost Reality</h2>
+
+<table class="spec-table">
+<thead><tr><th>Factor</th><th>CRT Repair</th><th>Kongto LCD Upgrade</th></tr></thead>
+<tbody>
+<tr><td>Parts cost</td><td>$15-30 (caps) + $50-150 (flyback)</td><td>$175-$479 (complete kit)</td></tr>
+<tr><td>Labor cost</td><td>$80-200 (technician)</td><td>$0 (30-min DIY)</td></tr>
+<tr><td>Downtime</td><td>2-7 days</td><td>30 minutes</td></tr>
+<tr><td>Result lifespan</td><td>1-3 years</td><td>8-10 years (50,000+ hr)</td></tr>
+<tr><td>Warranty</td><td>None on used parts</td><td>2-Year Warranty + lifetime support</td></tr>
+<tr><td>Image quality</td><td>Same dim/blurry CRT</td><td>800x600+ resolution, 350 cd/m2</td></tr>
+</tbody>
+</table>
+
+<div class="cta-box">
+<h3>Stop fixing — upgrade permanently</h3>
+<p>Kongto LCD kits replace your flickering FANUC CRT in 30 minutes. HONDA 20-pin direct connect — no wiring changes, no parameter modifications.</p>
+<a href="/products/fanuc-a61l-0001-0093-lcd-upgrade.html" class="cta-btn">Buy FANUC A61L LCD Kit</a>
+<p class="fs-sm-mt075">2-year warranty</p>
+</div>
+
+<h2>Which LCD Kit Fits Your FANUC CRT?</h2>
+
+<table class="spec-table">
+<thead><tr><th>Your CRT Model</th><th>Size</th><th>LCD Kit</th><th>Price</th></tr></thead>
+<tbody>
+<tr><td>A61L-0001-0072</td><td>9-inch</td><td>KTO-F0072</td><td><a href="/products/fanuc-a61l-0001-0072-lcd-upgrade.html">$480</a></td></tr>
+<tr><td>A61L-0001-0092</td><td>9-inch</td><td>KTO-F0092</td><td><a href="/products/fanuc-a61l-0001-0092-lcd-upgrade.html">$280</a></td></tr>
+<tr><td>A61L-0001-0093</td><td>9-inch</td><td>KTO-F0093</td><td><a href="/products/fanuc-a61l-0001-0093-lcd-upgrade.html">$175</a></td></tr>
+<tr><td>A61L-0001-0095</td><td>9-inch</td><td>KTO-F0095</td><td><a href="/products/fanuc-a61l-0001-0095-lcd-upgrade.html">$199</a></td></tr>
+<tr><td>A61L-0001-0086</td><td>9-inch</td><td>KTO-F0086</td><td><a href="/products/fanuc-a61l-0001-0086-lcd-upgrade.html">$280</a></td></tr>
+<tr><td>A61L-0001-0074</td><td>14-inch</td><td>KTO-F0074</td><td><a href="/products/fanuc-a61l-0001-0074-lcd-upgrade.html">$299</a></td></tr>
+<tr><td>A61L-0001-0094</td><td>14-inch</td><td>KTO-F0094</td><td><a href="/products/fanuc-a61l-0001-0094-lcd-upgrade.html">$299</a></td></tr>
+<tr><td>A61L-0001-0096</td><td>14-inch</td><td>KTO-F0096</td><td><a href="/products/fanuc-a61l-0001-0096-lcd-upgrade.html">$350</a></td></tr>
+<tr><td>A61L-0001-0097</td><td>14-inch</td><td>KTO-F0097</td><td><a href="/products/fanuc-a61l-0001-0097-lcd-upgrade.html">$350</a></td></tr>
+<tr><td>A61L-0001-0076 / 0078</td><td>12-inch</td><td>KTO-F0076</td><td><a href="/products/fanuc-a61l-0001-0076-lcd-upgrade.html">$280</a></td></tr>
+</tbody>
+</table>
+
+<p>Don't see your model? Check our <a href="/compatibility-matrix.html">full compatibility database</a> (100+ models across 12 brands). Or <a href="/quote.html">send us a photo</a> of your CRT label for instant confirmation.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item"><div class="faq-q">Does flickering damage my CNC machine?</div><div class="faq-a">No — the flickering is in the CRT display only, not the CNC control. Your machine continues running. However, a failing flyback can cause arcing that trips HV shutdown, making the display go black.</div></div>
+<div class="faq-item"><div class="faq-q">Can I use any LCD screen as replacement?</div><div class="faq-a">No. FANUC CRTs use specific video timing and signal levels (RGB TTL, 15.75 kHz). A generic LCD needs a signal converter. Kongto kits include matched driver boards pre-configured for FANUC.</div></div>
+<div class="faq-item"><div class="faq-q">How long does shipping take?</div><div class="faq-a">International express shipping: 3-7 days worldwide. US, UK, Germany, Australia typically 4-6 business days. Stock ships within 24 hours.</div></div>
+<div class="faq-item"><div class="faq-q">What if the LCD kit doesn't fit my machine?</div><div class="faq-a">. Email a photo of your CRT label before ordering. </div></div>
+
+</article>
+
+<footer class="cta-band-dark">
+<p>&copy; Kongto Technology — <a href="/about.html" class="text-blue-soft">About</a> | <a href="/privacy.html" class="text-blue-soft">Privacy</a> | <a href="/contact.html" class="text-blue-soft">Contact</a></p>
+<p style="margin-top:0.5rem;font-size:0.85rem;">2-year warranty on all LCD modules &middot; Lifetime technical support</p>
+</footer>
+
+</body>
+</html>

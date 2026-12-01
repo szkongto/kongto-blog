@@ -1,0 +1,128 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  # 失败后要重新部署必须开新 run: 重跑(re-run)会在同一 run 里再上传一份
+  # github-pages artifact, deploy-pages 报 "Multiple artifacts ... count is 2" 直接失败。
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  # 必须排队而不是取消: 取消正在跑的 workflow 不会撤掉它已提交给 Pages 的
+  # deployment, 后一次运行会以 400 "due to in progress deployment" 失败
+  # (2026-11-26 连推两次实测)。排队等前一次真正落地再部署。
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # 需要 HEAD~1 来算本次改动页，IndexNow 只推变化，不整站重推
+          fetch-depth: 2
+          lfs: false
+          submodules: false
+
+      - name: Sync shared templates (nav/footer)
+        run: python .github/scripts/sync_templates.py
+
+      - name: Validate internal links
+        run: python .github/scripts/check_links_ci.py
+
+      # 硬门禁：site_checker / redirect / link / 5入口 / page_standard /
+      # aggressive_dup / model_naming / image_size / llms_index
+      # 拦住就说明这次 push 有问题，宁可不部署也别把坏内容发上去。
+      - name: Full gate
+        run: python scripts/full_gate.py --quick
+
+      # 只发布站点文件。此前上传 path '.'（仓库根即站点根），导致
+      # scripts/ 、CLAUDE.md 、seo_reports/ 、backlinks_output/ 、tmp_*.txt
+      # 等内部资料全部成为公网 URL。该步骤构建 _site/ 并自检引用完整性，
+      # 产物缺页面会直接让部署失败。
+      - name: Build deploy artifact
+        run: python scripts/build_site_artifact.py
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: '_site'
+          # v4/v5 默认剔除点开头的文件, _site/.well-known/security.txt 与
+          # .nojekyll 会被悄悄丢掉。v5 才提供这个开关, 必须显式打开。
+          include-hidden-files: true
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      # GitHub 的 run artifact API 有最终一致性延迟: upload-pages-artifact 刚报
+      # success, deploy-pages 下一秒查询却返回
+      # 'No artifacts named "github-pages" were found for this workflow run'
+      # (2026-11-26 实测, 同时 gh api 能查到那份 55MB artifact)。
+      # 失败就重试一次, 两次都失败才让 pipeline 红。
+      - name: Retry deploy to GitHub Pages
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+
+      - name: Fail if both deploy attempts failed
+        if: steps.deployment.outcome == 'failure' && steps.deployment_retry.outcome == 'failure'
+        run: |
+          echo "Page deployment failed twice"
+          exit 1
+
+      # Bing 是当前唯一稳定的自然搜索来源，但过去没有自动提交渠道：
+      # 一次性脚本留在 _archive/ 里，从未接进部署。
+      # 只推本次 push 改动的页面，先验线上 200 再推；失败不阻断部署。
+      - name: Push changed URLs to IndexNow
+        continue-on-error: true
+        run: python scripts/push_indexnow.py --base HEAD~1
+
+      # 部署完自己 curl 一遍本次改动的页面。CI success 只证明 artifact 传上去了,
+      # 不代表 Pages 已经切到线上 (切换窗口有瞬态 404, 2026-11-28 实证)。
+      # 这里失败就让整条 run 红, 不允许"以为上线了"。
+      - name: Verify changed pages live
+        run: python scripts/verify_live.py --base HEAD~1
+
+  deploy-worker:
+    needs: deploy
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate Worker from _redirects
+        run: python scripts/gen_redirect_worker.py
+
+      - name: Deploy Worker to Cloudflare
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+        run: |
+          RESULT=$(curl -s -X PUT \
+            "https://api.cloudflare.com/client/v4/accounts/${CF_ACCOUNT_ID}/workers/scripts/cncdisplay-redirect" \
+            -H "Authorization: Bearer ${CF_API_TOKEN}" \
+            -H "Content-Type: application/javascript" \
+            --data-binary "@cloudflare-worker.js")
+          echo "$RESULT"
+          echo "$RESULT" | python3 -c "import sys,json; d=json.load(sys.stdin); exit(0 if d.get('success') else (print(d.get('errors')) or 1))" || exit 1
