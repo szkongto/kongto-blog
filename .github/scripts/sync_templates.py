@@ -46,6 +46,45 @@ SKIP_DIRS = {'.git', '.github', '_archive_audit', 'node_modules',
              'backlinks_output', 'backlinks_daily', '.claude'}
 
 
+def _norm(path):
+    path = path.strip().lower().split('#')[0].split('?')[0].lstrip('/')
+    if path.endswith('/index.html'):
+        path = path[: -len('index.html')]
+    elif path == 'index.html':
+        path = ''
+    return path.rstrip('/')
+
+
+def load_dead_sources():
+    """_redirects 死源（源路径 301 到另一页）：改了也到不了线上。
+
+    以前每轮同步都会重写这些文件的 footer，CI 随后被
+    check_dead_source_edits 拦下（本地是干净的，CI 是脏的，门禁只在 CI 炸）。
+    直接跳过——它们不会作为页面被访问。
+    """
+    dead = set()
+    rf = ROOT / '_redirects'
+    if not rf.exists():
+        return dead
+    for line in rf.read_text(encoding='utf-8').splitlines():
+        line = line.strip()
+        if not line or line.startswith('#'):
+            continue
+        parts = line.split()
+        if len(parts) < 2:
+            continue
+        code = parts[2] if len(parts) > 2 else '301'
+        if code not in ('301', '302'):
+            continue
+        src = _norm(parts[0])
+        if src != _norm(parts[1]):
+            dead.add(src)
+    return dead
+
+
+DEAD_SOURCES = load_dead_sources()
+
+
 def load_template(name):
     path = TEMPLATES / name
     if path.exists():
@@ -149,6 +188,9 @@ def main():
 
     for html_file in sorted(html_files):
         rel = str(html_file.relative_to(ROOT)).replace('\\', '/')
+
+        if _norm(rel) in DEAD_SOURCES:
+            continue
 
         with open(html_file, 'r', encoding='utf-8', errors='ignore') as f:
             content = f.read()
