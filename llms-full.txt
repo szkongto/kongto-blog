@@ -2,9 +2,9 @@
 
 ## Kongto Technology (Jiangtu Technology)
 Industrial Video Display Solutions - CNC CRT-to-LCD Retrofit, Video Signal Converters, Custom Industrial Displays
-Total indexed pages: 353
+Total indexed pages: 357
 
-## Main Pages (23)
+## Main Pages (25)
 - [CNC Monitor & LCD Screen Replacement | CRT to LCD](https://cncdisplay.com/)
 - [About Us — Factory Direct CNC CRT to LCD | Kongto Technology](https://cncdisplay.com/about.html)
 - [Kongto Technical Team | 12 Years Display Expert](https://cncdisplay.com/author.html)
@@ -22,6 +22,8 @@ Total indexed pages: 353
 - [Articles | Kongto Technology](https://cncdisplay.com/posts/)
 - [CNC CRT to LCD Upgrade Pricing | FANUC Mitsubishi Siemens](https://cncdisplay.com/pricing.html)
 - [Privacy Policy | Kongto Technology](https://cncdisplay.com/privacy.html)
+- [Shipping Policy | Kongto Technology](https://cncdisplay.com/shipping.html)
+- [Returns & Refund Policy | Kongto Technology](https://cncdisplay.com/returns.html)
 - [CNC Display Products | CRT to LCD Replacement by Brand](https://cncdisplay.com/products/)
 - [CNC LCD Module Quality Testing Process | Kongto Technology](https://cncdisplay.com/quality-testing.html)
 - [CNC Display Price Quote | FANUC Mitsubishi Siemens LCD Upgrade Kits](https://cncdisplay.com/quote.html)
@@ -29,7 +31,7 @@ Total indexed pages: 353
 - [Terms of Service | Kongto Technology](https://cncdisplay.com/terms.html)
 - [CNC Display Wholesale & OEM | Bulk Pricing | Kongto Technology](https://cncdisplay.com/wholesale.html)
 
-## Main Pages (中文) (18)
+## Main Pages (中文) (20)
 - [源头工厂 CNC CRT 转 LCD | 十余年工控显示 | 非标信号定制 | 深圳江图科技](https://cncdisplay.com/zh/)
 - [关于江图科技 | 12年专注CNC工业显示器升级改造 | 深圳江图科技](https://cncdisplay.com/zh/about.html)
 - [CNC显示器品牌升级方案 - FANUC/三菱/西门子/CRT转LCD | 江图科技](https://cncdisplay.com/zh/brands/)
@@ -43,6 +45,8 @@ Total indexed pages: 353
 - [CNC工业显示器专业术语词汇表 | CRT/LCD/CGA/EGA/VGA | 江图科技](https://cncdisplay.com/zh/glossary.html)
 - [文章列表 | 深圳市江图科技有限公司](https://cncdisplay.com/zh/posts/)
 - [隐私政策 | 深圳市江图科技有限公司](https://cncdisplay.com/zh/privacy.html)
+- [配送政策 | 深圳市江图科技有限公司](https://cncdisplay.com/zh/shipping.html)
+- [退换货政策 | 深圳市江图科技有限公司](https://cncdisplay.com/zh/returns.html)
 - [产品中心 — CNC显示器解决方案 | 江图科技](https://cncdisplay.com/zh/products/)
 - [获取报价 — CNC 显示器升级方案 | Kongto 江图科技](https://cncdisplay.com/zh/quote.html)
 - [CNC CRT改LCD资源下载中心 | 安装手册·接线图·选购指南](https://cncdisplay.com/zh/resources.html)
