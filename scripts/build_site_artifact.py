@@ -26,6 +26,7 @@ OUT = ROOT / "_site"
 INCLUDE_DIRS = [
     "zh", "products", "posts", "images", "brands", "css",
     "docs", "guides", "knowledge", "hub", ".well-known",
+    "feeds",
 ]
 
 # 根目录必须随产物发布的文件
