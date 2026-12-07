@@ -2398,7 +2398,7 @@ Email: info@cncdisplay.com | Phone: +86-13686889647
 
 ### Terms of Service | Kongto Technology
 URL: https://cncdisplay.com/terms.html
-Description: Kongto Technology terms of service - product warranty, warranty and technical support.
+Description: Kongto Technology terms of service - product warranty, returns, and technical support.
 
 #### Terms of Service
 
@@ -29463,7 +29463,7 @@ Stock Availability | Dispatched within 1 business day | Varies, may require lead
 Custom Orders | Send requirements; feasibility confirmed before quotation | Standard products only |
 Tech Support | WhatsApp + Email + WeChat | Limited to warranty period |
 Supply Model | Supplier — we source and supply | Reseller |
-Siemens Models Covered | 6FC3988, 6FC3988, 6FC5103, 6FC5203, SM0901, SM1200, 8.4" | 810, 840C, 840D, 880, SM1200 |
+Siemens Models Covered | 6FC3988, 6FC5103, 6FC5203, SM0901, SM1200, 8.4" | 810, 840C, 840D, 880, SM1200 |
 Payment Terms | T/T, PayPal, credit card, Western Union | Credit card, PayPal |
 Shipping Time | 4-10 business days to US, Canada, UK, EU, Japan, Korea, Singapore; 8-20 elsewhere | 5-15 business days |
 
