@@ -376,7 +376,7 @@ View Haas Solutions
 
 ##### Toshiba
 
-D9MM-11A, D14CM-01A series. OEM equivalent of FANUC A61L-0001-0093 / A61L-0001-0096. For FANUC 0/0i/16/18 series CNC.
+D9MM-11A, D14CM-01A series. cross-reference equivalent of FANUC A61L-0001-0093 / A61L-0001-0096. For FANUC 0/0i/16/18 series CNC.
 
 View Toshiba Solutions
 
@@ -625,7 +625,7 @@ Mazak Fusion 640 series | KTO-MDT1283 | 10.4" TFT-LCD, 3-row 15-pin (6-pin used)
 
 What if my CRT model is not in the comparison table?▼
 
-Send a photo of your CRT display label to info@cncdisplay.com. Our engineers will confirm compatibility and provide a quote. Custom and OEM solutions (brand logo printing) are also available.
+Send a photo of your CRT display label to info@cncdisplay.com. Our engineers will confirm compatibility and provide a quote. Custom and custom solutions (brand logo printing) are also available.
 
 Will the LCD replacement fit the original mounting holes?▼
 
@@ -672,7 +672,7 @@ Find the right plug-and-play LCD replacement. Type a model number to search inst
 
 ⚡ Plug & Play
 
-The CNC CRT to LCD compatibility matrix is a cross-reference tool mapping OEM CRT display part numbers to their industrial TFT-LCD replacement modules. Since FANUC, Mitsubishi, Siemens, Mazak, Okuma, and Haas have all discontinued CRT production, machine shops face rising maintenance costs. Kongto LCD upgrade modules are direct-fit, plug-and-play replacements preserving original mounting dimensions and signal connectors (HONDA 20-pin, Mitsubishi 10-pin edge, Siemens 2-row 16-pin, Mazak 3-row 15-pin) with no CNC parameter changes. Each replacement delivers 800×600+ resolution at 350-450cd/m² brightness with per-datasheet lifespan — versus 640×400 and ~200 cd/m² for the original CRT. All products include a 2-year warranty and technical support.
+The CNC CRT to LCD compatibility matrix is a cross-reference tool mapping original CRT display part numbers to their industrial TFT-LCD replacement modules. Since FANUC, Mitsubishi, Siemens, Mazak, Okuma, and Haas have all discontinued CRT production, machine shops face rising maintenance costs. Kongto LCD upgrade modules are direct-fit, plug-and-play replacements preserving original mounting dimensions and signal connectors (HONDA 20-pin, Mitsubishi 10-pin edge, Siemens 2-row 16-pin, Mazak 3-row 15-pin) with no CNC parameter changes. Each replacement delivers 800×600+ resolution at 350-450cd/m² brightness with per-datasheet lifespan — versus 640×400 and ~200 cd/m² for the original CRT. All products include a 2-year warranty and technical support.
 
 Brand | Original CRT Model | Size/Type | CNC System | LCD Replacement | Resolution | Guide |
 
@@ -693,9 +693,9 @@ FANUC | MDT947B-1A | 9" Monochrome CRT | FANUC 0/0i | Kongto 8" TFT-LCD | 800x60
 FANUC | MDT947B-2B | 9" Monochrome CRT | FANUC 0/0i | Kongto 8" TFT-LCD | 800x600 | View Guide → |
 FANUC | MDT947B-2A | 9" Monochrome CRT | FANUC 0/0i | Kongto 8" TFT-LCD | 800x600 | View Guide → |
 FANUC | D9MM-11A-0093 | 9" Monochrome CRT | FANUC 0/0i | Kongto 8" TFT-LCD | 800x600 | View Guide → |
-Toshiba | D9MM-11A | 9" Monochrome CRT | FANUC 0/0i (OEM) | Kongto 8" TFT-LCD | 800x600 | View Guide → |
-Toshiba | D14CM-01A | 14" Color CRT | FANUC 16/18 (OEM) | Kongto 12.1" TFT-LCD | 1024x768 | View Guide → |
-Matsushita | KF-M7099H | 9" Monochrome CRT | FANUC 0/0i (OEM) | Kongto 8" TFT-LCD | 800x600 | View Guide → |
+Toshiba | D9MM-11A | 9" Monochrome CRT | FANUC 0/0i (original) | Kongto 8" TFT-LCD | 800x600 | View Guide → |
+Toshiba | D14CM-01A | 14" Color CRT | FANUC 16/18 (original) | Kongto 12.1" TFT-LCD | 1024x768 | View Guide → |
+Matsushita | KF-M7099H | 9" Monochrome CRT | FANUC 0/0i (original) | Kongto 8" TFT-LCD | 800x600 | View Guide → |
 Mitsubishi | MDT962B | 9" Monochrome CRT | Mitsubishi M3/M310/C64/M64/E60/M50/M500/M520 | Kongto 8" TFT-LCD | 800x600 | View Guide → |
 Mitsubishi | MDT962B-1A | 9" Monochrome CRT | Mitsubishi M3/M310/C64/M64/E60/M50/M500/M520 | Kongto 8" TFT-LCD | 800x600 | View Guide → |
 Mitsubishi | MDT962B-4A | 9" Monochrome CRT | Mitsubishi M3/M310/C64/M64/E60/M50/M500/M520 | Kongto 8" TFT-LCD | 800x600 | View Guide → |
@@ -778,7 +778,7 @@ Siemens | SC1200 / BE411 | 12" Monochrome CRT | SINUMERIK 810 | Kongto 10.4" TFT
 Okuma | OSP500L-G | 12" Monochrome CRT | OSP500L-G | Kongto 10.4" TFT-LCD | 800x600 | View Guide → |
 Heidenhain | BC120 | 9" Monochrome CRT | TNC 310/320 | Kongto 8" TFT-LCD | 800x600 | View Guide → |
 Haas | 93-5220C | 12" Monochrome CRT | Haas VF Series | Kongto 10.4" TFT-LCD | 800x600 | View Guide → |
-Matsushita | KF-M7099H | 9" Amber CRT | FANUC 0/0i (OEM) | Kongto 8" TFT-LCD | 800x600 | View Guide → |
+Matsushita | KF-M7099H | 9" Amber CRT | FANUC 0/0i (original) | Kongto 8" TFT-LCD | 800x600 | View Guide → |
 Totoku | MDT948B-3B | 9" Monochrome CRT | Yaskawa SIM-16 | Kongto 9" TFT-LCD | 800x600 | View Guide → |
 
 ###### No exact match found
@@ -1185,7 +1185,7 @@ Two CRTs of the same size can use different connectors. The compatibility matrix
 
 
 ### CNC Display Bulk & Custom Orders | Industrial LCD Supplier | Kongto
-URL: https://cncdisplay.com/oem-supplier.html
+URL: https://cncdisplay.com/supplier.html
 Description: Bulk supply of CNC CRT to LCD replacement displays from Shenzhen. Send your requirements for a quotation.
 
 #### CNC Display Bulk & Custom Orders
@@ -1713,7 +1713,7 @@ Custom LCD replacements for KME 17DM14AF03 and 26S10M004. Two model range, zero 
 ###### Matsushita KF-M7099H CRT to LCD Custom Replacement Case Study
 
 2026-07-13
-OEM-equivalent to FANUC A61L-0001-0093. 9-inch amber Matsushita CRT replaced with KTV800M LCD — same HONDA 20-pin, 15-min install.
+cross-reference to FANUC A61L-0001-0093. 9-inch amber Matsushita CRT replaced with KTV800M LCD — same HONDA 20-pin, 15-min install.
 
 ###### Totoku CDT14148B 14" CRT to LCD Custom Replacement
 
@@ -2039,9 +2039,9 @@ Find your replacement by LCD screen size:
 10.4" LCD
 12.1" LCD
 
-Bulk & OEM orders welcome — volume discounts available.
+Bulk & custom orders welcome — volume discounts available.
 
-OEM & custom display solutions — custom interfaces to your drawing.
+Custom display solutions — custom interfaces to your drawing.
 
 No Display — Troubleshooting guide
 
@@ -2087,7 +2087,7 @@ TX-1424AB
 
 ###### FANUC D9CM-01A
 
-9" CRT → 8" LCD · $175 · FANUC 0/0i (Toshiba OEM)
+9" CRT → 8" LCD · $175 · FANUC 0/0i (Toshiba original)
 
 ##### Mitsubishi
 
@@ -2143,7 +2143,7 @@ MDT1283B-1A
 
 8" TFT-LCD for SINUMERIK 810/820 $380
 
-Label reads 579417-TA? OEM label cross-reference
+Label reads 579417-TA? Original label cross-reference
 
 ###### SINUMERIK 810 (9" CRT)
 
@@ -2268,8 +2268,8 @@ SM0901 (579417TA) | 9" Mono CRT | 2.0kg | View Details → |
 Okuma | OSP CRT (5000 / 5020 / 7000) | 12" Mono CRT | 3.0kg | View Details → |
 Haas | 28HM-NM4 / 93-5220C | 12" Mono CRT | 2.5kg | View Details → |
 |
-Toshiba | D9MM-11A (FANUC OEM) | 9" Mono CRT | 1.5kg | View Details → |
-D14CM-01A (FANUC OEM) | 14" Color CRT | 3.5kg | View Details → |
+Toshiba | D9MM-11A (FANUC 原装) | 9" Mono CRT | 1.5kg | View Details → |
+D14CM-01A (FANUC 原装) | 14" Color CRT | 3.5kg | View Details → |
 
 💡 Pricing Notes:
 
@@ -2321,7 +2321,7 @@ Submit Inquiry Form →
 
 ###### Q: What is the price range for CRT to LCD upgrade kits?
 
-Our LCD upgrade kits are priced well below sourcing a discontinued OEM CRT module. Original CRT modules for legacy FANUC models are out of production, so remaining stock is scarce and resale prices vary widely; our LCD kit price is fixed and comes with a 2-year warranty. Request a quote for your model.
+Our LCD upgrade kits are priced well below sourcing a discontinued original CRT module. Original CRT modules for legacy FANUC models are out of production, so remaining stock is scarce and resale prices vary widely; our LCD kit price is fixed and comes with a 2-year warranty. Request a quote for your model.
 
 ###### Q: What is the minimum order quantity?
 
@@ -2946,7 +2946,7 @@ Description: CNC 显示器 CRT 改 LCD 方案对比：按型号、保修、交�
 发货速度 | 按重量计费，结账时显示 | 以对方报价为准 | 以对方报价为准 | 以对方报价为准 |
 客户支持 | 邮件支持 | 不等 | 不等 | 不等 |
 产地 | 中国深圳 | 以对方信息为准 | 以对方信息为准 | 以对方信息为准 |
-OEM定制 | ✅ 支持品牌丝印 | 未列明 | 未列明 | 未列明 |
+定制 | ✅ 支持品牌丝印 | 未列明 | 未列明 | 未列明 |
 适合用户 | 预算敏感但追求品质 | 高端欧洲客户 | 急用美国客户 | 极低预算或单次试用 |
 
 ##### 按需求推荐
@@ -2956,7 +2956,7 @@ OEM定制 | ✅ 支持品牌丝印 | 未列明 | 未列明 | 未列明 |
 欧洲本地交付 | Monitech | 欧洲本地交付，价格通常更高 |
 北美发货 | Industrial Panels | 北美发货，交付条件以对方报价为准 |
 非标型号/特殊接口 | KONGTO | 支持非标定制 |
-OEM贴牌/批量采购 | KONGTO | 支持品牌丝印，批量优惠 |
+定制贴牌/批量采购 | KONGTO | 支持品牌丝印，批量优惠 |
 
 ##### 成本怎么比较
 
@@ -3054,7 +3054,7 @@ Mazak Fusion 640系列 | KTO-MDT1283 | 10.4" TFT-LCD，3排15针接口（使用6
 
 我的CRT型号不在对比表中怎么办？▼
 
-将您的CRT显示器铭牌照片发送至 info@cncdisplay.com，技术工程师为您确认兼容方案并提供报价。我们也提供非标定制服务，支持OEM品牌丝印。
+将您的CRT显示器铭牌照片发送至 info@cncdisplay.com，技术工程师为您确认兼容方案并提供报价。我们也提供非标定制服务，支持客户品牌丝印。
 
 LCD替代品与原CRT安装尺寸一致吗？▼
 
@@ -4194,7 +4194,7 @@ Description: 江图科技CNC显示器产品：CRT改LCD升级方案、视频信�
 
 供应 CRT 转 LCD 替换模块 — 2 年质保，1 个工作日内发货。
 
-批量采购与OEM定制 — 阶梯价格，欢迎来电。
+批量采购与定制 — 阶梯价格，欢迎来电。
 
 黑屏无显示 — 故障诊断
 
@@ -4441,7 +4441,7 @@ CNC显示器CRT转LCD升级套件·深圳直供
 
 50+台 | 议价 | 需求需先确认 |
 
-##### OEM定制服务
+##### Original定制服务
 
 提交需求，确认可行后报价
 
@@ -4585,7 +4585,7 @@ FANUC CNC display upgrade solutions — A61L series fully compatible, plug-and-p
 
 $480
 
-###### Fanuc D9CM-01A (Toshiba OEM)
+###### Fanuc D9CM-01A (Toshiba original)
 
 $175
 
@@ -4775,7 +4775,7 @@ Monochrome green CRT to LCD replacement guide for FANUC Series 0-P / A02B-0099-C
 
 ###### Is FANUC still making CRT displays?
 
-FANUC discontinued CRT display production years ago. OEM CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
+FANUC discontinued CRT display production years ago. Original CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
 
 ###### Will the LCD replacement work with my existing FANUC CNC electronics?
 
@@ -4810,7 +4810,7 @@ Haas VF Series CRT upgrade solutions — 9" mono, 12" color, 15" LCD fully compa
 
 ##### About Haas CRT Display Upgrades
 
-Haas Automation is America's largest CNC machine tool builder. CRT displays used in VF Series vertical machining centers with Haas Classic Control are fully discontinued. Common issues include screen dimming, image blurring, color distortion, and flyback transformer failure. OEM LCD upgrade kits are expensive with unpredictable lead times.
+Haas Automation is America's largest CNC machine tool builder. CRT displays used in VF Series vertical machining centers with Haas Classic Control are fully discontinued. Common issues include screen dimming, image blurring, color distortion, and flyback transformer failure. Original LCD upgrade kits are expensive with unpredictable lead times.
 
 Kongto Technology offers Haas CRT-to-LCD upgrades for VF Series 9" mono (amber), 12" color, and 15" LCD displays. Modules use the original 9-pin D-Sub or 15-pin VGA connectors with DC 12V power — plug-and-play with original mounting dimensions. Installation is a direct swap.
 
@@ -4823,7 +4823,7 @@ Brightness | ~150 cd/m2 | 350-450 cd/m2 |
 Interface | 9-pin D-Sub / 15-pin VGA | 9-pin D-Sub (original) / 15-pin VGA |
 Power | DC 12V from controller | DC 12V (original power) |
 Lifespan | Per model datasheet | per the model datasheet |
-Installation | OEM proprietary | direct swap, plug-and-play |
+Installation | proprietary | direct swap, plug-and-play |
 
 ##### Haas CRT Upgrade FAQ
 
@@ -4863,7 +4863,7 @@ Detailed analysis of Haas CNC machine aging CRT display issues, industrial LCD n
 
 ###### Is HAAS still making CRT displays?
 
-HAAS discontinued CRT display production years ago. OEM CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
+HAAS discontinued CRT display production years ago. Original CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
 
 ###### Will the LCD replacement work with my existing HAAS CNC electronics?
 
@@ -4997,7 +4997,7 @@ A: 2-year warranty, technical support. Direct, dispatched within 1 business day.
 
 ###### Is Heidenhain still making CRT displays?
 
-Heidenhain discontinued CRT display production years ago. OEM CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
+Heidenhain discontinued CRT display production years ago. Original CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
 
 ###### Will the LCD replacement work with my existing Heidenhain CNC electronics?
 
@@ -5032,7 +5032,7 @@ Mazak CRT-to-LCD upgrade solutions — CD1472, C5470NS, DR5614 fully compatible
 
 ##### About Mazak CRT Display Upgrades
 
-Mazak is a world-leading Japanese CNC machine tool builder. Its Mazatrol control systems (T-Plus, M-Plus, Fusion 640) use CRT displays (CD1472-D1M, C5470NS, DR5614, MDT1283B) that have been fully discontinued. OEM replacement parts are increasingly hard to find and expensive.
+Mazak is a world-leading Japanese CNC machine tool builder. Its Mazatrol control systems (T-Plus, M-Plus, Fusion 640) use CRT displays (CD1472-D1M, C5470NS, DR5614, MDT1283B) that have been fully discontinued. Original replacement parts are increasingly hard to find and expensive.
 
 Kongto Technology offers Mazak CRT-to-LCD upgrades for all major models. Modules use the original 3-row 15-pin connector (10 pins used) with an AC 100-240V power supply — true plug-and-play with no machine parameter changes required. When the screen is already dark, the Mazak blank-screen diagnosis guide runs the five-minute checks before you order a module.
 
@@ -5091,7 +5091,7 @@ MDT-1283B (Totoku/Mazak) 12-inch CRT display LCD replacement V2.62. Totoku is th
 
 ###### Is MAZAK still making CRT displays?
 
-MAZAK discontinued CRT display production years ago. OEM CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
+MAZAK discontinued CRT display production years ago. Original CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
 
 ###### Will the LCD replacement work with my existing MAZAK CNC electronics?
 
@@ -5120,7 +5120,7 @@ Description: Matsushita (Panasonic) CRT to LCD upgrade — Compatible replacemen
 
 #### Matsushita (Panasonic) CRT to LCD Display Upgrade
 
-Matsushita (now Panasonic) was an OEM supplier of CRT displays for Mazak CNC systems. The TR-120S9C model was widely used in Mazatrol-controlled machines. Kongto Technology offers drop-in LCD replacement modules — direct, available to order, dispatched within 1 business day.
+Matsushita (now Panasonic) was a supplier of CRT displays for Mazak CNC systems. The TR-120S9C model was widely used in Mazatrol-controlled machines. Kongto Technology offers drop-in LCD replacement modules — direct, available to order, dispatched within 1 business day.
 
 ##### Compatible Models
 
@@ -5191,7 +5191,7 @@ A: 2-year warranty, technical support. Direct, dispatched within 1 business day.
 
 ###### Is Matsushita still making CRT displays?
 
-Matsushita discontinued CRT display production years ago. OEM CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
+Matsushita discontinued CRT display production years ago. Original CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
 
 ###### Will the LCD replacement work with my existing Matsushita CNC electronics?
 
@@ -5313,7 +5313,7 @@ MDT-1283B (Totoku/Mazak) 12-inch CRT to LCD replacement solution V2.62 — Totok
 
 ###### Is Mitsubishi still making CRT displays?
 
-Mitsubishi discontinued CRT display production years ago. OEM CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
+Mitsubishi discontinued CRT display production years ago. Original CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
 
 ###### Will the LCD replacement work with my existing Mitsubishi CNC electronics?
 
@@ -5354,7 +5354,7 @@ Okuma OSP display upgrade solutions — OSP 5000, 5020, 7000 fully supported
 
 ##### About Okuma CRT Display Upgrades
 
-Okuma is one of Japan's oldest CNC machine tool manufacturers. CRT displays used in OSP 5000/5020/7000 series controls are fully discontinued, with failing displays causing dimming, blurring, and startup issues. OEM parts are expensive with long lead times.
+Okuma is one of Japan's oldest CNC machine tool manufacturers. CRT displays used in OSP 5000/5020/7000 series controls are fully discontinued, with failing displays causing dimming, blurring, and startup issues. Original parts are expensive with long lead times.
 
 Kongto Technology offers Okuma CRT-to-LCD upgrades for OSP 5000, 5020, and 7000 series. LCD modules use the original 14-pin or 20-pin connectors with DC 24V power — plug-and-play with original mounting dimensions.
 
@@ -5395,7 +5395,7 @@ Okuma OSP 5000/5020 CNC system CRT display aging? Industrial LCD upgrade solutio
 
 ###### Is OKUMA still making CRT displays?
 
-OKUMA discontinued CRT display production years ago. OEM CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
+OKUMA discontinued CRT display production years ago. Original CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
 
 ###### Will the LCD replacement work with my existing OKUMA CNC electronics?
 
@@ -5430,7 +5430,7 @@ Siemens SINUMERIK display upgrade solutions — 6FC3988, 6FC5103, SM0901 fully c
 
 ##### About Siemens CRT Display Upgrades
 
-Siemens SINUMERIK is one of the most widely used CNC control systems in high-end machine tools. The CRT displays (6FC3988-7FA20, SM0901, 6FC5200 series) have been discontinued for years, with common failures including flyback transformer burnout, display dimming, and startup issues. OEM replacement parts are extremely expensive.
+Siemens SINUMERIK is one of the most widely used CNC control systems in high-end machine tools. The CRT displays (6FC3988-7FA20, SM0901, 6FC5200 series) have been discontinued for years, with common failures including flyback transformer burnout, display dimming, and startup issues. Original replacement parts are extremely expensive.
 
 Kongto Technology offers Siemens SINUMERIK CRT-to-LCD upgrades covering 6FC3988-7FA20, 6FC5200 series, and SM0901 models. LCD modules use the original 2-row 16-pin connector and are powered through the signal cable — no CNC parameter changes needed. Installation is a direct swap. For the 810T and 820T controls specifically, the 810T/820T upgrade guide covers the 6FC3988 pinout and the 9-inch to 8.4-inch step-down.
 
@@ -5459,7 +5459,7 @@ SM1200 LCD
 $399 SINUMERIK 840D Power Line Replacement
 
 579417-TA / SM0901 LCD
-$399 OEM label cross-reference — same 9" mono CRT
+$399 original label cross-reference — same 9" mono CRT
 
 ##### All Siemens Solutions
 
@@ -5497,7 +5497,7 @@ Siemens SM0901 579417 TA industrial monochrome display, 9-inch CRT to LCD upgrad
 
 ###### Is Siemens still making CRT displays?
 
-Siemens discontinued CRT display production years ago. OEM CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
+Siemens discontinued CRT display production years ago. Original CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
 
 ###### Will the LCD replacement work with my existing Siemens CNC electronics?
 
@@ -5522,11 +5522,11 @@ Every module is tested before shipping and carries a 2-year warranty against man
 
 ### Toshiba CRT to LCD Replacement | D9MM-11A/D14CM-01A | Kongto
 URL: https://cncdisplay.com/brands/Toshiba.html
-Description: Toshiba CRT to LCD replacement — D9MM-11A, D14CM-01A. FANUC OEM equivalents. Direct supply, plug-and-play, available to order, 2-year warranty.
+Description: Toshiba CRT to LCD replacement — D9MM-11A, D14CM-01A. FANUC cross-reference equivalents. Direct supply, plug-and-play, available to order, 2-year warranty.
 
 #### Toshiba CRT to LCD Display Upgrade
 
-Toshiba manufactured CRT displays used in FANUC CNC systems as an OEM supplier. Models like D9MM-11A and D14CM-01A are direct equivalents to popular FANUC part numbers. Kongto Technology offers drop-in LCD replacement modules — direct, available to order, dispatched within 1 business day.
+Toshiba manufactured CRT displays used in FANUC CNC systems as a supplier. Models like D9MM-11A and D14CM-01A are direct equivalents to popular FANUC part numbers. Kongto Technology offers drop-in LCD replacement modules — direct, available to order, dispatched within 1 business day.
 
 ##### Compatible Models
 
@@ -5537,7 +5537,7 @@ Toshiba D15CM | Confirm from label | 12.1" TFT-LCD Industrial Panel | 12.1" TFT-
 
 ##### Toshiba CRTs in FANUC Systems
 
-Toshiba manufactured CRT displays for FANUC CNC systems as an OEM supplier. The Toshiba D9MM-11A and D14CM-01A are functionally identical to FANUC's own A61L series displays — same connector (Honda MR-20M), same pinout, same mounting dimensions, same video signal. This means any LCD replacement designed for the FANUC A61L-0001-0093 or A61L-0001-0096 will also fit the equivalent Toshiba models.
+Toshiba manufactured CRT displays for FANUC CNC systems as a supplier. The Toshiba D9MM-11A and D14CM-01A are functionally identical to FANUC's own A61L series displays — same connector (Honda MR-20M), same pinout, same mounting dimensions, same video signal. This means any LCD replacement designed for the FANUC A61L-0001-0093 or A61L-0001-0096 will also fit the equivalent Toshiba models.
 
 ##### Cross-Reference Details
 
@@ -5564,7 +5564,7 @@ D15CM | Confirm from label | 14" color | 640×480 → 800×600 (LCD) | Confirm f
 
 - Toshiba CRTs end-of-life: Last produced 15+ years ago — all in-service units are past design life
 
-- FANUC OEM direct cross: D9MM-11A = A61L-0001-0093, D14CM-01A = A61L-0001-0096 — same connectors, same fit
+- FANUC 原装 direct cross: D9MM-11A = A61L-0001-0093, D14CM-01A = A61L-0001-0096 — same connectors, same fit
 
 - LCD is cost-effective: Higher resolution, flicker-free, 60% less power, 2-year warranty
 
@@ -5596,7 +5596,7 @@ A: 2-year warranty, technical support. Direct, dispatched within 1 business day.
 
 ###### Is Toshiba still making CRT displays?
 
-Toshiba discontinued CRT display production years ago. OEM CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
+Toshiba discontinued CRT display production years ago. Original CRT replacements are increasingly hard to find. Our LCD module is the only practical solution to keep your CNC running with a clear, reliable display.
 
 ###### Will the LCD replacement work with my existing Toshiba CNC electronics?
 
@@ -5957,13 +5957,13 @@ Description: Matsushita松下（Panasonic）CRT显示器转LCD升级方案。TR-
 
 #### Matsushita 松下（Panasonic）CRT转LCD显示器升级方案
 
-Matsushita（松下/National/Panasonic）是工业CRT显示器领域的重要OEM厂商，其产品广泛用于Mazak（马扎克）数控系统及部分FANUC CRT显示器中。Matsushita（松下）CRT显示器 - Mazak数控系统OEM厂商，为Mazatrol系列控制系统提供配套显示方案。江图科技提供专业LCD替代方案，保留原装接口，即插即用。
+Matsushita（松下/National/Panasonic）是工业CRT显示器领域的重要原始设备厂商，其产品广泛用于Mazak（马扎克）数控系统及部分FANUC CRT显示器中。Matsushita（松下）CRT显示器 - Mazak数控系统原始设备厂商，为Mazatrol系列控制系统提供配套显示方案。江图科技提供专业LCD替代方案，保留原装接口，即插即用。
 
 ##### Matsushita松下CRT兼容型号
 
 原CRT型号 | 应用系统 | 屏幕规格 | 备注 |
 
-TR-120S9C | Mazak Mazatrol系列（Mazak OEM） | 9英寸单色 | 马扎克数控系统专用单色CRT显示器 |
+TR-120S9C | Mazak Mazatrol系列（Mazak 原装） | 9英寸单色 | 马扎克数控系统专用单色CRT显示器 |
 
 A61L-0001-0086 | FANUC 6/10/11/0系列 | 8.4英寸彩色 | 松下为FANUC制造的彩色CRT，详见产品页 |
 
@@ -6233,7 +6233,7 @@ Description: Toshiba东芝CRT显示器转LCD升级方案。覆盖D9MM-11A、D14C
 
 #### Toshiba 东芝 CRT转LCD显示器升级方案
 
-Toshiba（东芝）是FANUC数控系统的重要CRT显示器OEM供应商。FANUC 0/0i/16/18/20/21系列等大量数控系统均采用东芝制造的CRT显示器。随着CRT全面停产，原装显示器老化问题日益严重。江图科技提供专业LCD替代方案，保留原装接口，即插即用。
+Toshiba（东芝）是FANUC数控系统的重要CRT显示器供应商。FANUC 0/0i/16/18/20/21系列等大量数控系统均采用东芝制造的CRT显示器。随着CRT全面停产，原装显示器老化问题日益严重。江图科技提供专业LCD替代方案，保留原装接口，即插即用。
 
 ##### 兼容型号对照表
 
@@ -7207,7 +7207,7 @@ Weight | — | 1.5 kg |
 
 How do I confirm my CRT is an A61L-0001-0086?
 
-Two OEM plates exist for this model. Version 1 (Matsushita) reads MODEL No. TR-9DKYC and P/N A61L-0001-0086. Version 2 (TOTOKU) reads MODEL MDT-947, also marked A61L-0001-0086, manufactured NOV-1986. Both are the same monitor and take the same module.
+Two original plates exist for this model. Version 1 (Matsushita) reads MODEL No. TR-9DKYC and P/N A61L-0001-0086. Version 2 (TOTOKU) reads MODEL MDT-947, also marked A61L-0001-0086, manufactured NOV-1986. Both are the same monitor and take the same module.
 
 Does this work with my CNC machine?
 
@@ -7285,7 +7285,7 @@ USD
 
 ##### About the FANUC A61L-0001-0090 Display
 
-The A61L-0001-0090 is a 9-inch monochrome CRT fitted to FANUC 0, 0i and 16i/18i/21i controls. Matsushita built the tube and FANUC supplied it under their own part number, so the same physical display also appears under the Matsushita model code TX-901AB and the OEM code 9CR-01AF.
+The A61L-0001-0090 is a 9-inch monochrome CRT fitted to FANUC 0, 0i and 16i/18i/21i controls. Matsushita built the tube and FANUC supplied it under their own part number, so the same physical display also appears under the Matsushita model code TX-901AB and the original code 9CR-01AF.
 
 All three names describe one unit with one connector, one mounting footprint and one signal format. If your label carries any of them, the module on this page is the correct replacement.
 
@@ -7295,7 +7295,7 @@ All three names describe one unit with one connector, one mounting footprint and
 
 - MODEL No. TX-901AB is the Matsushita model printed beside it.
 
-- 9CR-01AF is a second OEM code used on the same display.
+- 9CR-01AF is a second original code used on the same display.
 
 Check the part number rather than the machine name. Two machines from the same builder can carry different displays depending on the year and the options fitted.
 
@@ -7547,7 +7547,7 @@ A61L-0001-0093 is FANUC's number for a 9-inch monochrome CRT. The tube shows 640
 
 ##### Which Plate You Are Reading
 
-- TOTOKU MDT947B-2B / MDT947B-2A: the OEM model plates for this display; the label map is on the MDT947B page.
+- TOTOKU MDT947B-2B / MDT947B-2A: the original model plates for this display; the label map is on the MDT947B page.
 
 - Matsushita KF-M7099H: the Matsushita part number; covered on the KF-M7099H page.
 
@@ -7596,9 +7596,9 @@ Prices from public listings verified 2026-09-02. Kongto sells direct — 2-year 
 
 - All CNC machines with FANUC A61L-0001-0093 display
 
-##### OEM Part Number Cross-Reference
+##### Original Part Number Cross-Reference
 
-One 9-inch monochrome CRT, three OEM part numbers. They are the same display:
+One 9-inch monochrome CRT, three original part numbers. They are the same display:
 
 - FANUC A61L-0001-0093 — this page
 
@@ -7630,7 +7630,7 @@ Warranty and support?
 
 Is A61L-0001-0093 the same display as Toshiba D9MM-11A?
 
-Yes — same 9-inch display, two OEM part numbers. Toshiba D9MM-11A is the panel maker's number; FANUC A61L-0001-0093 is the FANUC number. Other cross-references: MDT947B-2A, MDT947B-2B, TX-1424AB.
+Yes — same 9-inch display, two original part numbers. Toshiba D9MM-11A is the panel maker's number; FANUC A61L-0001-0093 is the FANUC number. Other cross-references: MDT947B-2A, MDT947B-2B, TX-1424AB.
 
 Which FANUC systems use the A61L-0001-0093 / A61L 0001 0093 display?
 
@@ -8027,13 +8027,13 @@ USD
 
 ##### About the FANUC A61L-0001-0097 Display
 
-The A61L-0001-0097 is a 14-inch colour CRT used on FANUC controls. The OEM module is the Toshiba D14CM-03A; the FANUC number appears on a sticker on the same chassis. The tube shows program, offset and position data at 640x400 or 640x480 over an RGB analog signal, and the original nameplate rates the supply at AC 200-240V.
+The A61L-0001-0097 is a 14-inch colour CRT used on FANUC controls. The original module is the Toshiba D14CM-03A; the FANUC number appears on a sticker on the same chassis. The tube shows program, offset and position data at 640x400 or 640x480 over an RGB analog signal, and the original nameplate rates the supply at AC 200-240V.
 
 The drop-in is a 12.1-inch industrial TFT panel: 800x600 resolution, 400 cd/m² brightness and a rated life per the model datasheet. It takes AC 100-240V, which covers the AC 200-240V nameplate, and it terminates in the original 20-pin Honda MR-20M connector. No parameter change is needed.
 
 ##### Which Plate You Are Reading
 
-Two labels matter. The Toshiba plate reads TOSHIBA CRT DISPLAY MODULE, TYPE D14CM-03A, followed by a serial number and manufacture date; the reference unit reads SERIAL 50400179A, MANUFACTURED APRIL 1995. The FANUC sticker on the same chassis reads A61L-0001-0097#A. The Toshiba D14CM-03A is the OEM module that carries the FANUC part number, so either label identifies the same display.
+Two labels matter. The Toshiba plate reads TOSHIBA CRT DISPLAY MODULE, TYPE D14CM-03A, followed by a serial number and manufacture date; the reference unit reads SERIAL 50400179A, MANUFACTURED APRIL 1995. The FANUC sticker on the same chassis reads A61L-0001-0097#A. The Toshiba D14CM-03A is the original module that carries the FANUC part number, so either label identifies the same display.
 
 ##### Failures This Upgrade Solves
 
@@ -8077,7 +8077,7 @@ Weight | — | 3.5 kg |
 
 - All CNC machines with FANUC A61L-0001-0097 display
 
-- Machines carrying the Toshiba D14CM-03A OEM module with a 20-pin Honda MR-20M connector
+- Machines carrying the Toshiba D14CM-03A original module with a 20-pin Honda MR-20M connector
 
 - The FANUC A61L-0001-0096 is the same hardware with a different part number and takes the same replacement
 
@@ -8085,7 +8085,7 @@ Weight | — | 3.5 kg |
 
 How do I confirm my CRT is an A61L-0001-0097?
 
-Look for the Toshiba CRT DISPLAY MODULE plate: TYPE D14CM-03A, SERIAL 50400179A, MANUFACTURED APRIL 1995. A FANUC sticker on the same chassis reads A61L-0001-0097#A. The Toshiba D14CM-03A is the OEM module that carries the FANUC A61L-0001-0097 part number.
+Look for the Toshiba CRT DISPLAY MODULE plate: TYPE D14CM-03A, SERIAL 50400179A, MANUFACTURED APRIL 1995. A FANUC sticker on the same chassis reads A61L-0001-0097#A. The Toshiba D14CM-03A is the original module that carries the FANUC A61L-0001-0097 part number.
 
 My machine is wired for 200-240V. Does the LCD handle that?
 
@@ -8272,15 +8272,15 @@ Worldwide Express Shipping
 
 ##### Product Description
 
-The D9CM-01A is a Toshiba-manufactured 9-inch monochrome CRT display used as OEM equipment on FANUC CNC systems, particularly the Series 0 and 0i control cabinets. This LCD upgrade module uses the identical hardware solution as our A61L-0001-0093 replacement — an 8-inch TFT-LCD panel with a 20-pin Honda MR-20M connector that plugs directly into your existing cable harness.
+The D9CM-01A is a Toshiba-manufactured 9-inch monochrome CRT display used as original equipment on FANUC CNC systems, particularly the Series 0 and 0i control cabinets. This LCD upgrade module uses the identical hardware solution as our A61L-0001-0093 replacement — an 8-inch TFT-LCD panel with a 20-pin Honda MR-20M connector that plugs directly into your existing cable harness.
 
 ##### About the D9CM-01A Display
 
-D9CM-01A is the Toshiba part number for a 9-inch monochrome CRT used as OEM equipment on FANUC controls, particularly Series 0 and 0i cabinets. The tube connects through a 20-pin Honda MR-20M harness. The replacement is an 8-inch industrial TFT at 800x600 and 350 cd/m², weighing about 1.5 kg, on the same 20-pin connector.
+D9CM-01A is the Toshiba part number for a 9-inch monochrome CRT used as original equipment on FANUC controls, particularly Series 0 and 0i cabinets. The tube connects through a 20-pin Honda MR-20M harness. The replacement is an 8-inch industrial TFT at 800x600 and 350 cd/m², weighing about 1.5 kg, on the same 20-pin connector.
 
 ##### D9CM-01A and A61L-0001-0093
 
-The D9CM-01A and FANUC A61L-0001-0093 are the same 9-inch display under two part numbers: Toshiba's OEM number and FANUC's number. This module is built on the same hardware platform as the A61L-0001-0093 LCD upgrade, so either label points to the same 8-inch panel and the same 20-pin Honda interface.
+The D9CM-01A and FANUC A61L-0001-0093 are the same 9-inch display under two part numbers: Toshiba's original number and FANUC's number. This module is built on the same hardware platform as the A61L-0001-0093 LCD upgrade, so either label points to the same 8-inch panel and the same 20-pin Honda interface.
 
 ##### Fitting Notes
 
@@ -8290,7 +8290,7 @@ The swap is mechanical. Power the control down, unplug the 20-pin Honda MR-20M c
 
 Is the D9CM-01A the same as A61L-0001-0093?
 
-Yes, the D9CM-01A is the Toshiba OEM part number for the same display. Our LCD module works with both part numbers using the same 20-pin Honda interface.
+Yes, the D9CM-01A is the Toshiba original part number for the same display. Our LCD module works with both part numbers using the same 20-pin Honda interface.
 
 Will this work on my FANUC 0i control?
 
@@ -9765,12 +9765,12 @@ Lifespan | Per model datasheet | per the model datasheet |
 Power Supply | AC 100 V | AC 100-240V (compatible) |
 Interface | Mazak 3-row 15-pin (6-pin used) | Mazak 3-row 15-pin (6-pin, direct compatible) |
 Safety | High voltage (10-15kV) | Low voltage DC |
-OEM Labels | Totoku MDT1283B-1A · Mazak MDT-1283-02 · Mitsubishi 12A-VXC |
+Original Labels | Totoku MDT1283B-1A · Mazak MDT-1283-02 · Mitsubishi 12A-VXC |
 Weight | — | 3.5 kg |
 
 ##### Compatible Systems
 
-- Mazak Mazatrol systems with MDT1283B-1A display — OEM labels MDT-1283-02 (Mazak) / MDT1283B-1A (Totoku) / 12A-VXC (Mitsubishi) / BKO-NC6225
+- Mazak Mazatrol systems with MDT1283B-1A display — original labels MDT-1283-02 (Mazak) / MDT1283B-1A (Totoku) / 12A-VXC (Mitsubishi) / BKO-NC6225
 
 ##### Frequently Asked Questions
 
@@ -9886,7 +9886,7 @@ Weight | — | 1.5 kg |
 
 Is BM09DF the same display as MDT962B?
 
-Yes. BM09DF and MDT962B are OEM labels on the same 9-inch monochrome unit; the MDT962B and BKO-NC6212 plates have their own page.
+Yes. BM09DF and MDT962B are original labels on the same 9-inch monochrome unit; the MDT962B and BKO-NC6212 plates have their own page.
 
 What is FCUA-CT100?
 
@@ -10390,7 +10390,7 @@ USD
 
 ##### About the KF-M7099H Display
 
-The KF-M7099H is a 9-inch amber monochrome CRT built by Matsushita, now Panasonic, as the OEM supplier for FANUC. FANUC sold the same unit under part number A61L-0001-0093, so a machine carrying either label needs the same replacement module.
+The KF-M7099H is a 9-inch amber monochrome CRT built by Matsushita, now Panasonic, as the supplier for FANUC. FANUC sold the same unit under part number A61L-0001-0093, so a machine carrying either label needs the same replacement module.
 
 These displays were fitted across FANUC 0-series, 0i-series and OM-family controls, and many are still in daily production more than twenty years after the machine was built.
 
@@ -10431,9 +10431,9 @@ Weight | — | 1.5 kg |
 
 - FANUC Series 16i / 18i / 21i
 
-##### OEM Part Number Cross-Reference
+##### Original Part Number Cross-Reference
 
-One 9-inch monochrome CRT, three OEM part numbers. They are the same display:
+One 9-inch monochrome CRT, three original part numbers. They are the same display:
 
 - Matsushita KF-M7099H — this page
 
@@ -10469,7 +10469,7 @@ Yes. D9MM-11A is the Toshiba part number for this 9-inch display, and the cross-
 
 Which FANUC controls carry this display?
 
-FANUC Series 0 and 0-Mate, 0i-A/B/C/D and 16i/18i/21i. Machines built by other OEMs with a FANUC control use the same display when the part number matches.
+FANUC Series 0 and 0-Mate, 0i-A/B/C/D and 16i/18i/21i. Machines built by other manufacturers with a FANUC control use the same display when the part number matches.
 
 Is a control replacement the only alternative?
 
@@ -10538,7 +10538,7 @@ Brightness | ~200 cd/m² | 400 cd/m² |
 Lifespan | Per model datasheet | per the model datasheet |
 Power Supply | AC 100 V | AC 100-240V (compatible) |
 Interface | Mazak 3-row 15-pin (6-pin used) | Mazak 3-row 15-pin (6-pin, direct compatible) |
-OEM Labels | Totoku MDT1283B-1A · Mazak MDT-1283-02 · Mitsubishi 12A-VXC |
+Original Labels | Totoku MDT1283B-1A · Mazak MDT-1283-02 · Mitsubishi 12A-VXC |
 Safety | High voltage (10-15kV) | Low voltage DC |
 Weight | — | 3.5 kg |
 
@@ -10848,7 +10848,7 @@ USD
 
 ##### About the Mitsubishi MDT962B Display
 
-MDT962B is a 9-inch monochrome CRT sold under several strings. The TOTOKU ELECTRIC nameplate from Ueda, Nagano carries BKO-NC6212 on the first line and MODEL MDT962B-1A below it. BM09DF is the same display under another OEM label, and FCUA-CT100 is the interface board used with it. One physical monitor, several searchable names.
+MDT962B is a 9-inch monochrome CRT sold under several strings. The TOTOKU ELECTRIC nameplate from Ueda, Nagano carries BKO-NC6212 on the first line and MODEL MDT962B-1A below it. BM09DF is the same display under another original label, and FCUA-CT100 is the interface board used with it. One physical monitor, several searchable names.
 
 In the control it runs on AC 100V, 50-60Hz, 0.4A per the nameplate, through a Mitsubishi 10-pin signal connector, at 640x400 or 640x480. The replacement is an 8-inch TFT panel at 800x600, rated AC 100-240V, using the same 10-pin connector.
 
@@ -10858,7 +10858,7 @@ In the control it runs on AC 100V, 50-60Hz, 0.4A per the nameplate, through a Mi
 
 - BKO-NC6212: the Mitsubishi cross-reference printed above the model line.
 
-- BM09DF: another OEM label for this 9-inch unit, covered on the Mitsubishi BM09DF page.
+- BM09DF: another original label for this 9-inch unit, covered on the Mitsubishi BM09DF page.
 
 - FCUA-CT100: the interface board used with this display, described on the FCUA-CT100 page.
 
@@ -10904,13 +10904,13 @@ Weight | — | 1.5 kg |
 
 - All CNC machines with MDT962B / BM09DF / FCUA-CT100 display
 
-- OEM label BKO-NC6212 (MDT962B-1A CRT cross-reference)
+- Original label BKO-NC6212 (MDT962B-1A CRT cross-reference)
 
 ##### Frequently Asked Questions
 
 How do I confirm my CRT is an MDT962B?
 
-Look at the plate on the back of the CRT. It reads BKO-NC6212 on the first line and MODEL MDT962B-1A below it, with a SERIAL NO. line, made by TOTOKU ELECTRIC CO., LTD. in Ueda, Nagano, Japan. BKO-NC6212 is the Mitsubishi OEM number printed on the same plate, so a unit showing either number is the correct display. Compare your plate with the label photo in the gallery above before ordering.
+Look at the plate on the back of the CRT. It reads BKO-NC6212 on the first line and MODEL MDT962B-1A below it, with a SERIAL NO. line, made by TOTOKU ELECTRIC CO., LTD. in Ueda, Nagano, Japan. BKO-NC6212 is the Mitsubishi original number printed on the same plate, so a unit showing either number is the correct display. Compare your plate with the label photo in the gallery above before ordering.
 
 Does this work with Mitsubishi M64 / E60 / M500 / M520 CNC?
 
@@ -10930,7 +10930,7 @@ Warranty and support?
 
 Is BM09DF the same monitor as MDT962B?
 
-Yes. BM09DF is another OEM label for the same 9-inch monochrome unit, and the replacement module is identical.
+Yes. BM09DF is another original label for the same 9-inch monochrome unit, and the replacement module is identical.
 
 What is BKO-NC6212?
 
@@ -11847,11 +11847,11 @@ $349 — Dispatched within 1 business day
 
 ### Siemens 579417-TA Monitor Replacement | SM0901 Cross-Reference
 URL: https://cncdisplay.com/products/siemens-sm0901-579417-ta-lcd-upgrade.html
-Description: Siemens 579417-TA / 579417TA is the same 9-inch monochrome CRT as SM0901 — one display, two labels. Identify your OEM label, then swap it for an 8-inch TFT-LCD module over the same 2-row 16-pin IDC connector.
+Description: Siemens 579417-TA / 579417TA is the same 9-inch monochrome CRT as SM0901 — one display, two labels. Identify your original label, then swap it for an 8-inch TFT-LCD module over the same 2-row 16-pin IDC connector.
 
 Siemens
 
-#### Siemens 579417-TA (SM0901) 9-inch CRT to 8-inch LCD | OEM Label Cross-Reference
+#### Siemens 579417-TA (SM0901) 9-inch CRT to 8-inch LCD | original Label Cross-Reference
 
 579417-TA, 579417TA and SM0901 are three labels for the same 9-inch monochrome CRT. Check the label on your display against the cross-reference below, then drop in the matching 8-inch TFT-LCD module over the original connector.
 View Specs & Guide
@@ -11875,7 +11875,7 @@ Signal Type | RGB analog | TTL |
 Safety | High voltage (10-15kV) | Low voltage DC |
 Weight | — | 2.5 kg |
 
-##### OEM Labels This Module Replaces
+##### Original Labels This Module Replaces
 
 - Siemens 579417-TA / 579417TA — MagneTek-built 9-inch green monochrome CRT
 
@@ -11984,7 +11984,7 @@ Weight | — | 2.5 kg |
 
 - Siemens SINUMERIK 3 / 3M / 3T / 3G
 
-If the label on your display reads 579417-TA / 579417TA or SM-0901 instead of SM0901, see the 579417-TA / SM0901 OEM label cross-reference — it is the same 9-inch display and the same module.
+If the label on your display reads 579417-TA / 579417TA or SM-0901 instead of SM0901, see the 579417-TA / SM0901 original label cross-reference — it is the same 9-inch display and the same module.
 
 ##### Frequently Asked Questions
 
@@ -12116,13 +12116,13 @@ Quality testing process
 $399 — Dispatched within 1 business day
 
 
-### TOSHIBA D14CM-01A 14" CRT to LCD | OEM FANUC LCD Screen
+### TOSHIBA D14CM-01A 14" CRT to LCD | FANUC Compatible LCD Screen
 URL: https://cncdisplay.com/products/toshiba-d14cm-01a-lcd-upgrade.html
 Description: Toshiba D14CM-01A 14-inch color CRT to 12.1-inch TFT-LCD upgrade. Compatible replacement for FANUC systems. Plug-and-play.
 
 Toshiba
 
-#### TOSHIBA D14CM-01A 14-inch CRT to LCD Upgrade | OEM FANUC Display
+#### TOSHIBA D14CM-01A 14-inch CRT to LCD Upgrade | FANUC Compatible Display
 
 Toshiba D14CM-01A 14-inch color CRT to 12.1-inch TFT-LCD upgrade. Compatible replacement for FANUC systems. Plug-and-play.
 View Specs & Guide
@@ -12135,7 +12135,7 @@ USD
 
 ##### About the TOSHIBA D14CM-01A Display
 
-The D14CM-01A is a 14-inch colour CRT that Toshiba supplied to FANUC as an OEM display. It corresponds to a FANUC A61L part number and uses a 20-pin Honda MR-20M connector. The tube shows the program, offsets and position data at 640x480 over an RGB analog signal; the nameplate rates the original supply at AC 200-240V.
+The D14CM-01A is a 14-inch colour CRT that Toshiba supplied to FANUC as an original-equipment display. It corresponds to a FANUC A61L part number and uses a 20-pin Honda MR-20M connector. The tube shows the program, offsets and position data at 640x480 over an RGB analog signal; the nameplate rates the original supply at AC 200-240V.
 
 This replacement fits a 12.1-inch industrial TFT panel: 800x600 resolution, 400 cd/m² brightness and a rated life per the model datasheet. It accepts AC 100-240V, which covers the original machine supply, and takes the original RGB analog signal through the same 20-pin Honda connector. No parameter change is needed.
 
@@ -12262,7 +12262,7 @@ USD
 
 ##### About the TOSHIBA D15CM Display
 
-The TOSHIBA D15CM is a 14-inch colour CRT display module. Toshiba built CRT displays as an OEM supplier to control manufacturers, so the D15CM often sits in a machine whose control badge carries a different name. The tube shows the part program and axis data at 640x480 over an RGB analog signal, and after roughly 15,000 hours it typically loses brightness, colour and focus.
+The TOSHIBA D15CM is a 14-inch colour CRT display module. Toshiba built CRT displays as a supplier to control manufacturers, so the D15CM often sits in a machine whose control badge carries a different name. The tube shows the part program and axis data at 640x480 over an RGB analog signal, and after roughly 15,000 hours it typically loses brightness, colour and focus.
 
 This listing replaces the D15CM tube with a 12.1-inch TFT-LCD industrial panel: 800x600 resolution and 400 cd/m² brightness, rated per the model datasheet. It takes the original AC 100-240V supply and the original RGB analog signal, so no rewiring and no control parameter changes are required.
 
@@ -12306,7 +12306,7 @@ Weight | — | 3.5 kg |
 
 - CNC systems with Toshiba D15CM display
 
-- Machines whose display label reads D15CM regardless of the control brand on the cabinet — Toshiba supplied these units as an OEM component
+- Machines whose display label reads D15CM regardless of the control brand on the cabinet — Toshiba supplied these units as an original-equipment component
 
 - Not interchangeable with D9MM-11A or D14CM-01A, which are separate 20-pin Honda models
 
@@ -12363,13 +12363,13 @@ Quality testing process
 $480 — Dispatched within 1 business day
 
 
-### TOSHIBA D9MM-11A 9" CRT to LCD | OEM FANUC LCD Panel
+### TOSHIBA D9MM-11A 9" CRT to LCD | FANUC Compatible LCD Panel
 URL: https://cncdisplay.com/products/toshiba-d9mm-11a-lcd-upgrade.html
 Description: Toshiba D9MM-11A 9-inch monochrome CRT to 8-inch TFT-LCD upgrade. Compatible replacement for FANUC systems. Plug-and-play, in-position install.
 
 Toshiba
 
-#### TOSHIBA D9MM-11A 9-inch CRT to LCD Upgrade | OEM FANUC LCD
+#### TOSHIBA D9MM-11A 9-inch CRT to LCD Upgrade | FANUC Compatible LCD
 
 Toshiba D9MM-11A 9-inch monochrome CRT to 8-inch TFT-LCD upgrade. Compatible replacement for FANUC systems. Plug-and-play, in-position install.
 View Specs & Guide
@@ -12388,7 +12388,7 @@ The tube runs at 640x400 or 640x480, takes DC 24V through a 20-pin Honda MR-20M 
 
 ##### Three Numbers, One Display
 
-- Toshiba D9MM-11A: the tube maker's model, printed on the OEM monitor.
+- Toshiba D9MM-11A: the tube maker's model, printed on the original monitor.
 
 - FANUC A61L-0001-0093: the FANUC part number, shown on most machine labels and on the A61L-0001-0093 product page.
 
@@ -12423,9 +12423,9 @@ Weight | — | 1.5 kg |
 
 - Toshiba D9MM compatible CNC systems
 
-##### OEM Part Number Cross-Reference
+##### Original Part Number Cross-Reference
 
-One 9-inch monochrome CRT, three OEM part numbers. They are the same display:
+One 9-inch monochrome CRT, three original part numbers. They are the same display:
 
 - Toshiba D9MM-11A — this page
 
@@ -13494,9 +13494,9 @@ No. Standard consumer LCD monitors cannot recognize the low-frequency RGB analog
 info@cncdisplay.com | +86-13686889647 | WhatsApp
 Contact Us
 
-###### Wholesale / OEM Orders
+###### Wholesale / original Orders
 
-We accept bulk orders and OEM customization. Direct supply, fast delivery, stable quality. MOQ negotiable. Contact us for volume pricing.
+We accept bulk orders and original customization. Direct supply, fast delivery, stable quality. MOQ negotiable. Contact us for volume pricing.
 
 📞 +86-13686889647 | ✉️ info@cncdisplay.com
 
@@ -13552,9 +13552,9 @@ $299 USD
 info@cncdisplay.com | +86-13686889647 | WhatsApp
 联系我们
 
-###### 批量采购/OEM定制
+###### 批量采购/定制
 
-本司承接CNC显示器批量供货及OEM定制订单，MOQ可议。深圳直发，交期短，品质稳定。欢迎来电来函咨询。
+本司承接CNC显示器批量供货及定制订单，MOQ可议。深圳直发，交期短，品质稳定。欢迎来电来函咨询。
 
 📞 +86-13686889647 | ✉️ info@cncdisplay.com
 
@@ -14128,9 +14128,9 @@ VF系列 9" CRT | 9" LCD升级 | Haas NGC以前 |
 ###### 其他兼容型号
 
 原CRT型号 | 替代方案 | 适用系统 |
-Toshiba D9MM-11A | 9" LCD升级 | FANUC OEM（同A61L-0093） |
-Toshiba D14CM-01A | 14"彩色LCD | FANUC OEM |
-Matsushita TR-120S9C | 9" LCD升级 | Mazak OEM |
+Toshiba D9MM-11A | 9" LCD升级 | FANUC （同A61L-0093） |
+Toshiba D14CM-01A | 14"彩色LCD | FANUC 原装 |
+Matsushita TR-120S9C | 9" LCD升级 | Mazak 原装 |
 Heidenhain BE211/BE411 | 9" LCD升级 | TNC 310/320/410/415 |
 
 注：Heidenhain/Matsushita 方案请联系我们获取报价。
@@ -14415,9 +14415,9 @@ VF系列 9" CRT | 9" LCD升级 | Haas NGC以前 |
 ###### 其他兼容型号
 
 原CRT型号 | 替代方案 | 适用系统 |
-Toshiba D9MM-11A | 9" LCD升级 | FANUC OEM（同A61L-0093） |
-Toshiba D14CM-01A | 14"彩色LCD | FANUC OEM |
-Matsushita TR-120S9C | 9" LCD升级 | Mazak OEM |
+Toshiba D9MM-11A | 9" LCD升级 | FANUC （同A61L-0093） |
+Toshiba D14CM-01A | 14"彩色LCD | FANUC 原装 |
+Matsushita TR-120S9C | 9" LCD升级 | Mazak 原装 |
 Heidenhain BE211/BE411 | 9" LCD升级 | TNC 310/320/410/415 |
 
 注：Heidenhain/Matsushita 方案请联系我们获取报价。
@@ -14553,7 +14553,7 @@ Total:
 
 - Mazak HM-12PDB / MDT1216
 
-- OEM零件 D72MA001840
+- 原厂零件 D72MA001840
 
 - 兼容Mazatrol T-Plus / T2 / T3
 
@@ -14765,7 +14765,7 @@ Total:
 
 - Mazak HM-12PDB / MDT1216
 
-- OEM零件 D72MA001840
+- 原厂零件 D72MA001840
 
 - 兼容Mazatrol M-32 / M-PLUS
 
@@ -14925,7 +14925,7 @@ Total:
 
 - Mazak HM-12PDB / MDT1216
 
-- OEM零件 D72MA001840
+- 原厂零件 D72MA001840
 
 - 兼容Mazatrol T-Plus / T2 / T3
 
@@ -15016,7 +15016,7 @@ Total:
 参数 | 原CRT显示器 | 江图LCD升级屏 |
 屏幕技术 | 12英寸单色CRT | TFT-LCD工业屏 |
 屏幕尺寸 | 12英寸 | 10.4" TFT工业液晶屏 |
-OEM标注 | Totoku MDT1283B-1A（显示器厂牌）/ Mazak MDT-1283-02（系统件号）/ Mitsubishi 12A-VXC |
+原始标注 | Totoku MDT1283B-1A（显示器厂牌）/ Mazak MDT-1283-02（系统件号）/ Mitsubishi 12A-VXC |
 分辨率 | 640x400 / 640x480 | 800x600（更高） |
 亮度 | ~200 cd/m2 | 350-450 cd/m2 |
 寿命 | 以型号规格书为准 | 以型号规格书为准 |
@@ -15130,9 +15130,9 @@ $199 USD
 info@cncdisplay.com | +86-13686889647 | WhatsApp
 联系我们
 
-###### 批量采购/OEM定制
+###### 批量采购/定制
 
-本司承接CNC显示器批量供货及OEM定制订单，MOQ可议。深圳直发，交期短，品质稳定。欢迎来电来函咨询。
+本司承接CNC显示器批量供货及定制订单，MOQ可议。深圳直发，交期短，品质稳定。欢迎来电来函咨询。
 
 📞 +86-13686889647 | ✉️ info@cncdisplay.com
 
@@ -15661,9 +15661,9 @@ $199 USD
 info@cncdisplay.com | +86-13686889647 | WhatsApp
 联系我们
 
-###### 批量采购/OEM定制
+###### 批量采购/定制
 
-本司承接CNC显示器批量供货及OEM定制订单，MOQ可议。深圳直发，交期短，品质稳定。欢迎来电来函咨询。
+本司承接CNC显示器批量供货及定制订单，MOQ可议。深圳直发，交期短，品质稳定。欢迎来电来函咨询。
 
 📞 +86-13686889647 | ✉️ info@cncdisplay.com
 
@@ -15904,9 +15904,9 @@ VF系列 9" CRT | 9" LCD升级 | Haas NGC以前 |
 ###### 其他兼容型号
 
 原CRT型号 | 替代方案 | 适用系统 |
-Toshiba D9MM-11A | 9" LCD升级 | FANUC OEM（同A61L-0093） |
-Toshiba D14CM-01A | 14"彩色LCD | FANUC OEM |
-Matsushita TR-120S9C | 9" LCD升级 | Mazak OEM |
+Toshiba D9MM-11A | 9" LCD升级 | FANUC （同A61L-0093） |
+Toshiba D14CM-01A | 14"彩色LCD | FANUC 原装 |
+Matsushita TR-120S9C | 9" LCD升级 | Mazak 原装 |
 Heidenhain BE211/BE411 | 9" LCD升级 | TNC 310/320/410/415 |
 
 注：Heidenhain/Matsushita 方案请联系我们获取报价。
@@ -16168,9 +16168,9 @@ $399 USD
 info@cncdisplay.com | +86-13686889647 | WhatsApp
 联系我们
 
-###### 批量采购/OEM定制
+###### 批量采购/定制
 
-本司承接CNC显示器批量供货及OEM定制订单，MOQ可议。深圳直发，交期短，品质稳定。欢迎来电来函咨询。
+本司承接CNC显示器批量供货及定制订单，MOQ可议。深圳直发，交期短，品质稳定。欢迎来电来函咨询。
 
 📞 +86-13686889647 | ✉️ info@cncdisplay.com
 
@@ -16309,14 +16309,14 @@ $480 USD
 
 查看等效FANUC产品页 →
 
-##### 交叉对照：同一显示器，4个OEM型号
+##### 交叉对照：同一显示器，4个原型号
 
-以下四个型号指的是同一款14英寸彩色CRT显示器，由OEM制造商（Toshiba/Totoku）及其供应的CNC品牌贴不同标签：
+以下四个型号指的是同一款14英寸彩色CRT显示器，由原始设备制造商（Toshiba/Totoku）及其供应的CNC品牌贴不同标签：
 
 型号 | 来源 |
-D14CM-01A | Toshiba / Totoku OEM |
+D14CM-01A | Toshiba / Totoku original |
 A61L-0001-0096 | FANUC编号（最常见搜索） |
-4MDB049G | 替代OEM编号 |
+4MDB049G | 替代原型号编号 |
 D15CM-01A | Toshiba变体（同款硬件） |
 重量 | 约3.5kg（含包装） | 约3.5kg（含包装） |
 
@@ -16377,7 +16377,7 @@ D14CM-01A使用独立的模拟RGB（0.7V）和TTL同步信号。我们的LCD可�
 
 Q: D14CM-01A和A61L-0001-0096是同一款吗？
 
-A: 是的。它们是同一款14英寸彩色CRT。Toshiba/Totoku以D14CM-01A（及D15CM-01A）生产，FANUC以A61L-0001-0096采购。4MDB049G是同一显示器的另一个OEM交叉参考编号。
+A: 是的。它们是同一款14英寸彩色CRT。Toshiba/Totoku以D14CM-01A（及D15CM-01A）生产，FANUC以A61L-0001-0096采购。4MDB049G是同一显示器的另一个交叉参考编号。
 
 Q: 哪些FANUC系统使用此显示器？
 
@@ -16483,16 +16483,16 @@ $175 USD
 
 查看等效FANUC产品页 →
 
-##### 交叉对照：同一显示器，5个OEM型号
+##### 交叉对照：同一显示器，5个原型号
 
 以下五个型号指的是同一款9英寸单色CRT显示器，由不同制造商贴标：
 
 型号 | 来源 |
-D9MM-11A | Toshiba / Totoku OEM |
+D9MM-11A | Toshiba / Totoku original |
 A61L-0001-0093 | FANUC编号（最常见搜索） |
-MDT94B-2B | 替代OEM编号 |
-KF-M7099H | 替代OEM编号 |
-4MDB059G | 替代OEM编号 |
+MDT94B-2B | 替代原型号编号 |
+KF-M7099H | 替代原型号编号 |
+4MDB059G | 替代原型号编号 |
 重量 | 约1.5kg（含包装） | 约1.5kg（含包装） |
 
 均使用相同的Honda MR-20M 20针接口和DC 24V电源。LCD替换模块对所有五个型号完全相同。
@@ -17311,7 +17311,7 @@ Connector | Varies by brand (see below) | DE-15 (HD-15) |
 
 ##### Mazak — 3-Row 15-Pin Connector
 
-Mazak Mazatrol controls (M-2, T-2, M-32, T-32, T-Plus, M-Plus, Fusion 640) drive the display through a 3-row 15-pin connector. Mazak built the CNC, not the monitor — the CRTs came from Japanese display OEMs, so one 15-pin housing covers several CRT part numbers with a different number of pins actually wired.
+Mazak Mazatrol controls (M-2, T-2, M-32, T-32, T-Plus, M-Plus, Fusion 640) drive the display through a 3-row 15-pin connector. Mazak built the CNC, not the monitor — the CRTs came from Japanese display manufacturers, so one 15-pin housing covers several CRT part numbers with a different number of pins actually wired.
 
 ###### Mazak 3-row 15-pin family — pins in use by CRT model
 
@@ -17325,7 +17325,7 @@ TR-120S9C | 9" monochrome CRT | 3-row 15-pin | Not published |
 
 We publish the connector type and the number of pins in use. Mazak per-pin signal assignment is model-specific, so we do not print a guessed pin map — send a clear photo of the display label and connector to info@cncdisplay.com and our engineers return the pin-by-pin map for your exact unit.
 
-Connector cross-reference: the service documentation for the 12-inch Mazak monitor (MDT1283B / HM-12PDB, Dynamic Displays QES1510-050) lists the video input as Molex 15-pin #03-06-2151 with a Molex 3-pin #19-09-2037 power inlet. The MDT1283B-1A itself carried several OEM labels — Totoku, Toshiba and Omni Vision LP1224FN9-LA.
+Connector cross-reference: the service documentation for the 12-inch Mazak monitor (MDT1283B / HM-12PDB, Dynamic Displays QES1510-050) lists the video input as Molex 15-pin #03-06-2151 with a Molex 3-pin #19-09-2037 power inlet. The MDT1283B-1A itself carried several original labels — Totoku, Toshiba and Omni Vision LP1224FN9-LA.
 
 TR-120S9C: we have no measured pin count for this model, so the table leaves it blank. Its 9-inch monochrome tube and the shared 15-pin housing make it more likely to match the 6-pin MDT1283B than the 10-pin 14-inch units — that is an inference, not a measurement, and we will correct the table once one is on the bench.
 
@@ -19037,7 +19037,7 @@ When a CNC CRT fails, the shop has three options:
 
 - Repair the CRT: lowest first invoice, but the aging tube and high-voltage circuit stay in service, so a repeat failure is possible.
 
-- Source a used OEM CRT: replaces the whole unit with another used unit of unknown remaining life; availability depends on the model.
+- Source a used original CRT: replaces the whole unit with another used unit of unknown remaining life; availability depends on the model.
 
 - Upgrade to LCD: one-time purchase, 2-year warranty, no tube or flyback to fail, and a scheduled installation instead of an unplanned stop.
 
@@ -19636,7 +19636,7 @@ FANUC System | Original Display | Recommended LCD | Signal Converter Needed |
 
 - Anti-glare treatment: Optical bonding with anti-reflective coating for high-ambient-light environments. Reduces glare compared to standard panels.
 
-- Custom mounting: VESA or OEM-specific brackets for non-standard enclosures. Kongto offers laser-cut adapter plates for 30+ CNC brands.
+- Custom mounting: VESA or original-specific brackets for non-standard enclosures. Kongto offers laser-cut adapter plates for 30+ CNC brands.
 
 - Extended temperature range: -40°C to +85°C for extreme environments. Uses industrial-grade LCD cells with wider temperature liquid crystal fluid.
 
@@ -20044,7 +20044,7 @@ Surface Acoustic Wave (SAW) | 12.1" - 19" | Varies by display | High clarity, dr
 
 Accessories | Signal Adapter Cables | N/A | N/A | HONDA 20-pin to VGA, BNC to VGA, custom pinout | Custom configurations available |
 
-Mounting Brackets | VESA standard | N/A | Stainless steel, OEM-specific designs | 75x75, 100x100 mm VESA |
+Mounting Brackets | VESA standard | N/A | Stainless steel, original-specific designs | 75x75, 100x100 mm VESA |
 
 Anti-Glare Filters | Custom cut | N/A | Optical-grade, 95% reflection reduction | Adhesive mount |
 
@@ -20088,11 +20088,11 @@ Surface Acoustic Wave | SAW | 12.1" - 19" | High clarity, no coating, drift-free
 
 ##### 4. Accessories
 
-Complete your display upgrade with Kongto Technology's range of industrial accessories. From signal adapter cables and mounting brackets to anti-glare filters and power supplies, every accessory is designed to meet the demands of factory-floor installations. Custom OEM/ODM configurations are available for volume orders.
+Complete your display upgrade with Kongto Technology's range of industrial accessories. From signal adapter cables and mounting brackets to anti-glare filters and power supplies, every accessory is designed to meet the demands of factory-floor installations. Custom original/ODM configurations are available for volume orders.
 
 - Signal adapter cables: HONDA 20-pin to VGA, BNC to VGA, custom pinout configurations
 
-- Mounting brackets: Stainless steel, VESA-compatible, OEM-specific designs
+- Mounting brackets: Stainless steel, VESA-compatible, original-specific designs
 
 - Anti-glare filters: Optical-grade, reduces reflection by 95%
 
@@ -20325,7 +20325,7 @@ Complete unit with original FANUC bezel and PCB | Completeness and connector con
 The resale or trade-in value of a used industrial display depends on several interconnected factors. Use this table to estimate the value of your specific unit:
 
 Factor | High Value | Medium Value | Low Value |
-Brand / Model | FANUC, Mitsubishi, Siemens (high demand for spares) | Mazak, Okuma, Haas (moderate demand) | Generic OEM, obscure brands (limited buyer pool) |
+Brand / Model | FANUC, Mitsubishi, Siemens (high demand for spares) | Mazak, Okuma, Haas (moderate demand) | Generic original, obscure brands (limited buyer pool) |
 Screen Size | 14" or larger (more versatile replacement) | 9"-10" (common industrial size) | Under 7" (niche applications only) |
 Display Type | Color CRT or high-resolution LCD | Monochrome CRT (amber/green) | Severely burned-in or delaminated screens |
 Functionality | Fully working with clear image | Works with minor issues (dim, geometry off) | Dead / no power (parts only) |
@@ -21362,7 +21362,7 @@ Return Shipping | Kongto Technology covers return shipping costs for warranty cl
 
 - International Orders: Shipping by international express (4-10 business days to the US, Canada, UK, EU, Japan, Korea and Singapore; 8-20 business days elsewhere). Kongto Technology handles export documentation and customs clearance assistance.
 
-- Customization: For OEM orders (100+ units), custom label, packaging, and minor hardware modifications are available (lead time: 2-3 weeks).
+- Customization: For original orders (100+ units), custom label, packaging, and minor hardware modifications are available (lead time: 2-3 weeks).
 
 Figure 7: A61L-0001-0074 CRT to LCD replacement effect — clear, bright, stable display
 
@@ -21549,7 +21549,7 @@ LCD module back interface with HONDA 20-pin connector
 LCD Back View & Interface | Source: Kongto Technology
 A61L-0001-0090 Original 9-inch CRT Display
 
-Note: A61L-0001-0090, TX-901AB, and 9CR-01AF refer to the same CRT display unit under different naming systems used by FANUC and its OEM partners. These models are interchangeable and share identical specifications, interfaces, and mounting dimensions.
+Note: A61L-0001-0090, TX-901AB, and 9CR-01AF refer to the same CRT display unit under different naming systems used by FANUC and its original partners. These models are interchangeable and share identical specifications, interfaces, and mounting dimensions.
 
 ##### Overview
 
@@ -21950,7 +21950,7 @@ Repair or Replace | Kongto repairs or replaces the defective unit; in-stock repl
 
 - International: International express, 4-10 business days to the US, Canada, UK, EU, Japan, Korea, and Singapore; 8-20 business days to other countries; export paperwork handled for you.
 
-- OEM / Bulk: 100+ units — custom label, packaging and minor hardware changes on request (2-3 weeks).
+- Original / Bulk: 100+ units — custom label, packaging and minor hardware changes on request (2-3 weeks).
 
 ##### Contact Us
 
@@ -23565,7 +23565,7 @@ Brightness | 200-250 cd/m2 (drops below 100 after aging) | 250 cd/m2 (constant) 
 
 Power Consumption | 25-30W | ≤10W (60%+ energy saving) |
 
-Average Lifespan | Per OEM datasheet | Per model datasheet |
+Average Lifespan | Per manufacturer datasheet | Per model datasheet |
 
 Flicker | Yes (50/60Hz) | No flicker (eye protection) |
 
@@ -24154,13 +24154,13 @@ For detailed Haas CRT monitor replacement models and pricing, please contact Kon
 
 Comparison | Original HAAS CRT | Kongto LCD Upgrade |
 
-Display Type | HAAS OEM CRT | TFT LCD |
+Display Type | HAAS original CRT | TFT LCD |
 
 Resolution | 640×480 | 640×480 / 800×600 |
 
 Signal Format | Proprietary HAAS | VGA/RGBHV |
 
-Installation | OEM replacement only | Direct replacement, plug & play |
+Installation | Original replacement only | Direct replacement, plug & play |
 
 MTBF | > 10,000h | > 30,000 h |
 
@@ -25124,9 +25124,9 @@ Brightness degradation below 50 cd/m² | Cathode oxide depletion in CRT electron
 Focus drift, blurred characters | Focus anode oxidation; unstable flyback transformer output voltage | Elevated risk of machining parameter misreading — confusing G54/G55 codes can cause tool crashes |
 Intermittent black screen / flickering | Flyback inter-turn short circuits; dried electrolytic capacitors in H/V deflection circuits | Random downtime; each incident can stop production |
 Anode high-voltage arcing (10kV+) | Aging anode cap insulation; CRT socket leakage | Electrical shock hazard + EMI interference causing NC controller abnormal resets |
-Zero availability of OEM replacement parts | OEM CRT production has ended | Used CRTs are sold without warranty and with unpredictable remaining life |
+Zero availability of original replacement parts | Original CRT production has ended | Used CRTs are sold without warranty and with unpredictable remaining life |
 
-Failure rates, repair frequency and downtime losses vary by machine condition, shift pattern and site support. We do not publish an industry-average table for these figures. What is consistent across sites is that OEM CRT parts are discontinued, so repair depends on used parts of uncertain remaining life.
+Failure rates, repair frequency and downtime losses vary by machine condition, shift pattern and site support. We do not publish an industry-average table for these figures. What is consistent across sites is that original CRT parts are discontinued, so repair depends on used parts of uncertain remaining life.
 
 Conclusion: For machines running multiple shifts, an unplanned repair can cost more in lost production than a planned display replacement. The decision depends on the production schedule and the repair path for that machine.
 
@@ -25134,22 +25134,22 @@ Conclusion: For machines running multiple shifts, an unplanned repair can cost m
 
 Shenzhen Kongto Technology Co., Ltd. (KONGTO) has been specializing in industrial CNC monitor replacement solutions since 2015. For the full Mitsubishi 9-inch CRT series, we offer the 4th Generation LCD Upgrade Module (Ver 3.4B / 3.6) for industrial CNC display replacement.
 
-▲ Fig.1: Mitsubishi MELDAS OEM 9-inch monochrome amber CRT (BM09DF / MDT962B) — severe brightness degradation after long service
+▲ Fig.1: Mitsubishi MELDAS 9-inch monochrome amber CRT (BM09DF / MDT962B) — severe brightness degradation after long service
 
 ###### 2.1 Key Specification Comparison
 
-Parameter | OEM CRT (MDT962B/BM09DF) | KONGTO LCD (Ver 3.4B/3.6) | Improvement |
+Parameter | Original CRT (MDT962B/BM09DF) | KONGTO LCD (Ver 3.4B/3.6) | Improvement |
 Display Panel | Hitachi/Totoku CRT (discontinued) | SHARP / AUO Industrial TFT-LCD | 20-year technology gap |
 Screen Size | 9-inch (4:3) | 8-inch (4:3) | Identical viewable area, compatible bezel |
 Resolution | 640×400 (monochrome) | 800×600 (color TFT) | 87.5% pixel increase |
 Brightness | Typical CRT level | 350-450 cd/m² | Higher than aged CRT |
 Contrast Ratio | ~100:1 | 600:1 | 6× |
-Lifespan (MTBF) | Per OEM datasheet | Per model datasheet | Not compared numerically |
+Lifespan (MTBF) | Per manufacturer datasheet | Per model datasheet | Not compared numerically |
 Operating Temperature | 0–40°C | -10–+60°C | Wide-temperature capable |
 Ingress Protection | None | IP54 (front panel) | Oil mist & dust resistant |
 Signal Interface | 10-pin EDGE (analog video) | 10-pin EDGE direct (compatible) | Compatible, no adapter |
 Power Input | AC 100–230V 50/60Hz | AC 100–240V 50/60Hz auto-ranging | Wide voltage, global use |
-Mounting | OEM bracket | Drop-in replacement, original screw holes | mechanical match |
+Mounting | Original bracket | Drop-in replacement, original screw holes | mechanical match |
 Quality Control | — | Tested before dispatch | — |
 
 ###### 2.2 Complete Model Compatibility Matrix
@@ -25174,7 +25174,7 @@ Mitsubishi internal model | 10-pin EDGE
 
 ###### FCUA-CT100
 
-Mitsubishi OEM part number | Identical interface
+Mitsubishi original part number | Identical interface
 
 ✓ Universal LCD module
 
@@ -25369,11 +25369,11 @@ Before replacing the display, the first task is to confirm that the currently in
 
 ▲ Original CRT Nameplate: Model A61L-0001-0093 / KF-M7099H, label located on display housing side
 
-###### OEM-Equivalent and Cross-Reference Codes
+###### Original-Equivalent and Cross-Reference Codes
 
-The A61L-0001-0093 is cross-referenced under several OEM and third-party codes. Any of the following on the tube label or a quote identifies the same 9-inch amber unit:
+The A61L-0001-0093 is cross-referenced under several original and third-party codes. Any of the following on the tube label or a quote identifies the same 9-inch amber unit:
 
-- KF-M7099H —the most common OEM-equivalent code, printed on the original nameplate
+- KF-M7099H —the most common cross-reference code, printed on the original nameplate
 
 - MDT947B-2B —cross-reference part code for the same 9-inch unit
 
@@ -25547,7 +25547,7 @@ Shared signal architecture across the A61L-0001-009X family makes these original
 
 - A61L-0001-0074 — see the A61L-0001-0074 LCD upgrade
 
-The OEM-equivalent designations KF-M7099H, MDT947B-2B, D9MM-11A, and TX-901AB all map to the same unit. See the full compatibility matrix for the complete model list.
+The cross-reference designations KF-M7099H, MDT947B-2B, D9MM-11A, and TX-901AB all map to the same unit. See the full compatibility matrix for the complete model list.
 
 ##### Is the LCD Upgrade Worth It? 5-Year Cost Analysis
 
@@ -26300,7 +26300,7 @@ Model | Description |
 MDT962B | 9" CRT to LCD Varies |
 BM09DF | 9" CRT to LCD |
 FCUA-CT100 | Display Interface |
-TX-1450ABA / TX-1450AB5 | Panasonic OEM 14" CRT, FANUC A61L-0001-0074 / 0094 |
+TX-1450ABA / TX-1450AB5 | Panasonic original 14" CRT, FANUC A61L-0001-0074 / 0094 |
 
 
 ### 5-Inch Custom Instrument Display Replacement Case Study
@@ -26399,7 +26399,7 @@ Description: Custom CRT-to-LCD replacement for Delem DM-54 bending machine contr
 
 Buy Now →
 
-The Delem DM-54 is a dedicated CNC controller for press brake bending machines, widely used in sheet metal fabrication. Its original 10-inch CRT display is prone to dimming, flickering, and eventual failure — and OEM replacements are long discontinued. This case study documents a successful custom CRT-to-LCD replacement using a 12.1-inch TFT LCD with a mounting adapter plate.
+The Delem DM-54 is a dedicated CNC controller for press brake bending machines, widely used in sheet metal fabrication. Its original 10-inch CRT display is prone to dimming, flickering, and eventual failure — and original replacements are long discontinued. This case study documents a successful custom CRT-to-LCD replacement using a 12.1-inch TFT LCD with a mounting adapter plate.
 
 ##### The Challenge
 
@@ -26584,7 +26584,7 @@ Description: Matsushita KF-M7099H 9-inch amber CRT to LCD custom replacement. Cr
 
 Buy Now →
 
-The Matsushita KF-M7099H is a 9-inch amber monochrome CRT — the same display that FANUC sells under part number A61L-0001-0093. Matsushita (now Panasonic) manufactured these CRTs as the OEM supplier, and they were widely used across FANUC 0-series, 0i-series, and OM-family CNC controls. When the CRT fails — dim image, flicker, or complete black screen — the simplest fix is a direct LCD replacement using the same KTV800M module that fits the A61L-0001-0093.
+The Matsushita KF-M7099H is a 9-inch amber monochrome CRT — the same display that FANUC sells under part number A61L-0001-0093. Matsushita (now Panasonic) manufactured these CRTs as the supplier, and they were widely used across FANUC 0-series, 0i-series, and OM-family CNC controls. When the CRT fails — dim image, flicker, or complete black screen — the simplest fix is a direct LCD replacement using the same KTV800M module that fits the A61L-0001-0093.
 
 ##### The Challenge
 
@@ -26598,7 +26598,7 @@ If you have a Matsushita KF-M7099H, you have the exact same CRT as the FANUC A61
 
 Matsushita KF-M7099H 9-inch amber CRT — front view showing the display area | Source: Kongto Technology
 
-Matsushita KF-M7099H CRT with model label — confirms OEM cross-reference to A61L-0001-0093 | Source: Kongto Technology
+Matsushita KF-M7099H CRT with model label — confirms cross-reference to A61L-0001-0093 | Source: Kongto Technology
 
 ##### The Solution
 
@@ -26622,10 +26622,10 @@ Lifespan | Per model datasheet | Per model datasheet |
 
 If you see any of these part numbers on your 9-inch amber CRT, the KTV800M LCD is a direct fit:
 
-- Matsushita KF-M7099H — original Matsushita OEM code
+- Matsushita KF-M7099H — Matsushita original code
 - FANUC A61L-0001-0093 — FANUC-sourced version of the same CRT
 - MDT947B-2B — alternate cross-reference
-- D9MM-11A — Toshiba OEM code for the same unit
+- D9MM-11A — Toshiba original code for the same unit
 - TX-901AB — another alternate code
 
 ##### FAQ
@@ -26638,7 +26638,7 @@ Yes. The KF-M7099H is a Matsushita cross-reference for the 9-inch amber CRT that
 
 Yes. Our KTV800M LCD module is a direct plug-and-play replacement. Same HONDA 20-pin connector, same DC 24V power. Direct installation, no parameter changes.
 
-###### What other OEM codes match the KF-M7099H?
+###### What other original codes match the KF-M7099H?
 
 The KF-M7099H is cross-compatible with FANUC A61L-0001-0093, MDT947B-2B, D9MM-11A, and TX-901AB.
 
@@ -26653,7 +26653,7 @@ Description: NUM 760 CNC control 9-inch monochrome CRT replaced with custom TFT 
 
 Buy Now →
 
-The NUM 760 is a French-designed CNC control manufactured by NUM (Schneider Electric), widely used in machine tools across Europe and Asia. Its original 9-inch monochrome CRT (model MVB 241 NU) is a known failure point — after 15-20 years, the CRT tube dims, flickers, or fails completely. OEM replacements are long discontinued. This case study documents a custom LCD replacement for a NUM 760 control.
+The NUM 760 is a French-designed CNC control manufactured by NUM (Schneider Electric), widely used in machine tools across Europe and Asia. Its original 9-inch monochrome CRT (model MVB 241 NU) is a known failure point — after 15-20 years, the CRT tube dims, flickers, or fails completely. Original replacements are long discontinued. This case study documents a custom LCD replacement for a NUM 760 control.
 
 NUM 760 CNC original 9-inch monochrome CRT — model MVB 241 NU | Source: Kongto Technology
 
@@ -26702,7 +26702,7 @@ Tool offset values are small numbers in a crowded screen. On a CRT that has lost
 
 ##### Why the Display Could Not Simply Be Replaced
 
-The MVB 241 NU is a 9-inch monochrome CRT made for this control. OEM replacements are discontinued, and a full control retrofit would replace working servos and drives to solve a display problem. A generic LCD monitor cannot read the NUM's monochrome video signal, so the machine needs a module built for this interface rather than an adapter bolted onto a desktop panel.
+The MVB 241 NU is a 9-inch monochrome CRT made for this control. Original replacements are discontinued, and a full control retrofit would replace working servos and drives to solve a display problem. A generic LCD monitor cannot read the NUM's monochrome video signal, so the machine needs a module built for this interface rather than an adapter bolted onto a desktop panel.
 
 ##### Installation and Verification
 
@@ -26761,7 +26761,7 @@ Panasonic (Matsushita) 9-inch green phosphor CRT monitor — front view showing 
 
 ##### The Challenge
 
-This build covers a Matsushita/Panasonic green CRT on CNC equipment. The P39 phosphor had degraded, and the green image was barely visible even in a dim workshop. OEM replacement CRTs were discontinued, and a full panel replacement was not economic. The aim was a practical LCD upgrade matching the original signal and mounting.
+This build covers a Matsushita/Panasonic green CRT on CNC equipment. The P39 phosphor had degraded, and the green image was barely visible even in a dim workshop. Original replacement CRTs were discontinued, and a full panel replacement was not economic. The aim was a practical LCD upgrade matching the original signal and mounting.
 
 Panasonic 9-inch green CRT — top view showing housing
 
@@ -26838,7 +26838,7 @@ Description: Planeta (KBA Koenig & Bauer) printing press CRT monitor replaced wi
 
 Buy Now →
 
-Planeta, now part of KBA Koenig & Bauer AG, is one of the world's leading manufacturers of sheetfed offset printing presses. Their press control consoles use industrial CRT monitors for operation, monitoring, and diagnostics. As these CRTs age beyond their 15-20 year design life, failures become common — dim displays, color drift, or complete black screens. OEM CRT replacements are long discontinued. This case study documents a successful custom LCD replacement for a Planeta printing press control console.
+Planeta, now part of KBA Koenig & Bauer AG, is one of the world's leading manufacturers of sheetfed offset printing presses. Their press control consoles use industrial CRT monitors for operation, monitoring, and diagnostics. As these CRTs age beyond their 15-20 year design life, failures become common — dim displays, color drift, or complete black screens. Original CRT replacements are long discontinued. This case study documents a successful custom LCD replacement for a Planeta printing press control console.
 
 Planeta (KBA) sheetfed offset printing press | Source: Kongto Technology
 
@@ -26907,7 +26907,7 @@ Description: Totoku CDT14148B 14-inch color CRT replaced with KTV148 12.1 TFT LC
 
 Buy Now →
 
-The Totoku CDT14148B is a 14-inch color CRT display used on various CNC and industrial equipment. Totoku (also known as TOTOKU Electric) manufactured high-reliability CRTs for OEM applications, and the CDT14148B was one of their 14-inch models featuring a 15-pin D-Sub RGB interface. When this CRT fails — dim image, color shift, or no display — the replacement is a straightforward LCD upgrade using our KTV148 12.1-inch TFT LCD module with a custom adapter bracket.
+The Totoku CDT14148B is a 14-inch color CRT display used on various CNC and industrial equipment. Totoku (also known as TOTOKU Electric) manufactured high-reliability CRTs for original applications, and the CDT14148B was one of their 14-inch models featuring a 15-pin D-Sub RGB interface. When this CRT fails — dim image, color shift, or no display — the replacement is a straightforward LCD upgrade using our KTV148 12.1-inch TFT LCD module with a custom adapter bracket.
 
 Totoku CDT14148B 14-inch color CRT display | Source: Kongto Technology
 
@@ -26915,7 +26915,7 @@ Totoku CDT14148B CRT with model and specification label | Source: Kongto Technol
 
 ##### The Challenge
 
-The Totoku CDT14148B CRT had developed a severe color shift and dim image, making it impossible to read critical machine data. The original CRT used a 15-pin D-Sub RGB interface that isn't directly compatible with standard LCD monitors. OEM replacement CRTs were no longer available, and a full system replacement was not economic. The aim was a custom LCD solution that could read the 15-pin RGB signal and fit the existing cutout.
+The Totoku CDT14148B CRT had developed a severe color shift and dim image, making it impossible to read critical machine data. The original CRT used a 15-pin D-Sub RGB interface that isn't directly compatible with standard LCD monitors. Original replacement CRTs were no longer available, and a full system replacement was not economic. The aim was a custom LCD solution that could read the 15-pin RGB signal and fit the existing cutout.
 
 Totoku CDT14148B 15-pin D-Sub RGB signal interface | Source: Kongto Technology
 
@@ -26959,7 +26959,7 @@ Totoku CDT14149B-1A CRT with model label | Source: Kongto Technology
 
 ##### The Challenge
 
-The Totoku CDT14149B-1A CRT had developed a dim display with noticeable flicker — classic signs of aging flyback transformer and CRT phosphor degradation. The OEM CRT was discontinued, and a full control board replacement was not economic. The aim was a practical LCD upgrade that restored the display without replacing the entire control system.
+The Totoku CDT14149B-1A CRT had developed a dim display with noticeable flicker — classic signs of aging flyback transformer and CRT phosphor degradation. The original CRT was discontinued, and a full control board replacement was not economic. The aim was a practical LCD upgrade that restored the display without replacing the entire control system.
 
 Totoku CDT14149B-1A CRT — detail view | Source: Kongto Technology
 
@@ -27136,12 +27136,12 @@ The SIM-16 is a complete monitor assembly, not a standard VGA display. The Totok
 
 On-site installation is a direct swap: remove the failed CRT, fit the replacement in the same housing, reconnect, power up.
 
-##### OEM Replacement vs Retrofit
+##### Original Replacement vs Retrofit
 
-Item | OEM monitor assembly | Custom TFT retrofit |
+Item | Original monitor assembly | Custom TFT retrofit |
 
 Availability | No longer in production | Built to order |
-Lead time | OEM assembly replacement | Module replacement |
+Lead time | Original assembly replacement | Module replacement |
 Cost | Per quote | Quoted per unit — contact us for the current price |
 Chassis modification | Not applicable | None — original mounting points reused |
 On-site time | Assembly swap | Direct swap |
@@ -27543,7 +27543,7 @@ Customization Option | Available Choices | Notes |
 
 Bezel Color | Black, White, Silver, Custom RAL color | Powder-coated aluminum bezel; RAL matching available for brand consistency |
 
-Logo / Branding | OEM logo, silk-screen printing, laser engraving, adhesive badge | Logo placement on bezel or rear housing; vector artwork required |
+Logo / Branding | Original logo, silk-screen printing, laser engraving, adhesive badge | Logo placement on bezel or rear housing; vector artwork required |
 
 Custom Cable & Connectors | Custom cable length, right-angle connector, sealed connector, terminal block | Lengths from 0.5 m to 10 m; choose connector type for your controller |
 
@@ -27620,7 +27620,7 @@ Buy Now →
 
 Display type: Mitsubishi 14-inch Color CRT | Reading time: 8 min
 
-The EUM-1491A is a Mitsubishi 14-inch color CRT display commonly found on industrial CNC equipment. After 15-25 years of continuous service, these CRTs commonly fail — dim image, color shift, flicker, or complete black screen. OEM CRT replacements are increasingly hard to find. The KTV148 12.1-inch TFT LCD is the engineered replacement: it takes the existing 9-pin signal and runs on DC 24 V, with zero parameter changes.
+The EUM-1491A is a Mitsubishi 14-inch color CRT display commonly found on industrial CNC equipment. After 15-25 years of continuous service, these CRTs commonly fail — dim image, color shift, flicker, or complete black screen. Original CRT replacements are increasingly hard to find. The KTV148 12.1-inch TFT LCD is the engineered replacement: it takes the existing 9-pin signal and runs on DC 24 V, with zero parameter changes.
 
 Figure: EUM-1491A Mitsubishi 14-inch color CRT display with model label | Source: Kongto Technology
 
@@ -28622,7 +28622,7 @@ Original CRT Model | Screen Size | Fanuc System |
 A61L-0001-0093 | 9" monochrome | 0, 0i, OM-D, 16i, 18i |
 A61L-0001-0074 | 14" color | 0, 0i, 16i, 18i, 21i |
 A61L-0001-0096 | 14" color | 0i, Power Mate |
-D9MM-11A | 9" color | 0, 0i (Toshiba OEM) |
+D9MM-11A | 9" color | 0, 0i (Toshiba original) |
 
 ##### Step 1: Power Down and Safety
 
@@ -28723,7 +28723,7 @@ A61L-0001-0074 | 14" color CRT | FANUC 15, 16, 18, early 0i | KT-0074-LCD | Yes 
 
 D9MM-11A | 9" monochrome (Matsushita) | Same as A61L-0001-0093 | KT-0093-LCD | Yes ✓ |
 
-Note: "KT-" part numbers are Kongto Technology upgrade modules. OEM part numbers may vary by region.
+Note: "KT-" part numbers are Kongto Technology upgrade modules. Original part numbers may vary by region.
 
 ##### Part 2: How to Identify Your Display Model
 
@@ -29177,7 +29177,7 @@ Before purchasing any replacement, verify your HAAS monitor model. The HAAS 28HM
 
 ###### HAAS Monitor Cross-Reference Table
 
-OEM Part Number | Alternate #1 | Alternate #2 | Screen Type | Size | Interface | Compatible Machines |
+Original Part Number | Alternate #1 | Alternate #2 | Screen Type | Size | Interface | Compatible Machines |
 28HM-NM4 | 93-5220C | 93-5220 | Monochrome Amber CRT | 12" (12.1") | 9-pin D-Sub | VF-1, VF-2, VF-3, VF-4, VF-6 |
 93-5222 | — | — | Monochrome CRT | 10" | 9-pin D-Sub | VF-0, VF-1 (early) |
 
@@ -29259,7 +29259,7 @@ Restore main power and start the HAAS machine. The LCD will display the HAAS con
 Option | Estimated Cost | Time | Result | Warranty |
 Repair existing CRT | Varies by repair shop | 1-4 weeks | Temporary fix (3-12 months) | Usually none |
 Buy used CRT (eBay/auction) | Varies by market | 2-14 days | Unknown remaining life | None |
-OEM LCD kit (HAAS) | Varies by supplier | 4-8 weeks | New but expensive | 90 days |
+Original LCD kit (HAAS) | Varies by supplier | 4-8 weeks | New but expensive | 90 days |
 Kongto LCD Upgrade | $380 | 1 business day | New, brighter, longer life | 2 years |
 
 ##### HAAS 9-Pin D-Sub Connector Pinout
@@ -29362,7 +29362,7 @@ The CRT assembly in Haas machines is typically mounted in a swing-arm enclosure.
 CRT Part # | HAAS Machine | Display Type | Connector | Kongto LCD |
 
 28HM-NM4 (Hitachi) | VF-1, VF-2, VF-3, SL-10, SL-20 | 9-inch monochrome CRT (amber or green) | 9-pin D-sub | $380 |
-93-5220C (HAAS OEM) | VF-4, VF-5, VF-6, HS-1, HS-2 | 9-inch monochrome CRT (amber) | 9-pin D-sub | $380 |
+93-5220C (HAAS original) | VF-4, VF-5, VF-6, HS-1, HS-2 | 9-inch monochrome CRT (amber) | 9-pin D-sub | $380 |
 12-inch CRT variant | VF-7, VF-8, large-frame machines | 12-inch monochrome CRT (white phosphor) | 9-pin D-sub | $380 |
 
 ##### Symptom Diagnosis Table
@@ -29474,7 +29474,7 @@ Systems: SINUMERIK 810, 820, 840D
 
 Connector: 2-row 16-pin
 
-Retrofit: Lower cost than sourcing a new OEM display. Siemens LCD solutions
+Retrofit: Lower cost than sourcing a new original display. Siemens LCD solutions
 
 ###### Mazak / Okuma / Haas
 
@@ -29499,7 +29499,7 @@ Buy LCD retrofit when: CRT has failed, machine runs production daily, planned us
 
 Consider used CRT only when: Machine retiring within 6 months, or stopgap while LCD kit ships.
 
-Be cautious with OEM replacement CRTs: refurbished old units are scarce; check the current asking price against an LCD kit before deciding.
+Be cautious with original replacement CRTs: refurbished old units are scarce; check the current asking price against an LCD kit before deciding.
 
 ##### 6. Market Outlook
 
@@ -29560,7 +29560,7 @@ Buy Now →
 
 Display type: Mitsubishi 14-inch Color CRT | Reading time: 8 min
 
-The JUM-1482 is a Mitsubishi 14-inch color CRT display commonly found on industrial CNC equipment. After 15-25 years of continuous service, these CRTs commonly fail — dim image, color shift, flicker, or complete black screen. OEM CRT replacements are increasingly hard to find. The KTV148 12.1-inch TFT LCD is the engineered replacement: it takes the existing 9-pin signal and runs on DC 24 V, with zero parameter changes.
+The JUM-1482 is a Mitsubishi 14-inch color CRT display commonly found on industrial CNC equipment. After 15-25 years of continuous service, these CRTs commonly fail — dim image, color shift, flicker, or complete black screen. Original CRT replacements are increasingly hard to find. The KTV148 12.1-inch TFT LCD is the engineered replacement: it takes the existing 9-pin signal and runs on DC 24 V, with zero parameter changes.
 
 Figure: JUM-1482 Mitsubishi 14-inch color CRT display with model label | Source: Kongto Technology
 
@@ -30433,7 +30433,7 @@ Sinumerik 810D/840D | 6FC4600-0AR04 | 8.4" color | Proprietary | Via signal cabl
 
 To find the correct LCD replacement for your machine:
 
-- Check the CRT label. Look for a sticker on the CRT bezel or rear housing. The OEM part number is usually printed as 6FC3988-7FA20, 6FC3988-7FA21, SM0901-579417TA, or 6FC4600-0AR04.
+- Check the CRT label. Look for a sticker on the CRT bezel or rear housing. The original part number is usually printed as 6FC3988-7FA20, 6FC3988-7FA21, SM0901-579417TA, or 6FC4600-0AR04.
 
 - Check your control model. The Sinumerik control type is displayed on the machine nameplate or the control panel: 810T (GA2 or GA3), 820T, 810D, 840D.
 
@@ -30523,7 +30523,7 @@ CRT repair (tube replacement) | Varies by repair shop | Varies | Temporary fix �
 Used CRT (surplus market) | Varies by seller | Varies | Unknown condition — may fail immediately |
 Kongto LCD upgrade | $399 | 30 minutes | per-datasheet lifespan, 2-year warranty |
 
-The 810T and 820T CRT has been discontinued by Siemens for over 15 years. OEM replacements are not available. Used CRTs from surplus dealers are themselves 15–25 years old and failing. An LCD upgrade is the only practical long-term solution.
+The 810T and 820T CRT has been discontinued by Siemens for over 15 years. Original replacements are not available. Used CRTs from surplus dealers are themselves 15–25 years old and failing. An LCD upgrade is the only practical long-term solution.
 
 ##### Why Siemens 810T/820T LCD Upgrade Makes Sense
 
@@ -30598,7 +30598,7 @@ Two cost paths matter: keep repairing the CRT, or replace the display interface 
 
 - Price of the LCD module for your exact model
 
-- Price and lead time of an OEM display or a CRT repair
+- Price and lead time of an original display or a CRT repair
 
 - Your machine hour rate and shift pattern
 
@@ -30972,7 +30972,7 @@ The SM0901 (also labeled 579417 TA) is a 9" display used on SINUMERIK 810D/840D 
 
 ###### SM1200 — 840D Power Line Color TFT
 
-The SM1200 (6FC5221-0AA01) is a 12.1" color TFT display used on SINUMERIK 840D Power Line systems. It is a higher-end display compared to the monochrome units. Our KTV121 replacement is a direct alternative at a fraction of the Siemens OEM price.
+The SM1200 (6FC5221-0AA01) is a 12.1" color TFT display used on SINUMERIK 840D Power Line systems. It is a higher-end display compared to the monochrome units. Our KTV121 replacement is a direct alternative at a fraction of the Siemens original price.
 
 ###### SINUMERIK 810 — 9" Monochrome CRT
 
@@ -31205,9 +31205,9 @@ Buy Now →
 
 Published: September 11, 2026 | Category: Toshiba LCD Retrofit | Author: szkongto01
 
-The TOSHIBA D15CM is a 14-inch colour CRT display module. Toshiba built CRT displays for CNC control manufacturers as an OEM supplier rather than selling them under its own control brand, which is why a D15CM often turns up in a machine whose control badge says something else entirely — FANUC, Mazak or a machine builder's own name.
+The TOSHIBA D15CM is a 14-inch colour CRT display module. Toshiba built CRT displays for CNC control manufacturers as a supplier rather than selling them under its own control brand, which is why a D15CM often turns up in a machine whose control badge says something else entirely — FANUC, Mazak or a machine builder's own name.
 
-That OEM relationship is also why Toshiba part numbers are so easily mixed up. The D9MM-11A and D14CM-01A are separate Toshiba models that correspond to FANUC A61L part numbers and use the 20-pin Honda MR-20M connector. The D15CM is a different 14-inch colour unit with its own listing. Confirm the marking on the display before ordering.
+That supply relationship is also why Toshiba part numbers are so easily mixed up. The D9MM-11A and D14CM-01A are separate Toshiba models that correspond to FANUC A61L part numbers and use the 20-pin Honda MR-20M connector. The D15CM is a different 14-inch colour unit with its own listing. Confirm the marking on the display before ordering.
 
 ⚠️ Quick Answer: A TOSHIBA D15CM 14-inch colour CRT is replaced with a 12.1-inch TFT-LCD industrial panel, 800x600, 400 cd/m2. It runs on the original AC 100-240V supply and the original RGB analog signal path, so no rewiring and no parameter changes. $480, outright sale, 2-year warranty.
 Get TOSHIBA D15CM LCD Quote →
@@ -31247,7 +31247,7 @@ Dead screen with the control still running | Flyback transformer or high-voltage
 Display drops out after warm-up | Thermal fault on the display board | Sometimes | LCD upgrade (permanent) |
 Buzzing or arcing from the housing | Aging high-voltage insulation | No | LCD upgrade (safety) |
 
-Toshiba's OEM CRTs were built to the control manufacturer's specification, which means replacement tubes were never a normal spare part — they were supplied to the control builder, not to end users. That supply route closed long ago. An LCD module is now the realistic route back to a working display.
+Toshiba's CRTs were built to the control manufacturer's specification, which means replacement tubes were never a normal spare part — they were supplied to the control builder, not to end users. That supply route closed long ago. An LCD module is now the realistic route back to a working display.
 
 ##### Toshiba LCD Upgrade Products
 
@@ -31285,7 +31285,7 @@ Expect 10 to 15 minutes of work. Because the module reuses the original AC suppl
 ##### Frequently Asked Questions
 
 Q: My machine is a FANUC but the display says TOSHIBA D15CM. Is that normal?
-A: Yes. Toshiba supplied CRT displays to CNC control manufacturers as an OEM, so the display brand and the control brand frequently differ. Order against the display marking.
+A: Yes. Toshiba supplied CRT displays to CNC control manufacturers as an original-equipment supplier, so the display brand and the control brand frequently differ. Order against the display marking.
 
 Q: Is the D15CM the same as the D14CM-01A?
 A: No. The D14CM-01A and D9MM-11A correspond to FANUC A61L part numbers and use the 20-pin Honda MR-20M connector. The D15CM is a separate 14-inch colour unit — send a photo of the label and connector and we will match it.
@@ -31310,7 +31310,7 @@ info@cncdisplay.com | WhatsApp
 
 Q: What is a TOSHIBA D15CM display?
 
-A: The TOSHIBA D15CM is a 14-inch colour CRT display module. Toshiba built CRT displays for CNC control manufacturers as an OEM supplier, so the D15CM appears on machines whose control carries a different brand name.
+A: The TOSHIBA D15CM is a 14-inch colour CRT display module. Toshiba built CRT displays for CNC control manufacturers as a supplier, so the D15CM appears on machines whose control carries a different brand name.
 
 Q: What replaces a TOSHIBA D15CM CRT?
 
@@ -31353,7 +31353,7 @@ A: Send a photo of the display label and of the connector on the back of the CRT
 
 ### MDT-1283B: Three Names, One Display — Replacement Guide
 URL: https://cncdisplay.com/posts/article_20260507_MDT1283B_LCD_Replacement.html
-Description: One MDT-1283B, three OEM labels: Totoku MDT1283B-1A, Mazak MDT-1283-02, Mitsubishi 12A-VXC. Self-diagnosis, V2.62 kit specs and model compatibility details.
+Description: One MDT-1283B, three original labels: Totoku MDT1283B-1A, Mazak MDT-1283-02, Mitsubishi 12A-VXC. Self-diagnosis, V2.62 kit specs and model compatibility details.
 
 Replacement Guide
 
@@ -31389,7 +31389,7 @@ Original CRT runs at 60–80W with significant waste heat. V2.62 LCD consumes un
 
 ##### The MDT-1283B: Three Names, One Display
 
-Among early-model Mazak CNC machines, the MDT-1283B is one of the most widely encountered 12-inch CRT displays. The panel itself was built by Totoku, and the same monitor carries three different OEM labels — the display maker's own model, the Mazak part number stamped on units shipped with Mazatrol controls, and a Mitsubishi cross-reference — but they are fundamentally the same product:
+Among early-model Mazak CNC machines, the MDT-1283B is one of the most widely encountered 12-inch CRT displays. The panel itself was built by Totoku, and the same monitor carries three different original labels — the display maker's own model, the Mazak part number stamped on units shipped with Mazatrol controls, and a Mitsubishi cross-reference — but they are fundamentally the same product:
 
 Mazak
 
@@ -31409,7 +31409,7 @@ Mitsubishi
 
 ✓ Compatible
 
-Regardless of which label appears on your machine, they are all the same 12-inch CRT display, widely used in early Mazak CNC control systems: Totoku is the display manufacturer, Mazak is the CNC system builder whose part number appears on units fitted to Mazatrol controls, and 12A-VXC is Mitsubishi's cross-reference label. Our replacement kit covers all three variants with a single SKU — no need to identify which OEM made your unit.
+Regardless of which label appears on your machine, they are all the same 12-inch CRT display, widely used in early Mazak CNC control systems: Totoku is the display manufacturer, Mazak is the CNC system builder whose part number appears on units fitted to Mazatrol controls, and 12A-VXC is Mitsubishi's cross-reference label. Our replacement kit covers all three variants with a single SKU — no need to identify which manufacturer made your unit.
 
 MDT-1283B original CRT label identification
 
@@ -31490,7 +31490,7 @@ Supported Input Signals | RGB / EGA / CGA / MDA (auto-detect, multi-format) |
 
 Power Input | AC 100–240V / 0.2A (universal voltage) |
 
-Power Consumption | ≤ 20W (vs. original CRT: 60–80W) |
+Power Consumption | ≤ 20W (vs. Original CRT: 60–80W) |
 
 Backlight | LED (zero flicker, instant on) |
 
@@ -31614,9 +31614,9 @@ Snap a clear photo of the original monitor's label and send it to us via WhatsAp
 
 The MDT-1283B is a 12-inch monochrome CRT used on early Mazak CNC controls. Kongto replaces it with a 10.4-inch TFT-LCD industrial panel using the original connector and mounting points.
 
-###### The MDT-1283B carries three OEM labels - does one kit cover all of them?
+###### The MDT-1283B carries three original labels - does one kit cover all of them?
 
-Yes. Mazak MDT-1283-02, Totoku MDT1283-1A and Mitsubishi 12A-VXC are the same 12-inch display. One SKU covers all three variants, so you do not need to identify which OEM built your unit.
+Yes. Mazak MDT-1283-02, Totoku MDT1283-1A and Mitsubishi 12A-VXC are the same 12-inch display. One SKU covers all three variants, so you do not need to identify which manufacturer built your unit.
 
 ###### What is firmware V2.62?
 
@@ -31735,7 +31735,7 @@ Brand | Country | Strengths | LCD Product Line | FANUC Compatibility | Price (10
 Kongto Technology | China | FANUC specialization, plug-and-play retrofit kits, competitive pricing, fast delivery | 8.4"-15" LCD + signal converters | Full FANUC series (0, 3, 6, 10, 11, 12, 15, 16, 18, 21, 30, 31, 32, 35, 0i, 0i-F, 31i-B5) | Request a quote |
 Mitsubishi Electric | Japan | Wide product range, high reliability, integrates with Mitsubishi CNC/PLC | 7"-21" LCD, touch optional | Selected models via third-party converters | Request a quote |
 Siemens | Germany | Deep integration with Siemens CNC/PLC ecosystem, SIMATIC HMI line | 7"-22" LCD + touch, industrial PCs | Not FANUC-specific (SINUMERIK native) | Request a quote |
-FANUC (OEM) | Japan | Original equipment, manufacturer support from FANUC service | 9"-15" LCD (Panel i series) | Full FANUC series | Request a quote |
+FANUC (original) | Japan | Original equipment, manufacturer support from FANUC service | 9"-15" LCD (Panel i series) | Full FANUC series | Request a quote |
 Advantech | Taiwan | Broad industrial computing portfolio, global distribution network | 6.5"-24" LCD + touch, panel PCs | Generic VGA/HDMI (requires converter for FANUC) | Request a quote |
 Omron | Japan | Automation ecosystem, robust industrial PCs with display | 7"-21" LCD, Industrial PCs | Via signal converters only | Request a quote |
 Kontron | Germany | European quality, long-term availability (7+ year lifecycle), custom designs | 8"-24" LCD + touch | Generic VGA/DVI (converter required) | Request a quote |
@@ -31745,7 +31745,7 @@ Wincor Nixdorf / Diebold Nixdorf | Germany/USA | Ruggedized industrial panels, s
 
 - FANUC Specialization: Purpose-built for FANUC CNC display replacement with exact form-factor compatibility, matching mounting holes and connector pinouts
 
-- Cost Leadership: Lower than sourcing a new OEM LCD module, with every unit checked before dispatch
+- Cost Leadership: Lower than sourcing a new original LCD module, with every unit checked before dispatch
 
 - Fast Delivery: Standard models available to order; lead time confirmed per order. Express shipping available for urgent CRT failures
 
@@ -32467,7 +32467,7 @@ FANUC系统 | 原配显示器 | 推荐LCD | 是否需要信号转换器 |
 
 - 防眩光处理：采用光学贴合与减反射涂层，适用于高环境光场景。与标准面板相比，可减少眩光。
 
-- 定制安装：为非标外壳提供VESA或OEM专用支架。江图科技提供适用于30余种CNC品牌的激光切割适配板。
+- 定制安装：为非标外壳提供VESA或定制专用支架。江图科技提供适用于30余种CNC品牌的激光切割适配板。
 
 - 宽温范围：-40°C至+85°C的极端环境型号。采用工业级LCD面板和宽温液晶材料。
 
@@ -37411,9 +37411,9 @@ MELDAS M64 / E60 / M50 / M500 / M520 / M3 / M310 / C64 全系列系统兼容
 聚焦漂移，字迹模糊 | 聚焦阳极氧化、高压包输出电压不稳定 | 加工参数误读风险骤增，"G54""G55"等关键代码混淆导致撞刀 |
 间歇黑屏/闪烁 | 高压包匝间短路、行场扫描电路电解电容干涸 | 随机停机，可能打断生产 |
 阳极高压打火 (10kV+) | 高压帽绝缘老化、显像管管座漏电 | 人身触电风险 + 设备"打火"电磁干扰导致 NC 控制器异常复位 |
-无法采购原装备件 | OEM CRT 生产已结束 | 二手 CRT 无质保，剩余寿命不可预知 |
+无法采购原装备件 | Original CRT 生产已结束 | 二手 CRT 无质保，剩余寿命不可预知 |
 
-故障率、维修频次和停机损失因机床状态、班次安排和现场支持条件而异，我们不对这类指标发布行业平均值。可以确认的是：OEM CRT 备件已停产，维修只能依赖剩余寿命不确定的二手件。
+故障率、维修频次和停机损失因机床状态、班次安排和现场支持条件而异，我们不对这类指标发布行业平均值。可以确认的是：original CRT 备件已停产，维修只能依赖剩余寿命不确定的二手件。
 
 结论：对于多班运行的机床，一次非计划停机带来的停产损失，可能高于一次计划内的显示器更换。具体取舍取决于生产排程和该机型的维修路径。
 
@@ -42242,7 +42242,7 @@ Sinumerik 810D/840D | 6FC4600-0AR04 | 8.4寸彩色 | 专用 | 电源随信号线
 
 要为您的机床找到正确的LCD替换方案：
 
-- 查看CRT标签。在CRT面板或后壳上寻找贴纸。OEM零件号通常印为6FC3988-7FA20、6FC3988-7FA21、SM0901-579417TA或6FC4600-0AR04。
+- 查看CRT标签。在CRT面板或后壳上寻找贴纸。原厂零件号通常印为6FC3988-7FA20、6FC3988-7FA21、SM0901-579417TA或6FC4600-0AR04。
 
 - 查看控制系统型号。Sinumerik控制类型显示在机床铭牌或控制面板上：810T（GA2或GA3）、820T、810D、840D。
 
@@ -42332,7 +42332,7 @@ CRT维修（换显像管） | – | 3–10天 | 临时解决——CRT仍会再�
 二手CRT（二手市场） | – | 不定 | 状态不明——可能立即故障 |
 Kongto LCD升级 | | 30分钟 | 额定寿命以型号规格书为准，2年质保 |
 
-810T和820T CRT已被Siemens停产超过15年。OEM替换件已不可得。二手商处的二手CRT本身已使用15–25年且正在老化。LCD升级是常见的长期解决方案。
+810T和820T CRT已被Siemens停产超过15年。原厂替换件已不可得。二手商处的二手CRT本身已使用15–25年且正在老化。LCD升级是常见的长期解决方案。
 
 ##### 为什么Siemens 810T/820T LCD升级值得选择
 
@@ -42888,9 +42888,9 @@ Description: 东芝 TOSHIBA D15CM 14 英寸彩色 CRT 转 12.1 英寸 TFT-LCD �
 
 ##### 为什么机床铭牌和控制品牌对不上
 
-东芝在 CRT 时代是控制厂家的 OEM 供应商——它把显示器卖给 FANUC、Mazak 以及机床厂，而不是自己卖控制系统。所以一台铭牌写着别家品牌的机床上，装着一台东芝显示器，是很常见的情况。
+东芝在 CRT 时代是控制厂家的 original 供应商——它把显示器卖给 FANUC、Mazak 以及机床厂，而不是自己卖控制系统。所以一台铭牌写着别家品牌的机床上，装着一台东芝显示器，是很常见的情况。
 
-这层 OEM 关系也导致东芝型号极易混淆：客户以为"东芝型号都一样"，实际上不是一个东西。
+这层 original 关系也导致东芝型号极易混淆：客户以为"东芝型号都一样"，实际上不是一个东西。
 
 ##### 先确认您的东芝显示器是哪一个
 
@@ -42928,7 +42928,7 @@ D14CM-01A 与 D9MM-11A 之所以能给出 FANUC 对应件号，是因为这两�
 开机一段时间后画面消失 | 显示板热故障 | 有时可修 |
 外壳内嗡嗡声或打火声 | 高压绝缘老化 | 否，且属安全隐患 |
 
-东芝的 OEM CRT 是按控制厂家的规格生产的，这意味着显像管从来不是面向终端用户的备件——它供给控制厂家，不供给最终用户。这条供货渠道早已关闭。现在回到可用显示的现实路径就是 LCD 替换模块。
+东芝的 original CRT 是按控制厂家的规格生产的，这意味着显像管从来不是面向终端用户的备件——它供给控制厂家，不供给最终用户。这条供货渠道早已关闭。现在回到可用显示的现实路径就是 LCD 替换模块。
 
 ##### 相关产品
 
@@ -42954,7 +42954,7 @@ D14CM-01A 与 D9MM-11A 之所以能给出 FANUC 对应件号，是因为这两�
 
 ##### 常见问题
 
-- 我的机床是 FANUC，但显示器写着 TOSHIBA D15CM，正常吗？正常。东芝作为 OEM 向控制厂家供应 CRT，显示器品牌与控制品牌不一致是常态。请按显示器上的标记选型。
+- 我的机床是 FANUC，但显示器写着 TOSHIBA D15CM，正常吗？正常。东芝作为 original 向控制厂家供应 CRT，显示器品牌与控制品牌不一致是常态。请按显示器上的标记选型。
 
 - D15CM 和 D14CM-01A 是同一个吗？不是。D14CM-01A 与 D9MM-11A 有对应的 FANUC A61L 件号，接口为 20 针 Honda MR-20M。D15CM 是另一个 14 英寸彩色型号——请拍铭牌与接口照片，我们为您匹配。
 
@@ -44935,7 +44935,7 @@ Description: 松下 KF-M7099H 9寸琥珀 CRT 替换 LCD。交叉参考 FANUC A61
 
 #### 松下 KF-M7099H CRT 替换 LCD 定制案例
 
-松下 KF-M7099H 是 9 寸琥珀色单色 CRT——与 FANUC 编号 A61L-0001-0093 完全相同的显示器。松下曾作为 OEM 供应商制造这些 CRT，广泛应用于 FANUC 0 系列、0i 系列和 OM 系列数控系统。CRT 故障时（变暗、闪烁或黑屏），最简单的方法是用 KTV800M LCD 模块直接替换。其他交叉编号包括 MDT947B-2B、D9MM-11A、TX-901AB。全部采用同一 HONDA 20 针接口、相同 DC 24V 电源。
+松下 KF-M7099H 是 9 寸琥珀色单色 CRT——与 FANUC 编号 A61L-0001-0093 完全相同的显示器。松下曾作为 original 供应商制造这些 CRT，广泛应用于 FANUC 0 系列、0i 系列和 OM 系列数控系统。CRT 故障时（变暗、闪烁或黑屏），最简单的方法是用 KTV800M LCD 模块直接替换。其他交叉编号包括 MDT947B-2B、D9MM-11A、TX-901AB。全部采用同一 HONDA 20 针接口、相同 DC 24V 电源。
 松下 KF-M7099H CRT 已极度昏暗，CRT 原配件早已停产停供。我们提供了 KTV800M 9 寸 TFT LCD 模块——用于 FANUC A61L-0001-0093 的相同直装方案。安装步骤：断电、拆 CRT 外壳（4颗螺丝）、断开 HONDA 20 针和 DC 电源、安装 LCD、接回同两根线、通电。
 400 cd/m² 亮度明显高于老化 CRT，几何稳定、无闪烁。数控系统无需任何参数更改。
 
@@ -44951,7 +44951,7 @@ Q: Can the Matsushita KF-M7099H CRT be replaced with an LCD?
 
 A: Yes. Our KTV800M LCD module is a direct plug-and-play replacement for the Matsushita KF-M7099H CRT. It uses the same HONDA 20-pin connector and DC 24V power. Direct installation, no parameter changes.
 
-Q: What other OEM codes match the KF-M7099H?
+Q: What other original codes match the KF-M7099H?
 
 A: The KF-M7099H is cross-compatible with FANUC A61L-0001-0093, MDT947B-2B, D9MM-11A, and TX-901AB. All refer to the same 9-inch amber monochrome CRT.
 
@@ -44964,7 +44964,7 @@ Description: Totoku CDT14148B 是 14 寸彩色 CRT 显示器，采用 15 针 D-S
 
 立即购买 →
 
-Totoku CDT14148B 是一款 14 寸彩色 CRT 显示器，用在各类数控与工业设备上。Totoku（即 TOTOKU Electric）为 OEM 生产高可靠 CRT，CDT14148B 是其 14 寸机型之一，采用 15 针 D-Sub RGB 接口。这块 CRT 一旦失效（画面发暗、偏色或完全不显示），替换路径很直接：用我们的 KTV148 12.1 寸 TFT LCD 模块加定制转接支架做 LCD 升级。
+Totoku CDT14148B 是一款 14 寸彩色 CRT 显示器，用在各类数控与工业设备上。Totoku（即 TOTOKU Electric）为 original 生产高可靠 CRT，CDT14148B 是其 14 寸机型之一，采用 15 针 D-Sub RGB 接口。这块 CRT 一旦失效（画面发暗、偏色或完全不显示），替换路径很直接：用我们的 KTV148 12.1 寸 TFT LCD 模块加定制转接支架做 LCD 升级。
 
 Totoku CDT14148B 14 寸彩色 CRT 显示器 | 来源：江图科技
 
@@ -45153,7 +45153,7 @@ FANUC A61L-0001-0096 | 12.1" LCD | FANUC series |
 FANUC A61L-0001-0097 | 12.1" LCD | FANUC series |
 FANUC A02B-0094-C022 | 12.1" LCD | FANUC controls with 14-inch colour CRT |
 FANUC A02B-0200-C071 / TATUNG CD14JBS | 12.1" LCD | FANUC controls |
-FANUC TX-1424AB | 12.1" LCD | FANUC 0/0i (Toshiba OEM) |
+FANUC TX-1424AB | 12.1" LCD | FANUC 0/0i (Toshiba original) |
 Toshiba D14CM-01A | 12.1" LCD | FANUC and other controls with Toshiba CRT |
 Toshiba D15CM | 12.1" LCD | FANUC and other controls with Toshiba CRT |
 Mazak 14-inch CRT | 12.1" LCD | Mazak Mazatrol |
@@ -45237,7 +45237,7 @@ FANUC A61L-0001-0092 | 8" LCD | FANUC 0/0i series |
 FANUC A61L-0001-0093 | 8" LCD | FANUC 0/0i series |
 FANUC A61L-0001-0095 9-inch CRT to LCD Upgrade | 8" LCD | |
 FANUC A61L-0001-0116 9-inch Plasma (PDP) to LCD Upgrade | 8" LCD | |
-FANUC D9CM-01A (Toshiba OEM) | 8" LCD | FANUC |
+FANUC D9CM-01A (Toshiba original) | 8" LCD | FANUC |
 FANUC MDT947B-1A | 8" LCD | FANUC |
 FANUC Series O-P A02B-0099-C094 PBR 9-inch CRT to 8-inc | 8" LCD | |
 HAAS 9-pin Monochrome CRT to 8-inch LCD Upgrade | 8" LCD | |
@@ -45331,7 +45331,7 @@ Power off the machine, unplug the existing CRT (20-pin Honda MR-20M connector on
 
 ###### Which FANUC 0i CRT models are covered?
 
-A61L-0001-0093, A61L-0001-0092, A61L-0001-0094, A61L-0001-0095, A61L-0001-0097, MDT947B-1A, and the Toshiba D9MM-11A (an OEM equivalent of the 0093).
+A61L-0001-0093, A61L-0001-0092, A61L-0001-0094, A61L-0001-0095, A61L-0001-0097, MDT947B-1A, and the Toshiba D9MM-11A (an cross-reference equivalent of the 0093).
 
 ###### Does the LCD module work on FANUC 0i-C or 0i-D?
 
@@ -45596,7 +45596,7 @@ FANUC 0i 系统的 CRT 会逐步老化：屏幕变暗、闪烁、残影，最终
 
 ###### 覆盖哪些 FANUC 0i CRT 型号？
 
-A61L-0001-0093、0092、0094、0095、0097、MDT947B-1A，以及东芝 D9MM-11A（0093 的 OEM 等效型号）。
+A61L-0001-0093、0092、0094、0095、0097、MDT947B-1A，以及东芝 D9MM-11A（0093 的 original 等效型号）。
 
 ###### LCD 模组支持 FANUC 0i-C 或 0i-D 吗？
 

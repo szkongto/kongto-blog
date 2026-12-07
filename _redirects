@@ -590,8 +590,9 @@
 /zh/workers/paypal-button-template.html /zh/contact.html 301
 # 2026-09-27 清理批量生成的孤儿 hub 页(782dd39c, 站内零引用/92天零展示) -> 同题已有落地页
 /hub/wholesale-industrial-lcd-monitors.html /wholesale.html 301
-/hub/cnc-monitor-suppliers.html /oem-supplier.html 301
-/hub/aftermarket-cnc-display-manufacturer.html /oem-supplier.html 301
+/hub/cnc-monitor-suppliers.html /supplier.html 301
+/oem-supplier.html /supplier.html 301
+/hub/aftermarket-cnc-display-manufacturer.html /supplier.html 301
 /hub/buy-cnc-monitor-replacement.html /products/ 301
 
 # 2026-09-27 合并 4 个 92 天 0 展示的同题薄页（CGA/EGA/TTL/RGB to VGA 信号转换）
