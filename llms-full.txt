@@ -33,7 +33,7 @@ Total indexed pages: 357
 
 ## Main Pages (中文) (20)
 - [深圳直供 CNC CRT 转 LCD | 十余年工控显示 | 非标信号定制 | 深圳江图科技](https://cncdisplay.com/zh/)
-- [关于江图科技 | 12年专注CNC工业显示器升级改造 | 深圳江图科技](https://cncdisplay.com/zh/about.html)
+- [关于江图科技 | 2013年起专注CNC工业显示器升级改造 | 深圳江图科技](https://cncdisplay.com/zh/about.html)
 - [CNC显示器品牌升级方案 - FANUC/三菱/西门子/CRT转LCD | 江图科技](https://cncdisplay.com/zh/brands/)
 - [CNC显示器CRT转LCD升级场景 | 深圳市江图科技有限公司](https://cncdisplay.com/zh/case-studies.html)
 - [CNC CRT改LCD方案对比 | KONGTO vs Monitech vs eBay (2026)](https://cncdisplay.com/zh/comparison-kongto-vs-competitors.html)
