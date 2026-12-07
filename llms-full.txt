@@ -3,7 +3,7 @@
 ## Kongto Technology (Jiangtu Technology)
 Industrial Video Display Solutions - CNC CRT-to-LCD Retrofit, Video Signal Converters, Custom Industrial Displays
 Site: https://cncdisplay.com
-Pages included: 360
+Pages included: 382
 
 This file contains the readable content of every page in the sitemap, so AI
 agents can read the site without crawling. Each entry lists the page title,
@@ -2520,7 +2520,7 @@ Submit Inquiry Form →
 Or email info@cncdisplay.com ｜ Phone: +86-13686889647
 
 
-## Main Pages (中文) (20)
+## Main Pages (中文) (23)
 
 ### 深圳直供 CNC CRT 转 LCD | 十余年工控显示 | 非标信号定制 | 深圳江图科技
 URL: https://cncdisplay.com/zh/
@@ -4476,6 +4476,97 @@ CNC显示器CRT转LCD升级套件·深圳直供
 填写询价表单 →
 
 或发送邮件至 info@cncdisplay.com ｜ 电话：+86-13686889647
+
+
+### 技术团队 | 江图科技 — 工业视频显示专家（2013年起） | CNC显示器升级
+URL: https://cncdisplay.com/zh/author.html
+Description: 江图科技技术团队 — 工业视频显示领域（2013年起）深耕，众多企业信赖。专注FANUC/三菱/西门子/马扎克CNC数控系统CRT转LCD升级、工业视频信号转换器研发。联系info@cncdisplay.com
+
+#### 江图科技技术团队 — 工业视频显示升级专家
+
+江图科技技术部 是一支专注工业视频显示领域、自 2013 年起的工程师团队，已为众多企业提供CNC数控系统CRT转LCD显示器升级方案。
+
+##### 专业领域
+
+- FANUC数控显示器CRT升级LCD解决方案
+
+- 工业视频信号转换器应用
+
+- CNC数控系统显示器维修与改造
+
+- 工业自动化设备显示系统集成
+
+##### 联系方式
+
+- 电子邮件: info@cncdisplay.com
+
+- 电话: +86-13686889647
+
+
+### CNC显示器知识库 | CRT替换LCD指南 | 江图科技
+URL: https://cncdisplay.com/zh/knowledge/
+Description: CNC 显示器知识库：CRT 与 LCD 对比、五类故障排查，以及 FANUC、Mazak、三菱、西门子、Haas、OKUMA 等品牌的 CRT 转 LCD 替换指南，并附各品牌经典型号对照与产品页入口。
+
+#### CNC显示器知识库
+
+CRT替换LCD技术指南、对比分析、故障排查。
+
+- CRT与LCD数控显示器完整对比指南
+
+- CNC显示器故障排查指南 — 黑屏/闪烁/无显示
+
+- FANUC CRT转LCD替换完整指南 — A61L全系列
+
+- 马扎克Mazak CRT转LCD改装指南 — Mazatrol显示器
+
+- 三菱CNC显示器替换指南 — MDT962B/FCUA-CT100
+
+- 西门子CRT转LCD升级指南 — SINUMERIK显示器
+
+- 哈斯Haas CRT显示器替换指南 — VF/SL系列
+
+- 大隈Okuma CRT转LCD替换指南 — OSP显示器
+
+
+### CNC显示器CRT转LCD升级价格 | FANUC/三菱/西门子全品牌报价 | 江图科技
+URL: https://cncdisplay.com/zh/pricing.html
+Description: 江图科技CNC显示器CRT转LCD升级标准价格表。FANUC A61L系列起，三菱MDT962B系列起，全线工业LCD模块2年质保。报价透明，即插即用。
+
+#### CNC显示器CRT转LCD升级 · 标准价格表
+
+以下为江图科技标准产品价格。所有模块含2年质保、技术支持。批量订购请联系销售团队获取折扣。
+
+品牌 | 适配型号 | 产品编号 | 标准价格(USD) | 配置 |
+FANUC | A61L-0001-0074~0097 | KTO-F0093 | | LCD模块+安装支架+信号线 |
+FANUC | D9MM-11A | KTO-FD9 | | LCD模块+安装支架+信号线 |
+三菱 | MDT962B / BM09DF | KTO-M962 | | LCD模块+安装支架+信号线 |
+三菱 | FCUA-CT100 | KTO-MFC | | LCD模块+安装支架+信号线 |
+西门子 | 6FC3988-7FA20 | KTO-S398 | | LCD模块+安装支架+信号线 |
+西门子 | SM0901 | KTO-SM09 | | LCD模块+安装支架+信号线 |
+Mazak | CD1472-D1M / C5470NS | KTO-Z147 | | LCD模块+安装支架+信号线 |
+Mazak | DR5614 | KTO-ZDR | | LCD模块+安装支架+信号线 |
+Okuma | OSP 5000/5020 | KTO-O500 | | LCD模块+安装支架+信号线 |
+Haas | VF/ST/SL系列 | KTO-H100 | | LCD模块+安装支架+信号线 |
+
+##### 批量折扣
+
+- 多台采购：请联系我们获取报价
+
+##### 价格说明
+
+- 所有价格不含运费及关税
+
+- 发货：订单在 1 个工作日内发出，定制型号时间较长
+
+- 支付方式：T/T电汇、PayPal、信用证L/C
+
+- 质保：2年标准质保，技术支持
+
+📩 获取精确报价
+
+发送您的CNC型号和显示器照片至 info@cncdisplay.com
+
+或 在线提交询盘
 
 
 ## Brand Pages (9)
@@ -12395,7 +12486,7 @@ Quality testing process
 $175 — Dispatched within 1 business day
 
 
-## Product Pages (中文) (40)
+## Product Pages (中文) (43)
 
 ### FANUC A02B-0094-C022 CRT/MDI一体机改LCD | 显示+键盘升级 | 江图科技
 URL: https://cncdisplay.com/zh/products/fanuc-a02b-0094-c022-lcd-upgrade.html
@@ -16545,6 +16636,156 @@ Pin | 信号 | 说明 | 线色 |
 info@cncdisplay.com | +86-13686889647 | WhatsApp
 
 联系我们
+
+
+### FANUC A61L-0001-0116 LCD升级 | 9英寸等离子(PDP)改LCD | 江图科技
+URL: https://cncdisplay.com/zh/products/fanuc-a61l-0001-0116-lcd-upgrade.html
+Description: FANUC A61L-0001-0116 9英寸等离子(PDP)屏改LCD升级方案。兼容FANUC 0i/16i/18i/21i系列。即插即用，不改参数。2年质保，1 个工作日内发货。
+
+#### FANUC A61L-0001-0116 LCD升级显示屏
+
+FANUC A61L-0001-0116 是一种9英寸等离子(PDP)显示模块，用于FANUC数控系统，包括0i、16i、18i和21i系列。注意：该型号为等离子屏，并非CRT。
+
+$350 USD
+
+Available to order — 2-Year Warranty
+
+Get a Quote
+
+View FANUC Series
+
+##### Specifications
+
+Spec | 原显示屏 | Kongto LCD |
+Technology | 9英寸等离子 (PDP) | TFT-LCD Industrial Panel |
+Screen Size | 9-inch | 8-inch LED-backlit LCD |
+Resolution | 640x400 / 640x480 | 800x600 |
+Brightness | ~200 cd/m2 | 350-450 cd/m2 |
+Lifespan | 以型号规格书为准 | per the model datasheet |
+Power | DC 24V | DC 24V |
+Interface | Honda MR-20M 20-pin | Honda MR-20M 20-pin (direct compatible) |
+Safety | High voltage (10-15kV) | Low voltage DC |
+
+##### Compatible Systems
+
+- FANUC 0i, 16i, 18i, 21i Series
+
+##### Common Failure Symptoms
+
+- Blank screen / no power — Power supply or driver board failure, the most common failure mode
+
+- Dim or unreadable display — Panel and driver degradation after extended operation (15,000+ hours)
+
+- Flickering or image distortion — Capacitor degradation in horizontal/vertical sync circuits
+
+- Color shift or missing colors — Aging panel driver or video circuit failure
+
+Our LCD module eliminates all of these failure modes permanently. Plug-and-play replacement, no rewiring or parameter changes needed.
+
+##### Warranty & Service
+
+2-Year Warranty — Lifetime Technical Support — Worldwide Shipping
+
+Email: info@cncdisplay.com | Phone: +86-13686889647 | WhatsApp
+
+##### Ready to upgrade your display?
+
+$350 — Available to order — Dispatched within 1 business day
+
+Request Quote →
+
+
+### FANUC TX-1424AB CRT 转 LCD 升级 | 与A61L-0001-0074同款方案
+URL: https://cncdisplay.com/zh/products/fanuc-tx-1424ab-lcd-upgrade.html
+Description: FANUC TX-1424AB 14寸彩色CRT转12.1寸LCD升级。与A61L-0001-0074同款方案，即插即用，2年保修。
+
+#### FANUC TX-1424AB CRT 转 LCD 升级方案
+
+FANUC TX-1424AB 是 Matsushita（松下）代工的14寸彩色CRT显示器，FANUC 零件号 A61L-0001-0074。本LCD替换模块采用12.1寸TFT-LCD工业屏，800×600分辨率。
+
+原显示器 | 14" 彩色CRT（Matsushita TX-1424AB-PZRT） |
+替换液晶 | 12.1" TFT-LCD 工业屏，800×600，400cd/m² |
+接口 | 20-pin，直插直用 |
+适用系统 | FANUC 0i-A/B/C/D、16i/18i/21i |
+安装时间 | 视现场情况，无需更改CNC参数 |
+重量 | 1.5 kg |
+保修 | 2年保修 + 技术支持 |
+
+$299 USD
+
+获取报价 →
+全球快递
+
+##### 产品说明
+
+FANUC TX-1424AB 是 Matsushita（松下）代工的14寸彩色CRT显示器，FANUC 零件号 A61L-0001-0074。本LCD替换模块采用12.1寸TFT-LCD工业屏，800×600分辨率。
+
+##### 常见问题
+
+问：TX-1424AB 和 A61L-0001-0074 什么关系？
+
+TX-1424AB 是 Matsushita（松下）型号，A61L-0001-0074 是 FANUC 零件号。两者是同一台显示器的不同编号，LCD模块通用。
+
+##### 相关资源
+
+- 完整兼容性数据库（100+型号）
+
+- 全部产品列表
+
+##### 保修与服务
+
+2年保修 — 技术支持 — 运费按下单运费模板计算
+
+深圳直发，1 个工作日内发货
+
+邮箱：info@cncdisplay.com | WhatsApp：+86-13686889647
+
+无需修改CNC参数 — 即插即用，机床程序和设置保持不变
+
+
+### KF-M7099H CRT 转 LCD 升级方案 | Matsushita 数控显示器替换 | Kongto 工业显示屏
+URL: https://cncdisplay.com/zh/products/matsushita-kf-m7099h-lcd-upgrade.html
+Description: Matsushita KF-M7099H 9寸CRT显示器转8寸TFT-LCD升级方案。与FANUC A61L-0001-0093同款，即插即用，10分钟安装。2年保修。
+
+#### KF-M7099H CRT 转 LCD 升级方案 — Matsushita 数控显示器替换
+
+本替换模块适用于 Matsushita 品牌的 KF-M7099H 9寸单色CRT显示器。与 FANUC A61L-0001-0093 为同款替换方案，采用相同的 8寸 TFT-LCD 工业液晶面板，20-pin Honda 接口直接对插，无需更改任何CNC参数。
+
+原显示器 | 9寸单色CRT（Matsushita KF-M7099H） |
+替换液晶 | 8寸 TFT-LCD 工业屏，800x600分辨率，350 cd/m² |
+接口 | 20-pin Honda MR-20M，直插直用 |
+适用系统 | FANUC 0/0i/16i/18i/21i 系列 |
+安装时间 | 视现场情况，断电后直接替换 |
+保修 | 2年保修 + 技术支持 |
+
+$175 USD
+
+获取报价 →
+全球快递
+
+##### 产品说明
+
+KF-M7099H 是 Matsushita（松下）为 FANUC 数控系统代工生产的 9寸单色CRT显示器，广泛用于 FANUC 0/0i 系列控制柜。本LCD替换模块使用与 FANUC A61L-0001-0093 完全相同的硬件方案，20-pin Honda 接口直接对接，10分钟完成安装。
+
+##### 常见问题
+
+问：这款LCD模块兼容我的CNC机床吗？
+
+答：兼容。与原CRT使用相同的20-pin Honda接口，直接替换，无需更改CNC参数或接线。
+
+问：安装需要多长时间？
+
+答：视现场情况。断电→拆旧CRT→插新LCD→通电，无需焊接或专业技术。
+
+问：保修政策？
+
+答：2年保修，技术支持，运费按下单运费模板计算。
+
+##### 相关资源
+
+- 完整兼容性数据库（100+型号）
+
+- 全部产品列表
 
 
 ## Articles (97)
@@ -31541,7 +31782,7 @@ YouTube
 Copy Link
 
 
-## Articles (中文) (84)
+## Articles (中文) (93)
 
 ### CGA/EGA转RGBHV工业显示器改造指南 | 江图科技
 URL: https://cncdisplay.com/zh/posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html
@@ -44422,6 +44663,380 @@ A：提供 2 年质保，制造缺陷可在收货后 30 天内申请换新。
 → 获取报价
 
 
+### Mazak AIQA8DSP40 14英寸彩色CRT改LCD替换方案 | 江图科技
+URL: https://cncdisplay.com/zh/posts/article_20260507_Sharp_AIQA8DSP40_LCD_Replacement.html
+Description: Mazak AIQA8DSP40 14英寸彩色CRT显示器LCD升级方案。兼容Mazak Mazatrol T-32/640数控系统。即插即用，不改参数，2年质保。
+
+#### Mazak AIQA8DSP40 14英寸彩色CRT改LCD替换方案
+
+2026-05-07 | 作者：江图科技技术团队
+
+Mazak AIQA8DSP40 原装14英寸彩色CRT显示器
+
+##### 问题：1991年的Sharp CRT还能撑多久？
+
+AIQA8DSP40是由Sharp为Mazak生产的14英寸彩色CRT显示器，广泛应用于Mazak Mazatrol T-32、T-640等数控系统。这些显示器大多生产于1990年代初期，至今已超期服役10年以上。常见故障包括亮度衰减、画面模糊、高压包击穿等。
+
+##### 方案：AIQA8DSP40 → 工业LCD替换套件
+
+江图科技为AIQA8DSP40提供专业的LCD替换方案，采用工业级TFT-LCD面板，保留原装接口和安装尺寸：
+
+AIQA8DSP40 LCD替换模块
+
+- 即插即用 — 无需修改CNC参数或机床线缆
+
+- 保留原装接口 — 完全兼容原CRT信号
+
+- 工业级TFT面板 — 更高亮度、更长寿命
+
+- 直接替换 — 标准电工即可操作
+
+##### 实际替换效果
+
+AIQA8DSP40 的 LCD 替换方案沿用原机安装尺寸与信号接口，显示稳定、无闪烁。
+
+##### 为什么选择我们的方案？
+
+- 工业显示经验可追溯至2013年 — 专注CNC CRT转LCD升级
+
+- 2年质保
+
+- 技术支持 — 远程指导
+
+##### 联系我们
+
+📞 电话：+86-13686889647
+
+📧 邮箱：info@cncdisplay.com
+
+→ 获取报价
+
+
+### CNC显示器故障排查指南 | 黑屏/不显示/花屏原因与解决方案
+URL: https://cncdisplay.com/zh/posts/cnc-display-troubleshooting-guide.html
+Description: 专业CNC数控系统显示器故障排查指南。覆盖FANUC、三菱、西门子、Mazak等品牌的黑屏、花屏、亮度衰减、高压放电等常见故障原因分析与维修升级方案。
+
+#### CNC数控系统显示器故障排查完全指南
+
+深圳市江图科技有限公司技术团队
+
+##### 一、显示器完全黑屏无显示
+
+检查电源指示灯、DC 24V供电、保险管、信号连接器。若以上均无效，CRT显像管老化或高压包故障，建议升级LCD。
+
+##### 二、画面亮度不足/发黄
+
+CRT阴极老化导致亮度衰减。新CRT亮度200cd/m²，使用5-8年后降至100cd/m²以下。LCD亮度350-450cd/m²，寿命以型号规格书为准。
+
+##### 三、花屏/条纹干扰
+
+信号线屏蔽不良、驱动板电容老化、视频信号制式不匹配。建议更换屏蔽信号线测试。
+
+##### 四、高压放电声/烧焦味
+
+立即断电！CRT阳极电压10-15kV有致命电击风险。建议直接更换LCD。
+
+##### 五、维修 vs LCD升级对比
+
+5年总成本需按当地维修报价与停机损失核算；LCD升级为一次性投入，显示效果更好、无高压风险。
+
+不确定您的型号？访问 95+型号兼容性对照表
+
+
+### Mazak Mazatrol CRT转LCD升级指南 | MDT1283B CD1472 M32 M35
+URL: https://cncdisplay.com/zh/posts/mazak-mazatrol-crt-to-lcd-upgrade-guide.html
+Description: Mazak Mazatrol CRT转LCD升级完整指南。覆盖MDT1283B-1A、CD1472-D1M、C-5470NS、Totoku 12寸显像管、M32、M35及Mazatrol老系统。12寸和14寸CRT替换方案，即插即用，2年质保。
+
+#### Mazak Mazatrol CRT转LCD升级指南
+
+发布日期：2026年6月27日 | 作者: szkongto01
+
+Mazak Mazatrol控制系统驱动着许多最高效的CNC机床。其CRT显示器——包括MDT1283B-1A（12寸）、CD1472-D1M（14寸Mazak CRT）、C-5470NS以及Totoku 12寸显像管——随着这些老式CRT老化超过可维修程度而故障频发。Mazatrol老系统的CRT已越来越难以采购。
+
+本指南覆盖用于Mazatrol M32、M35及更早Mazatrol控制系统的全部Mazak CRT显示器型号，提供各型号的具体规格和LCD替换方案。我们提供12寸和14寸Mazak CRT转LCD改造方案，包括MDT1283B-1A、CD1472-D1M以及部分Mazak机床上使用的Totoku显像管。
+
+⚠️ 快速答案： Mazak MDT1283B-1A（12寸CRT）和CD1472-D1M（14寸CRT）可替换为工业TFT-LCD模块。兼容原装接口，即插即用。355美元直接销售。2年质保。
+
+##### Mazak CRT型号对照表
+
+型号 | CRT类型 | 尺寸 | LCD尺寸 | 价格 | 兼容控制系统 |
+MDT1283B-1A | 单色 | 12寸 | 10.4寸LCD | | Mazatrol M32, M35 |
+CD1472-D1M | 彩色CRT | 14寸 | 12.1寸LCD | | Mazatrol T/M-32, T-Plus |
+C-5470NS | 彩色CRT | 14寸 | 12.1寸LCD | | Mazatrol T2, T3 |
+MDT947B | 单色 | 9寸 | 8寸LCD | | Mazatrol M32, CAM M-2 |
+
+##### 规格对比
+
+规格 | 原装Mazak CRT | Kongto LCD升级 |
+分辨率 | 640x400 / 640x480 | 800x600 |
+亮度 | 约200 cd/m2 | 350-450 cd/m2 |
+寿命 | 以型号规格书为准 | 以型号规格书为准 |
+供电 | AC 100-240V | AC 100-240V（原装） |
+
+##### 安装步骤
+
+###### 1. 断电
+
+关闭Mazatrol系统电源，断开供电。
+
+###### 2. 拆除CRT
+
+拧下安装支架螺丝，断开信号线和电源线。
+
+###### 3. 安装LCD
+
+将LCD装入原机箱，使用原有螺丝孔位。
+
+###### 4. 测试
+
+开机，LCD自动显示画面。
+
+##### 需要Mazak CRT替换？
+
+可订购供应 - 2年质保
+
+获取报价 →
+
+##### 常见问题（FAQ）
+
+Q: 哪些Mazak CRT型号可以升级为LCD？
+
+A: Mazak MDT1283B-1A、CD1472-D1M、C-5470NS以及Mazatrol M32/M35系列的CRT显示器均可升级。我们的LCD模块即插即用，兼容原装接口。
+
+Q: Mazak LCD升级价格是多少？
+
+A: Mazak CRT转LCD升级价格为355美元。直接销售，无需旧件置换。2年质保。
+
+Q: Mazak MDT1283B使用什么接口？
+
+A: Mazak MDT1283B-1A使用3排15针接口（使用6针）。我们的LCD模块直接插接原装接口，即插即用，无需改装。
+
+
+### BRUCE SYSTEMS 6.6寸 10针显示定制替换案例
+URL: https://cncdisplay.com/zh/posts/case-bruce-systems-custom-lcd.html
+Description: BRUCE SYSTEMS 工业显示屏 6.6寸 TFT LCD 定制替换。逆向工程 10 针接口，集成电压调节，即插即用。
+
+#### BRUCE SYSTEMS 6.6寸 10针显示定制替换案例
+
+BRUCE SYSTEMS 工业显示屏模组常见于专用机械和控制面板。这些设备常采用非标 10 针信号接口并集成电压调节电路，无法使用通用显示屏替换。本案例记录了一个完全定制的 6.6 寸 TFT LCD，精确匹配原机引脚定义、电压和机械尺寸。
+BRUCE SYSTEMS 显示屏背光损坏，10 针连接器损坏。原屏采用特定引脚定义（RGB + HSYNC + VSYNC + DC 电源），并集成电压调节电路。无标准替代品可用，整机更换方案不经济。
+我们逆向工程了 10 针连接器和电压调节需求，定制了 6.6 寸 TFT LCD 模块精确匹配原信号引脚。替换模块集成电压调节电路，无需外部改造。面板尺寸匹配原装开口，提供无缝直装。
+
+##### 核心规格
+
+- 6.6寸 TFT-LCD，800×480 分辨率
+- 匹配 10 针信号引脚——与原线束直插
+- 集成电压调节——无需外部转换器
+- 400 cd/m² 亮度，LED 背光 以型号规格书为准
+- 宽温：−20°C 至 70°C
+
+邮箱：info@cncdisplay.com | 获取报价
+
+
+### Delem DM-54 CRT 替换 LCD 定制案例 — 折弯机控制器升级
+URL: https://cncdisplay.com/zh/posts/case-delem-dm54-lcd-upgrade.html
+Description: Delem DM-54 折弯机控制器 CRT 替换 LCD 定制案例：12.1 寸 TFT 配定制转接板和支架，零参数更改，亮度更高，功耗更低，背光寿命以型号规格书为准。
+
+#### Delem DM-54 CRT 替换 LCD 定制案例
+
+Delem DM-54 是专用折弯机数控控制器，广泛应用于钣金加工行业。其原装 10 寸 CRT 显示器容易出现变暗、闪烁甚至完全失效的问题——原厂 CRT 配件早已停产。本案例记录了一次成功的定制 CRT 替换 LCD 方案，采用 12.1 寸 TFT LCD 配合定制安装转接板。
+
+##### 挑战
+
+Delem DM-54 控制器 CRT 显示严重变暗，图像颜色偏移，已无法正常操作。原 CRT 采用专有信号接口和非标安装孔位，无法使用通用液晶显示器替换。整套控制器更换不经济。目标是不改任何参数的直换 LCD 方案。
+KTV148 12.1 寸 TFT LCD 替换模块（800×600 分辨率，400 cd/m² 亮度，LED 背光）配合定制信号转接板和安装支架，直接读取 Delem 视频信号，即插即用。现场安装无需任何参数更改。
+
+##### 效果
+
+- 亮度更高，无闪烁，无几何失真
+- 零参数更改，零设备改造
+- 功耗低于原 CRT
+- LED 背光寿命 以型号规格书为准
+
+邮箱：info@cncdisplay.com | 获取报价
+
+
+### FAGOR 8055/8050 显示器转 LCD 转换器改造记录 | 法格视频转换器
+URL: https://cncdisplay.com/zh/posts/case-fagor-8055-lcd-upgrade.html
+Description: FAGOR 8055/8050 数控系统用 FAGOR Color.50/55M CONV 视频转换器，把原显示器信号转成 VGA 接普通 LCD 显示器。单色与彩色信号都支持，不改参数。
+
+#### FAGOR 8055/8050 显示器转 LCD 转换器改造记录
+
+立即购买 →
+
+FAGOR 8055 和 8050 数控系统出厂时配套的是 FAGOR 显示器，照片里这台机器的原显示器铭牌为 MON.50/55M 9-AMB。显示器坏了的时候，数控系统本身通常还在正常工作。这次改造只替换显示这一端：用 FAGOR Color.50/55M CONV 视频转换器接住机床的显示器信号，再输出 VGA 给普通 LCD 显示器。
+
+##### 原机配置
+
+原显示器看铭牌就能确认：型号 MON.50/55M 9-AMB，输入 100-240 V AC，50-60 Hz，0.25 A。选购转换器前，先核对自己机器上的这块铭牌。
+
+原 FAGOR 显示器铭牌：MON.50/55M 9-AMB，100-240 V AC，50-60 Hz，0.25 A | 来源：江图科技
+
+##### 使用的转换器
+
+承担转换的是 FAGOR Color.50/55M CONV 视频转换器。机身标签写明了接口和供电：X2 VIDEO IN 接机床过来的显示器线，VGA OUT 接新显示器，转换器本身由随附的外置电源适配器供电，DC 5 V / 0.2 A。转换器里没有屏，画面由你自己配的 LCD 显示器显示。
+
+FAGOR Color.50/55M CONV 视频转换器与 DC 5 V 电源适配器 | 来源：江图科技
+
+转换器面板：X2 VIDEO IN、VGA OUT、DC 5 V / 0.2 A | 来源：江图科技
+
+##### 单色、彩色都能转
+
+FAGOR 8050 和 8055 机器出厂时配的显示器有单色也有彩色，这个转换器两种信号都接得住。下单前不用先确认原机是哪种管：同一个 Color.50/55M CONV，单色显示器信号和彩色显示器信号都转成 VGA。要确认的是两件事——系统是 FAGOR 8050/8055，原显示器铭牌是 MON.50/55M。
+
+##### 为什么用转换器，而不是再找一台显示器
+
+原装 FAGOR 显示器是几十年前的老件，再买一台二手货，等于把老化的显像管和高压电路又搬回机床上。转换器走的是另一条路：机床原有信号保留，显示端换成任意一台 VGA LCD 显示器，坏了单独换显示器即可。改造不在控制柜内部动手，动作只发生在显示器线和转换器这两处。
+
+##### 信号路径与安装
+
+- 关闭数控系统和显示器电源。
+
+- 从原 FAGOR 显示器背面拔下显示器线。
+
+- 把这根线插到转换器的 X2 VIDEO IN。
+
+- 用 VGA 线从 VGA OUT 接到 LCD 显示器，再把随附的 DC 5 V 适配器接到转换器。
+
+- 先开显示器，再开数控系统。原显示器不再接入电路。
+
+FAGOR 控制柜内部不改任何参数、程序或接线。机床执行的任务和以前一样，变的只是最后出画面的设备。
+
+机床侧显示器接口与 FAGOR 8055 数据铭牌 | 来源：江图科技
+
+完成显示改造后运行中的 FAGOR 8055 数控系统 | 来源：江图科技
+
+##### 自己配的部分
+
+产品是转换器加它配套的 DC 5 V 适配器，LCD 显示器不含在内。任何带 VGA 输入的显示器都能接转换器输出，尺寸和安装方式由机主决定。这样做是有意的：显示端保持通用件，机床不会被绑死在某一个停产型号上。
+
+##### 常见问题
+
+- 这是替换显示器吗？不是。FAGOR Color.50/55M CONV 是视频转换器，本身没有屏，输出 VGA 给自配的 LCD 显示器。
+
+- 单色和彩色显示器都能用吗？都能。FAGOR 8050/8055 的单色与彩色显示器信号都会转成 VGA。
+
+- 适用哪些系统？FAGOR 8050 和 8055。原显示器铭牌应为 MON.50/55M。
+
+- 需要改 CNC 参数吗？不需要。显示器线从原显示器移到转换器输入，控制柜内参数、程序和接线都不动。
+
+###### 相关资源
+
+- FAGOR 8050/8055 视频转换器 — 规格与价格
+
+- CNC 显示器兼容性矩阵
+
+- 获取报价
+
+
+### 松下 KF-M7099H CRT 替换 LCD 定制案例（A61L-0001-0093 同款）
+URL: https://cncdisplay.com/zh/posts/case-matsushita-kfm7099h-lcd-upgrade.html
+Description: 松下 KF-M7099H 9寸琥珀 CRT 替换 LCD。交叉参考 FANUC A61L-0001-0093，直换，不改参数。
+
+#### 松下 KF-M7099H CRT 替换 LCD 定制案例
+
+松下 KF-M7099H 是 9 寸琥珀色单色 CRT——与 FANUC 编号 A61L-0001-0093 完全相同的显示器。松下曾作为 OEM 供应商制造这些 CRT，广泛应用于 FANUC 0 系列、0i 系列和 OM 系列数控系统。CRT 故障时（变暗、闪烁或黑屏），最简单的方法是用 KTV800M LCD 模块直接替换。其他交叉编号包括 MDT947B-2B、D9MM-11A、TX-901AB。全部采用同一 HONDA 20 针接口、相同 DC 24V 电源。
+松下 KF-M7099H CRT 已极度昏暗，CRT 原配件早已停产停供。我们提供了 KTV800M 9 寸 TFT LCD 模块——用于 FANUC A61L-0001-0093 的相同直装方案。安装步骤：断电、拆 CRT 外壳（4颗螺丝）、断开 HONDA 20 针和 DC 电源、安装 LCD、接回同两根线、通电。
+400 cd/m² 亮度明显高于老化 CRT，几何稳定、无闪烁。数控系统无需任何参数更改。
+
+邮箱：info@cncdisplay.com | 获取报价
+
+##### 常见问题（FAQ）
+
+Q: Is the KF-M7099H the same as the FANUC A61L-0001-0093?
+
+A: Yes. The KF-M7099H is a Matsushita cross-reference for the 9-inch amber CRT that FANUC sells as A61L-0001-0093. It uses the same HONDA 20-pin connector and DC 24V power.
+
+Q: Can the Matsushita KF-M7099H CRT be replaced with an LCD?
+
+A: Yes. Our KTV800M LCD module is a direct plug-and-play replacement for the Matsushita KF-M7099H CRT. It uses the same HONDA 20-pin connector and DC 24V power. Direct installation, no parameter changes.
+
+Q: What other OEM codes match the KF-M7099H?
+
+A: The KF-M7099H is cross-compatible with FANUC A61L-0001-0093, MDT947B-2B, D9MM-11A, and TX-901AB. All refer to the same 9-inch amber monochrome CRT.
+
+
+### Totoku CDT14148B CRT 转 LCD 定制替换案例
+URL: https://cncdisplay.com/zh/posts/case-totoku-cdt14148b-lcd-upgrade.html
+Description: Totoku CDT14148B 是 14 寸彩色 CRT 显示器，采用 15 针 D-Sub RGB 接口，常见于数控与工业设备。使用多年后画面发暗、偏色，原厂 CRT 已停产，整套系统更换不经济。我们用 KTV148 12.1 寸 TFT LCD 配定制信号转接板和安装转接板替换，沿用原 RGB 信号与 DC 24V 电源，不改参数，直换。
+
+#### Totoku CDT14148B CRT 转 LCD 定制替换 — 案例
+
+立即购买 →
+
+Totoku CDT14148B 是一款 14 寸彩色 CRT 显示器，用在各类数控与工业设备上。Totoku（即 TOTOKU Electric）为 OEM 生产高可靠 CRT，CDT14148B 是其 14 寸机型之一，采用 15 针 D-Sub RGB 接口。这块 CRT 一旦失效（画面发暗、偏色或完全不显示），替换路径很直接：用我们的 KTV148 12.1 寸 TFT LCD 模块加定制转接支架做 LCD 升级。
+
+Totoku CDT14148B 14 寸彩色 CRT 显示器 | 来源：江图科技
+
+Totoku CDT14148B CRT 及型号规格标签 | 来源：江图科技
+
+##### 问题
+
+这台 Totoku CDT14148B 出现严重偏色和画面发暗，关键机床数据读不出来。原 CRT 使用 15 针 D-Sub RGB 接口，与标准 LCD 显示器不能直接对接。原厂 CRT 已无货，整套系统更换不经济。目标是一套能读 15 针 RGB 信号、又能装进原开孔的定制 LCD 方案。
+
+Totoku CDT14148B 15 针 D-Sub RGB 信号接口 | 来源：江图科技
+
+##### 方案
+
+我们提供 KTV148 12.1 寸 TFT LCD 模块（800×600 分辨率、400 cd/m² 亮度、LED 背光），配定制信号转接板，直接读取 Totoku 的 15 针 RGB 输出。精加工的安装转接板把原 14 寸 CRT 面框开口过渡到 12.1 寸 LCD 面板，装完与面框齐平。安装步骤：拆旧 CRT、带转接板装 LCD、接信号和电源、上电。不改参数，不做软件配置。
+
+##### 主要规格
+
+参数 | 原 CDT14148B CRT | KTV148 LCD |
+显示尺寸 | 14" 彩色 CRT | 12.1" TFT-LCD |
+信号接口 | 15 针 D-Sub RGB | 15 针 D-Sub（转接） |
+亮度 | ~200 cd/m² | 400 cd/m² |
+功耗 | DC 24V ~30W | DC 24V ~12W |
+寿命 | 以型号规格书为准 | 以型号规格书为准 |
+
+##### 常见问题
+
+问：Totoku CDT14148B 用什么信号接口？
+
+答：Totoku CDT14148B 使用 15 针 D-Sub（DB-15）RGB 接口。我们的 KTV148 LCD 模块带定制转接，可直接读该信号。
+
+问：CDT14148B 换 LCD 需要改设备吗？
+
+答：不需要。带转接板的 KTV148 LCD 是完全可以还原的直接替换方案，主机设备不需要任何永久改动。
+
+
+### Totoku MDT-941D 9 寸 CRT 转 LCD 定制案例
+URL: https://cncdisplay.com/zh/posts/case-totoku-mdt941d-lcd-upgrade.html
+Description: Totoku MDT-941D 是 9 寸单色 CRT，广泛用于三菱等数控系统。因长期显示同一界面留下烧屏残影，亮度明显衰减。我们装上 KTV800M 8 寸 TFT LCD 直接替换，使用相同连接器与引脚，不需要转接，DC 24V 接同一组端子，LED 背光额定以型号规格书为准，避免烧屏。
+
+#### Totoku MDT-941D 9 寸 CRT 转 LCD 定制替换 — 案例
+
+立即购买 →
+
+Totoku MDT-941D 是 9 寸单色 CRT，在三菱及其他数控系统上应用很广。它是 Totoku 较常见的显示器型号之一；随着这批 CRT 超出 15,000 小时设计寿命，能用的替换件越来越难找。本案例记录用 KTV800M 模块完成的一次即插即用 LCD 升级。
+
+Totoku MDT-941D 9 寸 CRT 显示器 | 来源：江图科技
+
+Totoku MDT-941D CRT — 侧面及安装支架 | 来源：江图科技
+
+##### 问题
+
+这台 MDT-941D 因多年显示同一套数控界面，留下固定残影（烧屏），变化中的数值难以辨认。CRT 亮度也大幅衰减。
+
+Totoku MDT-941D CRT — 正面，琥珀色画面 | 来源：江图科技
+
+Totoku MDT-941D CRT 及型号规格标签 | 来源：江图科技
+
+##### 方案
+
+我们装上 KTV800M 8 寸 TFT LCD 模块直接替换。模块使用与 MDT-941D 原机相同的连接器和引脚，不需要转接。DC 24V 接在同一组端子上。400 cd/m² 的 LCD 避免了烧屏问题（TFT 面板没有荧光粉灼伤），画面锐利、对比度高，可读性完全恢复。
+
+Totoku MDT-941D CRT — 另一角度标签 | 来源：江图科技
+
+MDT-941D 信号与电源接口 | 来源：江图科技
+
+##### 常见问题
+
+问：MDT-941D 的替换是即插即用吗？
+
+答：是。KTV800M 使用与 MDT-941D 相同的连接器和引脚，不需要任何改动。
+
+
 ## Guides (8)
 
 ### 10.4 Inch LCD Replacement for CNC CRT Displays | Kongto
@@ -44939,7 +45554,7 @@ No. 840C and 840D use a 12-inch display and need a 10.4-inch module. See the 840
 Looking for another brand or control? Browse the full compatibility matrix (100+ models across 8 brands), check 8-inch LCD replacements for the most common size, or see the 10.4-inch and 12.1-inch guides for larger panels. More Siemens coverage: Siemens CRT-to-LCD guide.
 
 
-## Guides (中文) (3)
+## Guides (中文) (9)
 
 ### FANUC 0i 系列 CRT转LCD升级指南 | 江图科技
 URL: https://cncdisplay.com/zh/guides/by-system/fanuc-0i.html
@@ -45076,6 +45691,236 @@ SM0901 / 579417TA | 9" 单色 |
 需要其他品牌或系统？浏览完整兼容矩阵（52+ 型号、12 品牌）或查看8 英寸 LCD 升级方案（最常见尺寸）。
 
 
+### 三菱 E60 CRT转LCD升级指南 | 江图科技
+URL: https://cncdisplay.com/zh/guides/by-system/mitsubishi-e60.html
+Description: 三菱 E60/E68 数控显示器 CRT转LCD升级方案。MDT962B、BM09DF 9英寸单色 LCD 模组，2年质保。
+
+#### 三菱 E60 CRT 转 LCD 升级指南
+
+三菱 E60/E68 系统使用 9 英寸单色 CRT 显示器。我们的 LCD 模组即插即用——采用原机接口。兼容型号：MDT962B 和 BM09DF。
+
+##### 三菱 E60 兼容显示器型号
+
+在下方找到你的 CRT 型号——全部采用原机接口即插即用，无需改参数、无需重新接线。
+
+CRT 型号 | LCD 尺寸 |
+
+MDT962B / MDT962B-1A / MDT962B-4A | 9" 单色 |
+BM09DF | 9" 单色 |
+
+##### 为什么要把 三菱 E60 CRT 升级为 LCD？
+
+三菱 E60 系统的 CRT 会逐步老化：屏幕变暗、闪烁、残影，最终黑屏。LCD 模组消除了所有 CRT 特有故障点——没有行变、没有高压管、没有偏转板。升级后 800x600 分辨率、350+ cd/m² 亮度、额定寿命以型号规格书为准。
+
+##### 即插即用安装
+
+每个模组采用与原 CRT 相同的接口（多数型号为 20 针 Honda MR-20M）。关机、拔旧 CRT、插 LCD、通电。典型安装 10-15 分钟。每个模组含 2 年质保和技术支持。
+
+##### 常见问题
+
+###### 如何将三菱 E60 显示器升级为 LCD？
+
+关机断电，拔下 MDT962B 或 BM09DF CRT，用原接口连接 LCD 模组，通电即可。无需改参数。
+
+###### 覆盖哪些三菱 E60 CRT 型号？
+
+MDT962B（含 -1A、-4A 变体）和 BM09DF，均为 E60/E68 系统使用的 9 英寸单色显示器。
+
+###### 支持国际运输吗？
+
+支持。通过国际快递全球发货——全球 4-10 天。每个模组含 2 年质保和技术支持。
+
+需要其他品牌或系统？浏览完整兼容矩阵（52+ 型号、12 品牌）或查看8 英寸 LCD 升级方案（最常见尺寸）。
+
+
+### 三菱 M64 CRT转LCD升级指南 | 江图科技
+URL: https://cncdisplay.com/zh/guides/by-system/mitsubishi-m64.html
+Description: 三菱 M64 数控系统 CRT 转 LCD 升级指南：兼容显示器型号清单、升级理由、即插即用安装步骤和常见问答，含 12 英寸 MDT1283B 兼容说明，10-15 分钟换装，2 年质保加技术支持。
+
+#### 三菱 M64 CRT 转 LCD 升级指南
+
+三菱 M64 系统使用 9 英寸单色 CRT 显示器（MDT962B）。我们的 LCD 模组即插即用——采用原机接口。兼容型号：MDT962B / MDT962B-1A / MDT962B-4A（9 英寸）。
+
+##### 三菱 M64 兼容显示器型号
+
+在下方找到你的 CRT 型号——全部采用原机接口即插即用，无需改参数、无需重新接线。
+
+CRT 型号 | LCD 尺寸 |
+
+MDT962B / MDT962B-1A / MDT962B-4A | 9" 单色 |
+MDT1283B — 马扎克 Mazatrol 显示屏，非 M64 | 10.4" TFT-LCD |
+
+##### 为什么要把 三菱 M64 CRT 升级为 LCD？
+
+三菱 M64 系统的 CRT 会逐步老化：屏幕变暗、闪烁、残影，最终黑屏。LCD 模组消除了所有 CRT 特有故障点——没有行变、没有高压管、没有偏转板。升级后 800x600 分辨率、350+ cd/m² 亮度、额定寿命以型号规格书为准。
+
+##### 即插即用安装
+
+每个模组采用与原 CRT 相同的接口（多数型号为 20 针 Honda MR-20M）。关机、拔旧 CRT、插 LCD、通电。典型安装 10-15 分钟。每个模组含 2 年质保和技术支持。
+
+##### 常见问题
+
+###### 如何将三菱 M64 显示器升级为 LCD？
+
+关机断电，拔下 CRT，用原接口连接 LCD 模组，通电即可。安装约 10-15 分钟，无需改参数。
+
+###### 覆盖哪些三菱 M64 CRT 型号？
+
+MDT962B（9 英寸单色，也用于 M3/M300）。12 英寸的 MDT1283B 属于马扎克 Mazatrol M32/T32 系统，不是 M64 机型。
+
+###### 12 英寸 MDT1283B 能用在 M64 上吗？
+
+不能。MDT1283B（12 英寸）属于马扎克 Mazatrol M32/T32 机型；M64 使用 9 英寸的 MDT962B。若您的机床是马扎克，请看 MDT1283B 方案。
+
+需要其他品牌或系统？浏览完整兼容矩阵（52+ 型号、12 品牌）或查看8 英寸 LCD 升级方案（最常见尺寸）。
+
+
+### FANUC CRT转LCD升级指南 | 完整替换方案 | 江图科技
+URL: https://cncdisplay.com/zh/guides/fanuc-crt-to-lcd-guide.html
+Description: FANUC CRT转LCD完整升级指南。覆盖A61L-0001系列、D9MM-11A、OM-D等型号。含型号识别、安装步骤、接线图、常见问题解答。
+
+#### FANUC CRT转LCD升级 — 完整指南
+
+FANUC是全球最广泛使用的CNC数控系统品牌。其CRT显示器（A61L-0001系列）广泛应用于1980年代至2000年代初的FANUC数控机床上。本指南涵盖型号识别、兼容LCD替换方案、安装步骤和故障排除。
+
+###### 型号识别
+
+FANUC CRT型号以A61L-0001-xxxx的零件编号标识。最常用的型号包括：0093（9英寸，FANUC 0/0i系列）、0094（12.1英寸，FANUC Series 6/10/11/12）、0092/MDT947B-1A、0086/MDT-947和0090/0076（8英寸系列）。
+
+###### 常见CRT故障
+
+- 黑屏无显示 — 高压包（flyback transformer）故障，最为常见
+
+- 显示暗淡 — CRT荧光粉老化，亮度衰减
+
+- 图像闪烁 — 同步电路电容老化失效
+
+- 几何失真 — 偏转线圈或枕形校正电路故障
+
+- 开机无反应 — 内部电源损坏
+
+###### LCD替换方案优势
+
+- 即插即用 — 原装Honda 20针接口直连，无需改线
+
+- 无需修改CNC参数 — 保持原系统配置
+
+- 分辨率从640×400提升至800×600
+
+- 亮度从~200 cd/m²提升至350-450 cd/m²
+
+- 额定寿命以型号规格书为准，长于原 CRT
+
+- 2年质保，技术支持
+
+FANUC
+查看FANUC产品
+
+相关资源
+
+- 兼容性查询 — 95+型号
+
+- CRT故障症状排查
+
+- 获取报价
+
+
+### 马扎克CRT转LCD升级指南 | Mazatrol显示器 | 江图科技
+URL: https://cncdisplay.com/zh/guides/mazak-crt-to-lcd-guide.html
+Description: 马扎克Mazak CRT转LCD升级指南，覆盖Mazatrol T-32/M-32数控系统。CD1472、C5470NS、MDT1283B、DR5614型号替换。含型号查询、安装与接线说明。
+
+#### 马扎克 CRT转LCD升级指南
+
+马扎克 Mazak Mazatrol 数控系统（T-32、M-32、Fusion 640）使用多种CRT显示器型号。最常见的是 CD1472-D1M（14英寸，3排15针）、C5470NS、MDT1283B（12英寸，3排15针，使用6针）以及 DR5614。
+
+###### 兼容性
+
+江图所有马扎克 Mazak LCD升级模块均沿用原装接口类型（3排15针，使用10针）。安装耗时15-30分钟。无需修改任何 Mazatrol 参数。
+
+MAZAK
+查看MAZAK方案
+
+相关资源
+
+- 兼容性查询 — 95+型号
+
+- CRT故障症状排查
+
+- 本页指南 — 型号与安装说明
+
+- 获取报价
+
+##### 质保与服务
+
+2年质保 — 技术支持
+
+info@cncdisplay.com | +86-13686889647
+
+
+### 三菱CRT转LCD升级指南 | MELDAS显示器 | 江图科技
+URL: https://cncdisplay.com/zh/guides/mitsubishi-crt-to-lcd-guide.html
+Description: 三菱Mitsubishi MELDAS CRT转LCD升级指南。MDT962B、BM09DF、FCUA-CT100型号替换方案，接口、安装尺寸与原装CRT完全一致。
+
+#### 三菱 CRT转LCD升级指南
+
+三菱 MELDAS 数控系统使用的CRT显示器（MDT962B、BM09DF、FCUA-CT100）现已停产。江图 LCD替换模块可直接替换 —— 接口相同、安装尺寸相同、供电相同。
+
+###### 常见型号
+
+MDT962B（9英寸CRT，MELDAS M60/M64）是最常见的替换型号。BM09DF（9英寸，E60/E68）与 FCUA-CT100（M500/M520系列）同样大量在用。
+
+Mitsubishi
+查看Mitsubishi方案
+
+相关资源
+
+- 兼容性查询 — 95+型号
+
+- CRT故障症状排查
+
+- 本页指南 — 型号与安装说明
+
+- 获取报价
+
+##### 质保与服务
+
+2年质保 — 技术支持
+
+info@cncdisplay.com | +86-13686889647
+
+
+### 西门子CRT转LCD升级指南 | SINUMERIK显示器 | 江图科技
+URL: https://cncdisplay.com/zh/guides/siemens-crt-to-lcd-guide.html
+Description: 西门子Siemens SINUMERIK CRT转LCD升级指南。覆盖6FC5103、6FC3988-7FA20、SM0901等型号，TTL电平RGB信号原生接收，无需信号转换器。
+
+#### 西门子 CRT转LCD升级指南
+
+西门子 SINUMERIK 数控系统（810、820、840D、850、880）使用多种CRT显示模块。我们替换最多的型号是 6FC5103-0AB01（2排16针，840C）、6FC3988-7FA20（850/880）以及 SM0901（810M）。
+
+###### 信号兼容性
+
+西门子CRT通过2排16针接口传输TTL电平RGB信号。江图 LCD模块原生接收该信号 —— 无需额外信号转换器。
+
+Siemens
+查看Siemens方案
+
+相关资源
+
+- 兼容性查询 — 95+型号
+
+- CRT故障症状排查
+
+- 本页指南 — 型号与安装说明
+
+- 获取报价
+
+##### 质保与服务
+
+2年质保 — 技术支持
+
+info@cncdisplay.com | +86-13686889647
+
+
 ## Knowledge Base (1)
 
 ### CNC Monitor Troubleshooting Guide | CRT Problems & Fixes | Kongto
@@ -45153,7 +45998,7 @@ Contact us with your machine model and we'll confirm LCD compatibility.
 Request Compatibility Check →
 
 
-## Knowledge Base (中文) (7)
+## Knowledge Base (中文) (8)
 
 ### CRT与LCD数控显示器完整对比指南 | CRT替换LCD | 江图科技
 URL: https://cncdisplay.com/zh/knowledge/crt-vs-lcd-cnc-display-comparison.html
@@ -45476,5 +46321,52 @@ BM09DF | 9英寸CRT | E60系列 | 8英寸TFT-LCD |
 ###### 需要三菱 LCD 升级？
 
 发来机床型号与CRT件号，确认兼容性。
+
+获取报价 →
+
+
+### CNC显示器故障排查指南 | CRT黑屏/闪烁/无显示 | 江图科技
+URL: https://cncdisplay.com/zh/knowledge/cnc-monitor-troubleshooting-guide.html
+Description: CNC 机床 CRT 显示器故障排查：黑屏、昏暗、闪烁抖动、无图像、间歇显示五类故障的原因与判断方法，行输出变压器、荧光粉、电容等失效点逐一对应，多出现在使用十年以上的老机床，附维修与更换 LCD 的决策表。
+
+#### CNC显示器故障排查指南
+
+江图科技技术团队 | 更新于2026年7月 | 6分钟阅读
+
+CRT显示器在使用多年后会出现各种故障。本指南帮助您快速诊断常见问题，决定维修还是升级LCD。
+
+##### 故障1：黑屏/无显示
+
+最常见原因：行输出变压器（Flyback）损坏。CRT需要10-15kV高压才能显示图像，变压器老化后无法产生高压。
+
+诊断：开机后听不到CRT特有的"滋滋"高压声，则行输出电路损坏。
+
+##### 故障2：画面昏暗
+
+最常见原因：CRT荧光粉老化。使用10,000-15,000小时后荧光粉发光效率大幅下降。
+
+诊断：亮度调到最大仍然昏暗，则荧光粉已老化，无法修复。
+
+##### 故障3：画面闪烁/抖动
+
+最常见原因：电源电路电解电容老化，导致电压纹波过大。
+
+##### 故障4：无图像但有光栅
+
+最常见原因：视频放大电路故障或电子枪损坏。
+
+##### 故障5：间歇性显示
+
+最常见原因：内部连接器松动、焊点开裂或电源接触不良。
+
+##### 维修 vs 更换决策
+
+情况 | CRT维修 | LCD升级 |
+CRT使用-400 | -350 |
+CRT使用>5年，画面昏暗 | 不划算 | 推荐更换 |
+
+###### 需要帮助诊断故障？
+
+联系我们，确认兼容性。
 
 获取报价 →
