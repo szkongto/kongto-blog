@@ -3,7 +3,7 @@
 ## Kongto Technology (Jiangtu Technology)
 Industrial Video Display Solutions - CNC CRT-to-LCD Retrofit, Video Signal Converters, Custom Industrial Displays
 Site: https://cncdisplay.com
-Pages included: 357
+Pages included: 355
 
 This file contains the readable content of every page in the sitemap, so AI
 agents can read the site without crawling. Each entry lists the page title,
@@ -1830,8 +1830,6 @@ Complete troubleshooting hub covering black screen, dim display, flickering, bur
 ###### FANUC A61L-0001-0093 9-inch CRT to LCD Complete Replacement Guide
 
 ###### Mitsubishi CNC Display Troubleshooting
-
-###### FANUC 0i System Display Troubleshooting
 
 
 ### CNC CRT to LCD Upgrade Pricing | FANUC Mitsubishi Siemens
@@ -16549,7 +16547,7 @@ info@cncdisplay.com | +86-13686889647 | WhatsApp
 联系我们
 
 
-## Articles (98)
+## Articles (97)
 
 ### Kongto Launches FANUC CNC Display LCD Upgrade Solution
 URL: https://cncdisplay.com/posts/press_release_20260501_fanuc_lcd_kongto_launch_cnc_display_upgrade_solution.html
@@ -17572,10 +17570,13 @@ Consider LCD upgrade when:
 
 Benefits of LCD Upgrade:
 
+Figures below use the A61L-0001-0093 (9-inch mono CRT) retrofit as the worked example; other sizes differ.
+
 Feature | CRT (Old) | LCD (Upgraded) |
-Resolution | 640×480 | 1024×768 |
-Power Consumption | 50-80W | 15-25W |
-Weight | 8-12 kg | 3-5 kg |
+Resolution | 640x400 / 640x480 | 800x600 |
+Interface | 20-pin Honda MR-20M | 20-pin Honda, direct compatible |
+Power supply | DC 24V | DC 24V |
+Weight | Model dependent | 1.5 kg |
 Lifespan | Tube ages with use | Per the model datasheet |
 Warm-up Time | 2-5 minutes | Instant-on |
 Image Stability | Flicker (50/60Hz) | No flicker (stable image) |
@@ -28909,31 +28910,6 @@ A: The replacement panel is 12.1 inches against the original 14-inch CRT, and th
 - HAAS VF Series CRT to LCD Guide
 
 
-### FANUC 0i Display Troubleshooting & Replacement FAQ
-URL: https://cncdisplay.com/posts/faq_20260501_FANUC_0idisplay_faq.html
-Description: Troubleshooting guide for FANUC 0i display problems: common failure symptoms, likely causes, and repair versus CRT-to-LCD replacement options.
-
-#### FANUC 0i System Display Troubleshooting
-
-Buy Now →
-
-Complete troubleshooting guide for FANUC 0i system display issues.
-
-##### Display Overview | Source: Kongto Technology Product Photo | Source: Kongto Technology Installation View | Source: Kongto Technology Technical Support
-
-Email: info@cncdisplay.com
-
-###### Related Articles
-
-- FANUC CRT to LCD Upgrade Guide — Step by Step
-
-- FANUC A61L-0001-0086 Monochrome CRT to LCD Complete Guide
-
-- FANUC A61L-0001-0090 9-inch Monochrome CRT to LCD Retrofit Guide
-
-- FANUC A61L-0001-0092 MDT947B 9-inch Monochrome CRT to LCD Retrofit Guide
-
-
 ### HAAS VF Series CRT Monitor Troubleshooting & LCD Fix
 URL: https://cncdisplay.com/posts/haas-vf-series-crt-monitor-troubleshooting-lcd-upgrade-guide.html
 Description: HAAS VF Series CRT monitor troubleshooting and LCD upgrade guide. Covers 28HM-NM4, 93-5220C/93-5220 for VF1-VF6. Plug-and-play, 15-min install.
@@ -31565,7 +31541,7 @@ YouTube
 Copy Link
 
 
-## Articles (中文) (85)
+## Articles (中文) (84)
 
 ### CGA/EGA转RGBHV工业显示器改造指南 | 江图科技
 URL: https://cncdisplay.com/zh/posts/CGA_EGA_to_RGBHV_Industrial_Display_Retrofit_Guide.html
@@ -38309,9 +38285,9 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 - 检查电源指示灯，确认 24 V DC 供电正常
 
-- 检查 A61L-0001-0093 LCD 与控制柜排线连接是否牢固，有无脱落或氧化
+- 检查 A61L-0001-0093 的 LCD 替换模块与控制柜排线连接是否牢固，有无脱落或氧化
 
-- 若排线完好但仍无图像，排除法更换为原厂 FANUC A61L-0001-0093 LCD 液晶显示器
+- 若排线完好但仍无图像，排除法更换为原厂 FANUC A61L-0001-0093 的 LCD 替换模块
 
 ⚠️ 注意：所有断电操作前，务必确认控制柜已完全断电，防止人身及设备损伤。
 
@@ -38333,7 +38309,7 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 - 若背光正常，基本可判定为 LCD 面板老化
 
-- 一次性更换为 FANUC A61L-0001-0093，可兼容 0i‑Series 所有分辨率，从根本上解决问题
+- 一次性更换为对应型号的 LCD 替换模块，可从根本解决
 
 ###### 1.3 亮度调节无效
 
@@ -38341,7 +38317,7 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 原因分析：LCD 内部背光驱动电路失效，无法响应系统亮度调节指令。
 
-处理方法：更换 FANUC A61L-0001-0093（内部已集成背光驱动，调节功能即可恢复正常）。
+处理方法：更换对应型号的 LCD 替换模块（背光驱动集成在模块内，调节功能即可恢复正常）。
 
 ###### 1.4 颜色失真（偏蓝 / 偏红）
 
@@ -38349,7 +38325,7 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 原因分析：
 
-- LVDS 信号线阻抗不匹配
+- 排线压痕、接触不良或信号线阻抗不匹配
 
 - 排线存在压痕、弯折损伤
 
@@ -38359,7 +38335,7 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 - 检查排线是否有折痕或破损
 
-- 若排线完好，更换为 FANUC 原装 A61L-0001-0093 附带的专用排线套件
+- 若排线完好，更换模块随附的专用排线
 
 - 重新连接后，系统会自动校准颜色
 
@@ -38367,7 +38343,7 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 问题现象：系统提示 "over‑temperature" 报警。
 
-原因分析：显示器温度超过 70 °C 触发保护机制。可能原因：
+原因分析：显示器触发过温保护（具体阈值以整机手册为准）。可能原因：
 
 - 机箱通风口堵塞
 
@@ -38379,7 +38355,7 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 - 检查机箱通风是否畅通，清理散热风扇和过滤网
 
-- 若通风良好仍报警，更换为 A61L-0001-0093（内部热管理经优化设计），彻底消除过温问题
+- 若通风良好仍报警，更换为对应型号的 LCD 替换模块，排除模块自身发热异常
 
 ###### 1.6 显示器异常关机
 
@@ -38393,7 +38369,7 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 - 使用原厂提供的防噪声接线盒进行连接
 
-- 若抑制后仍异常，考虑更换为 A61L-0001-0093 LCD（内部电源稳压性能更优）
+- 若抑制后仍异常，考虑更换为对应型号的 LCD 替换模块
 
 ##### 二、系统识别与兼容性
 
@@ -38401,9 +38377,9 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 问题现象：拆除旧 CRT 显示器并替换后，系统提示无法识别显示器。
 
-原因分析：FANUC 0i 系列在 2005 年后已默认使用 LCD 接口，CRT 显示器需要通过特定转换卡才能使用，直接替换会导致控制器无法识别信号。
+原因分析：新装模块的针数或信号制式与原机 CRT 不一致，或排线未完全插到位时，控制器会报无法识别显示器。
 
-解决方案：直接采用 FANUC A61L-0001-0093 LCD 液晶显示器，使用原厂标准 30‑pin 接口，无需额外转换设备。
+解决方案：直接采用 FANUC A61L-0001-0093 的 LCD 替换模块，沿用原机 20-pin HONDA（MR-20M）接口，直插即可，无需额外转换设备。
 
 ###### 2.2 CRT 替代件是否仍可继续使用——判断标准
 
@@ -38411,13 +38387,13 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 检查项 | 标准要求 |
 
-显示分辨率 | 须匹配 0i‑Series 常用分辨率（640×480） |
+显示分辨率 | 须与原机 CRT 分辨率匹配（A61L-0001-0093 为 640x400 / 640x480） |
 
-接口类型 | 须为 30‑pin LVDS（CRT 多为 VGA，不兼容） |
+接口类型 | 须沿用原机 20-pin HONDA（MR-20M）接口 |
 
 显示效果 | 无明显延迟或闪烁 |
 
-若以上任一项不符合，建议直接更换为 FANUC A61L-0001-0093，确保系统兼容性与长期运行稳定性。
+若以上任一项不符合，建议更换为对应型号的 LCD 替换模块，确保接口与分辨率匹配与长期运行稳定性。
 
 ###### 2.3 更换显示器后系统提示 "LCD not found – using default screen"
 
@@ -38425,11 +38401,11 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 处理步骤：
 
-- 确认排线方向和插槽编号是否正确（A、B、C 三路必须全部插入）
+- 确认排线方向和插槽编号是否正确（排线卡扣须完全插到位）
 
 - 检查排线是否有折痕或破损，必要时更换排线
 
-- 使用原厂 A61L-0001-0093 进行重新插拔，系统在开机自检时会重新识别
+- 对模块重新插拔一次，系统在开机自检时会重新识别
 
 - 若仍未识别，可能是控制器显示卡本身故障，需联系 FANUC 维修工程师处理
 
@@ -38437,7 +38413,7 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 结论：不影响。
 
-官方 A61L-0001-0093 LCD 升级仅涉及硬件层面：
+A61L-0001-0093 的 LCD 替换仅涉及硬件层面：
 
 - 系统内部参数保持不变
 
@@ -38451,19 +38427,11 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 需求说明：部分用户希望在 0i 系统上实现双屏显示（主画面 + 辅助画面，如刀具库、参数编辑等）。
 
-配件要求：
-
-- 控制柜内加装第二块显示卡（推荐 FANUC DCS‑II）
-
-- 配合两块 A61L-0001-0093 LCD 使用
-
-- 需额外软件授权（请联系 FANUC 授权代理商获取）
-
-⚠️ 注意：FANUC 0i 本身仅支持单一路径的 LCD，单屏配置无需任何额外配件。
+0i 标准配置只有一路显示输出。确有双屏需求时，需加装第二路显示输出硬件并确认系统与软件授权支持，具体要求以 FANUC 官方或授权代理商确认为准；本站不提供双屏方案。
 
 ##### 三、安装与维护
 
-###### 3.1 自行拆装 A61L-0001-0093 LCD 的注意事项
+###### 3.1 自行拆装 LCD 替换模块的注意事项
 
 该显示器采用卡扣式背板 + 螺钉固定设计，具备可拆卸特性。
 
@@ -38477,13 +38445,13 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 
 - 轻拔排线卡扣，注意用力均匀，避免排线断裂
 
-建议：若对精密数控设备拆装不熟悉，建议联系专业电气技术人员操作，以免损坏背光组件或 LVDS 接口。
+建议：若对精密数控设备拆装不熟悉，建议联系专业电气技术人员操作，以免损坏背光组件或显示接口。
 
 ##### 四、总结与推荐
 
-针对 FANUC 0i 系统显示器故障，统一更换为 FANUC 原厂 A61L-0001-0093 LCD 液晶显示器是最稳妥的解决方案，原因如下：
+针对 FANUC 0i 系统显示器故障，统一更换为 FANUC 原厂 A61L-0001-0093 的 LCD 替换模块是最稳妥的解决方案，原因如下：
 
-- ✅ 原厂标准 30‑pin 接口，兼容 0i‑Series 所有分辨率，无需额外转换
+- ✅ 沿用原机 20-pin HONDA 接口，直插无需额外转换
 
 - ✅ 内置背光驱动，亮度调节、色彩校准等功能完整可用
 
@@ -38496,50 +38464,6 @@ Description: FANUC 0i 系统显示器常见问题与解决方案。江图科技�
 ⚠️ 安全提示：所有故障排查及更换操作均须在断电状态下进行。
 
 本文由江图科技整理，供参考。具体维修方案请结合现场实际情况，或咨询 FANUC 授权维修工程师。
-
-🔧 需要升级？联系我们获取替代方案报价
-
-→ 获取报价
-
-
-### FANUC 0i系统显示器常见问题与解决方案FAQ | 深圳市江图科技有限公司
-URL: https://cncdisplay.com/zh/posts/fanuc-0i-display-faq-zh.html
-Description: FANUC 0i系统显示器常见问题与解决方案FAQ。江图科技工业显示经验可追溯至2013年，覆盖FANUC发那科、三菱、西门子、马扎克等全品牌CNC数控系统CRT转LCD升级改造方案，即插即用零改装，2年质保。
-
-#### FANUC 0i系统显示器常见问题与解决方案
-
-2026-05-01
-
-作者: kongto01
-
-##### FANUC 0i 系统显示器常见问题与解决方案
-
-| 编号 | 问题 | 简要答案 |
-
-| 1 | FANUC 0i 控制器为何会出现 显示器无图像 的情况？ | 常见原因包括电源供电不稳、显示器排线松动、LCD 本身故障或旧款 CRT 替代件未兼容。先检查电源指示灯，确认 24 V DC 正常；随后检查 A61L-0001-0093 LCD 与控制柜的排线连接是否牢固。若排线完好但仍无图像，建议更换为原厂 FANUC A61L-0001-0093 LCD液晶显示器 进行排除。 |
-
-| 2 | 显示器出现 花屏 / 条纹，该如何处理？ | 花屏通常是背光驱动或 LCD 模块内部线路受损。先关闭电源，拆下显示器检查背光电路是否有烧毁痕迹；若背光正常，可能是 LCD 面板老化。此时更换为 FANUC A61L-0001-0093 可一次性解决，且兼容 0i‑Series 所有分辨率。 |
-
-| 3 | 为什么在更换 CRT 显示器后，系统提示 “Display not recognized”？ | FANUC 0i 系列在 2005 年后已默认使用 LCD 接口，CRT 只能通过特定的转换卡使用。若直接替换，控制器会识别不到信号。推荐直接采用 FANUC A61L-0001-0093 LCD液晶显示器，它使用原厂标准的 30‑pin 接口，无需额外转换。 |
-
-| 4 | LCD 升级 是否会影响系统参数或软件版本？ | 升级为官方 A61L‑0001‑0093 LCD 只涉及硬件层面，系统内部参数、宏程序、刀具补偿等均保持不变。升级后系统会自动进行一次自检并保存当前画面布局。 |
-
-| 5 | 显示器亮度调节无效，如何恢复正常？ | 0i 系统的亮度调节通过 SETUP → DISPLAY → BRIGHTNESS 实现。若调节后无变化，可能是 LCD 背光驱动电路失效。更换 FANUC A61L-0001-0093（内部已集成背光驱动）即可恢复调节功能。 |
-
-| 6 | 显示器异常关机，是否与电源噪声有关？ | 0i 控制柜内部的开关电源对瞬态噪声比较敏感。建议在显示器电源线上加装 EMI 抑制滤波器，或使用原厂提供的 防噪声接线盒。若噪声抑制后仍异常，考虑更换为 A61L-0001-0093 LCD，其内部电源稳压性能更好。 |
-
-| 7 | 如何判断 CRT 替代件 是否仍可继续使用？ | 检查以下三点：① 显示分辨率是否匹配（0i‑Series 常用 640×480）② 接口类型是否为 30‑pin LVDS（CRT 多为 VGA）③ 是否有明显的延迟或闪烁。若任一不符合，建议直接更换为 FANUC A61L-0001-0093，确保兼容性与可靠性。 |
-
-| 8 | 更换显示器后系统提示 “LCD not found – using default screen”，该怎么办？ | 1) 确认排线方向和插槽编号（A、B、C 三路必须全部插入） 2) 检查排线是否有折痕或破损 3) 使用原厂 A61L-0001-0093 进行重新插拔，系统在开机自检时会重新识别。如果仍未识别，可能是控制器的显示卡故障，需要联系维修工程师。 |
-
-| 9 | 是否可以自行 拆装 A61L-0001-0093 LCD？ | 该显示器采用卡扣式背板和螺钉固定，具备可拆卸特性。拆装前务必断电，使用防静电手环；拆除时先取下前盖的 4 颗螺钉，轻拔排线卡扣。若不熟悉，建议让专业技术人员操作，以免损坏背光或 LVDS 接口。 |
-
-| 10 | LCD 升级后，画面出现颜色失真（偏蓝/偏红）怎么办？ | 颜色失真往往是 LVDS 信号线阻抗不匹配或排线损伤导致的。检查排线是否压痕、弯折；若排线完好，尝试更换为 FANUC 原装 A61L-0001-0093 附带的专用排线套件。重新连接后，系统会自动校准颜色。 |
-
-| 11 | 想在 0i 系统上使用 双屏显示，需要哪些配件？ | FANUC 0i 本身只支持单一路径的 LCD。若需双屏，需要在控制柜内加装 第二块显示卡（FANUC DCS‑II） 并配合两块 A61L-0001-0093 LCD 使用。双屏方案可实现主画面 + 辅助画面（如刀具库、参数编辑），但需额外软件授权。 |
-
-| 12 | 显示器出现 “over‑temperature” 警告，如何处理？ | 0i 系统在显示器温度超过 70 °C 时会报警。检查机箱通风是否被堵塞，清理散热风扇和过滤网；若通风良好仍报警，可能是 LCD 内部背光发热异常，更换 FANUC A61L-0001-0093（内部热管理优化）即可根除。 |
-> 温馨提示：以上所有故障排查均建议在断电状态下进行，使用专业生产研发销售公司产品江图科技 FANUC A61L-0001-0093 LCD液晶显示器 替换，以确保系统的长期稳定运行。
 
 🔧 需要升级？联系我们获取替代方案报价
 

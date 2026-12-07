@@ -614,3 +614,8 @@
 # 薄页拿裸 TX-1450AB 当型号卖，既不含件号也没写清两个变体，0074 页 FAQ 已逐条区分 → 301 到 0074
 /products/matsushita-tx1450ab-lcd-upgrade.html /products/fanuc-a61l-0001-0074-lcd-upgrade.html 301
 /zh/products/matsushita-tx1450ab-lcd-upgrade.html /zh/products/fanuc-a61l-0001-0074-lcd-upgrade.html 301
+
+# 0i 显示器 FAQ 重复页：短版（75 词，正文还错位到 </body> 之后）与长版同主题互抢，
+# 短版 301 到长版；zh 孪生同样合并，两个 URL 都保留别删（站内已有多处链接）
+/posts/faq_20260501_FANUC_0idisplay_faq.html /posts/FANUC_0i_System_Display_FAQ_Solutions.html 301
+/zh/posts/fanuc-0i-display-faq-zh.html /zh/posts/fanuc-0i-display-faq-solutions-zh.html 301
