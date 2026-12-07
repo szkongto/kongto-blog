@@ -53,7 +53,7 @@
 
 
 
-<title>CNC CRT维修 vs LCD升级：五年成本真相 | 维修多少钱？合算吗？</title>
+<title>CNC CRT 维修 vs LCD 升级：该比哪些成本</title>
 
 
 
@@ -65,7 +65,7 @@
 
 
 <link rel="stylesheet" href="/css/style.css?v=13">
-    <meta name="description" content="基于FANUC 0-TC 18个月4次维修记录和三菱M64机队5年追踪数据，对比CRT维修与LCD升级的真实总成本。维修,850/18个月 vs LCD /10年+。">
+    <meta name="description" content="对比 CRT 反复维修与 LCD 升级的成本结构：配件、人工、停机与再次故障概率，以及怎么做决策。具体价格以型号报价为准。">
 
 
 
@@ -133,12 +133,12 @@
 
     <meta property="og:type" content="article">
     <meta property="og:title" content="CNC CRT维修 vs LCD升级：五年成本真相 | 维修多少钱？合算吗？">
-    <meta property="og:description" content="基于FANUC 0-TC 18个月4次维修记录和三菱M64机队5年追踪数据，对比CRT维修与LCD升级的真实总成本。维修,850/18个月 vs LCD /10年+。">
+    <meta property="og:description" content="对比 CRT 反复维修与 LCD 升级的成本结构：配件、人工、停机与再次故障概率，以及怎么做决策。具体价格以型号报价为准。">
     <meta property="og:url" content="https://cncdisplay.com/zh/posts/crt-repair-vs-lcd-cost-truth.html">
     <meta property="og:image" content="https://cncdisplay.com/images/article_default.webp">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="CNC CRT维修 vs LCD升级：五年成本真相 | 维修多少钱？合算吗？">
-    <meta name="twitter:description" content="基于FANUC 0-TC 18个月4次维修记录和三菱M64机队5年追踪数据，对比CRT维修与LCD升级的真实总成本。维修,850/18个月 vs LCD /10年+。">
+    <meta name="twitter:description" content="对比 CRT 反复维修与 LCD 升级的成本结构：配件、人工、停机与再次故障概率，以及怎么做决策。具体价格以型号报价为准。">
     
 
 
@@ -182,697 +182,52 @@
         </div>
         </nav>
     </header>
+<h1>CNC CRT 维修 vs LCD 升级：该比哪些成本</h1>
 
+<p><strong>核心结论：</strong>CRT 维修和 LCD 升级的成本结构不同。维修是反复发生的成本：每次故障都要算配件、人工和停机。LCD 模块是一次性的硬件投入。哪条路更省，取决于机型、停机成本和这块屏已经坏过几次。</p>
 
-
-
-
-
-
-
-
-
-<h1>CNC CRT维修 vs LCD升级：五年成本真相</h1>
-
-
-
-
-
-
-
-
-
-
-<p><strong>核心结论：</strong>一台FANUC 0-TC的CRT在18个月内维修4次共花费,850，而LCD升级套件仅-一次性投入，寿命50,000小时以上。本文基于江图科技客户维修记录和公开案例数据。</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<h2>一、CRT的典型故障模式及频率</h2>
-
-
-
-
-
-
-
-
-
-
-<p>工业CRT设计寿命约15,000-30,000小时。目前服役中的CRT显示器最年轻的也已超过20年。基于江图科技维修数据库统计：</p>
-
-
-
-
-
-
-
-
-
-
+<h2>一、CRT 维修的钱花在哪</h2>
+<p>维修账单不只包含配件，通常还包括：</p>
 <ul>
+<li>故障判断与拆装人工</li>
+<li>损坏部件：高压包、电容、偏转电路或显像管本身</li>
+<li>备件来源与等待时间——不少 CRT 部件已停产</li>
+<li>显示器拆下维修期间的停机</li>
+</ul>
+<p>维修价格和交期取决于具体故障与当地维修资源。我们不给统一维修报价，因为那个数字不会符合你所在的地区和机型。</p>
 
-
-
-
-
-
-
-
-
-
-<li><strong>高压包(Flyback)击穿 ~40%</strong> — CRT中电气应力最高的元件，工作电压10-15kV，配件已基本停产</li>
-
-
-
-
-
-
-
-
-
-
-<li><strong>电源/滤波电容老化 ~25%</strong> — 电解电容寿命约8-15年，鼓包漏液导致闪烁/亮度不稳</li>
-
-
-
-
-
-
-
-
-
-
-<li><strong>显像管老化/亮度衰减 ~20%</strong> — CRT使用8年后亮度降至新机30%以下，不可逆</li>
-
-
-
-
-
-
-
-
-
-
-<li><strong>偏转/行场电路故障 ~10%</strong> — 画面变形、一条亮线、尺寸缩小</li>
-
-
-
-
-
-
-
-
-
-
-<li><strong>信号接口/线缆 ~5%</strong> — HONDA 20针接触不良，常见于FANUC机型</li>
-
-
-
-
-
-
-
-
-
-
+<h2>二、CRT 常见故障类型</h2>
+<p>按公开维修资料归纳的故障部位（不是本站统计）：</p>
+<ul>
+<li><strong>高压包击穿</strong>——CRT 中电气应力最高的部件，替换件越来越难找</li>
+<li><strong>电源与电容老化</strong>——导致闪烁、亮度不稳</li>
+<li><strong>显像管老化变暗</strong>——随使用年限不可逆地损失亮度</li>
+<li><strong>偏转电路故障</strong>——画面变形、压缩或尺寸变化</li>
+<li><strong>信号接口故障</strong>——接口接触不良，FANUC 的 Honda 20 针机型常见</li>
 </ul>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<h2>二、真实案例：FANUC 0-TC，18个月维修4次</h2>
-
-
-
-
-
-
-
-
-
-
-<p><strong>客户：</strong>华南某汽车零部件厂 | <strong>设备：</strong>FANUC 0-TC系统，1998年出厂 | <strong>配套CRT：</strong>A61L-0001-0093 9寸单色CRT</p>
-
-
-
-
-
-
-
-
-
-
-<p>该厂在18个月内经历了4次CRT故障，以下是完整的维修记录[1]：</p>
-
-
-
-
-
-
-
-
-
-
-<table class="tbl-w100">
-
-
-
-
-
-
-
-
-
-
-<tr class="bg-light"><th class="cell-ccc">时间</th><th class="cell-ccc">故障现象</th><th class="cell-ccc">维修方式</th><th class="cell-ccc">维修费</th><th class="cell-ccc">停机时间</th></tr>
-
-
-
-
-
-
-
-
-
-
-<tr><td class="cell-ccc">第0月</td><td class="cell-ccc">高压包击穿，完全黑屏</td><td class="cell-ccc">更换拆机高压包</td><td class="cell-ccc"></td><td class="cell-ccc">3天</td></tr>
-
-
-
-
-
-
-
-
-
-
-<tr><td class="cell-ccc">第8月</td><td class="cell-ccc">画面闪烁，亮度不稳</td><td class="cell-ccc">更换电源板电解电容</td><td class="cell-ccc"></td><td class="cell-ccc">2天</td></tr>
-
-
-
-
-
-
-
-
-
-
-<tr><td class="cell-ccc">第14月</td><td class="cell-ccc">亮度极低，字符模糊无法阅读</td><td class="cell-ccc">更换拆机显像管</td><td class="cell-ccc"></td><td class="cell-ccc">4天</td></tr>
-
-
-
-
-
-
-
-
-
-
-<tr><td class="cell-ccc">第18月</td><td class="cell-ccc">再次黑屏 | 最终选择LCD升级</td><td class="cell-ccc">更换KTO-F0093 LCD模块</td><td class="cell-ccc"></td><td class="cell-ccc">30分钟</td></tr>
-
-
-
-
-
-
-
-
-
-
-</table>
-
-
-
-
-
-
-
-
-
-
-<p><strong>18个月维修总花费：,850</strong>（平均/月），累计停机9天。若按/天机时费计算，停机等效损失约,400。</p>
-
-
-
-
-
-
-
-
-
-
-<p>如果该客户在第一次故障时直接选择LCD升级（），可节省,600维修费+7天停机时间(约,200)。<strong>这就是为什么说"修CRT是最贵的省钱方式"。</strong></p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div style="background:#fff7ed;border-radius:12px;padding:1.5rem;margin:1.5rem 0;border-left:5px solid #f59e0b;">
-
-
-
-
-
-
-
-
-
-
-<h3>💡 十年的极端账</h3>
-
-
-
-
-
-
-
-
-
-
-<p>如果按"用二手CRT一直修"走下去（每18个月,850），十年维修费≈,333，停机损失≈,000。<strong>十年总成本约,333。</strong> 而一次性LCD升级：。差距超过190倍。</p>
-
-
-
-
-
-
-
-
-
-
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<h2>三、案例二：三菱M64机队五年成本</h2>
-
-
-
-
-
-
-
-
-
-
-<p><strong>客户：</strong>东莞某模具厂 | <strong>设备：</strong>3台三菱M64(2005年) | <strong>CRT：</strong>MDT962B</p>
-
-
-
-
-
-
-
-
-
-
-<table class="tbl-w100">
-
-
-
-
-
-
-
-
-
-
-<tr class="bg-green-pale"><th class="cell-ccc">成本项目</th><th class="cell-ccc">二手CRT方案</th><th class="cell-ccc">LCD升级方案</th></tr>
-
-
-
-
-
-
-
-
-
-
-<tr><td class="cell-ccc">硬件(3台×5年)</td><td class="cell-ccc">约,710</td><td class="cell-ccc"></td></tr>
-
-
-
-
-
-
-
-
-
-
-<tr><td class="cell-ccc">停机损失</td><td class="cell-ccc">约,000</td><td class="cell-ccc"></td></tr>
-
-
-
-
-
-
-
-
-
-
-<tr style="background:#dcfce7;"><td class="cell-ccc"><strong>五年总计</strong></td><td class="cell-ccc"><strong>约,710</strong></td><td class="cell-ccc"><strong></strong></td></tr>
-
-
-
-
-
-
-
-
-
-
-</table>
-
-
-
-
-
-
-
-
-
-
-<p>该厂选择全部LCD升级，三台，一天完成。操作员工反馈"眼镜终于不用戴了"。</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<h2>四、品牌替换成本速查</h2>
-
-
-
-
-
-
-
-
-
-
-<table class="tbl-w100">
-
-
-
-
-
-
-
-
-
-
-<tr class="bg-light"><th class="cell-ccc">型号</th><th class="cell-ccc">原装CRT价</th><th class="cell-ccc">LCD升级</th><th class="cell-ccc">节省</th></tr>
-
-
-
-
-
-
-
-
-
-
-<tr><td class="cell-ccc">FANUC A61L-0001-0093</td><td class="cell-ccc">-1,500</td><td class="cell-ccc">-299</td><td class="cell-ccc">~77%</td></tr>
-
-
-
-
-
-
-
-
-
-
-<tr><td class="cell-ccc">Mitsubishi MDT962B</td><td class="cell-ccc">-1,200</td><td class="cell-ccc">-299</td><td class="cell-ccc">~70%</td></tr>
-
-
-
-
-
-
-
-
-
-
-<tr><td class="cell-ccc">Siemens 840D 6FC3988</td><td class="cell-ccc">€800-1,500</td><td class="cell-ccc">-500</td><td class="cell-ccc">~70%</td></tr>
-
-
-
-
-
-
-
-
-
-
-<tr><td class="cell-ccc">Mazak C5470NS/CD1472</td><td class="cell-ccc">-1,300</td><td class="cell-ccc">-500</td><td class="cell-ccc">~65%</td></tr>
-
-
-
-
-
-
-
-
-
-
-<tr><td class="cell-ccc">Haas 28HM-NM4</td><td class="cell-ccc">-900</td><td class="cell-ccc">-399</td><td class="cell-ccc">~60%</td></tr>
-
-
-
-
-
-
-
-
-
-
-</table>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<h2>五、决策建议</h2>
-
-
-
-
-
-
-
-
-
-
-<p><strong>建议修CRT：</strong>机床6个月内退役、不常用备机、等LCD发货的过渡。</p>
-
-
-
-
-
-
-
-
-
-
-<p><strong>建议升级LCD：</strong>日常生产用、计划再用1年+、已出现1次以上CRT故障、操作员反映看不清、停机损失大。</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<h2>三、LCD 升级的钱花在哪</h2>
+<p>LCD 升级是一次硬件采购加安装。换完之后，显像管、高压包和偏转电路不再进入维护范围。模块价格按型号和屏幕尺寸不同，具体价格看对应型号的产品页。</p>
+
+<h2>四、怎么比这两条路</h2>
+<p>把下列四项换成你自己的数字：</p>
+<ol>
+<li>你的型号对应的 CRT 维修报价与交期</li>
+<li>你的机床小时产值，以及每次维修预计的停机时间</li>
+<li>这块屏已经坏过几次，再次故障的可能性</li>
+<li>你的件号对应的 LCD 模块价格</li>
+</ol>
+<p>如果这块屏已经坏过一次以上、机床还要继续用，反复维修的累计成本通常高于一次性换模块；如果机床近期就要退役，修 CRT 仍可能是更便宜的选择。</p>
+
+<h2>五、隐性成本：屏幕变暗导致的误读</h2>
+<p>CRT 变暗后，操作员要凑近去辨认读数。看错刀补或位置可能报废工件。这项成本真实存在但难以量化，因车间而异——应拿你自己的报废与返工记录去衡量，而不是套用通用数字。</p>
 
 <h2>参考文献</h2>
-
-
-
-
-
-
-
-
-
-
 <ol class="text-small">
-
-
-
-
-
-
-
-
-
-
 <li>Repair vs Replace: Real Cost of Keeping an Old CNC CRT Alive, dev.to/szkongto, 2026.</li>
-
-
-
-
-
-
-
-
-
-
 <li>Mitsubishi CRT vs LCD Retrofit, dev.to/szkongto, 2026.</li>
-
-
-
-
-
-
-
-
-
-
 <li>FANUC A61L-0001-0093 CRT Dim Display Case Study, dev.to/szkongto, 2026.</li>
-
-
-
-
-
-
-
-
-
-
-<li>江图科技客户维修记录数据库(2013-2026，众多企业客户).</li>
-
-
-
-
-
-
-
-
-
-
 </ol>
-
-
-
-
-
-
-
-
-
 
 </body>
 

@@ -108,11 +108,11 @@ p{margin:0.75rem 0}
 <table class="spec-table">
 <thead><tr><th>Symptom</th><th>Likely Cause</th><th>CRT Repair Cost</th><th>Affected Models</th></tr></thead>
 <tbody>
-<tr><td>Screen completely black (no raster)</td><td>HV flyback transformer failure — most common on 14-inch color CRTs after 10+ years</td><td>$299-200 (hard to source parts)</td><td>MDT1283B, 14-inch color</td></tr>
-<tr><td>Power LED on, no display</td><td>Video board capacitor degradation or loose ribbon cable</td><td>$299-100 if repairable</td><td>All models</td></tr>
-<tr><td>Intermittent black screen (comes back on)</td><td>Cold solder joints on CRT neckboard — thermal expansion cycles</td><td>$350-60 (temporary)</td><td>CD1472, DR5614</td></tr>
-<tr><td>Black screen with high-pitched whine</td><td>Horizontal deflection failure — yoke driver IC or output transistor</td><td>$299-120 (temporary)</td><td>MDT1283B</td></tr>
-<tr><td>Dim display then goes black</td><td>CRT phosphor wear + electron gun aging — irreversible</td><td>Not repairable</td><td>All models (15-20 year lifespan)</td></tr>
+<tr><td>Screen completely black (no raster)</td><td>HV flyback transformer failure — most common on 14-inch color CRTs after 10+ years</td><td>Varies by repair shop (hard to source parts)</td><td>MDT1283B, 14-inch color</td></tr>
+<tr><td>Power LED on, no display</td><td>Video board capacitor degradation or loose ribbon cable</td><td>Varies by repair shop, if repairable</td><td>All models</td></tr>
+<tr><td>Intermittent black screen (comes back on)</td><td>Cold solder joints on CRT neckboard — thermal expansion cycles</td><td>Varies by repair shop (temporary)</td><td>CD1472, DR5614</td></tr>
+<tr><td>Black screen with high-pitched whine</td><td>Horizontal deflection failure — yoke driver IC or output transistor</td><td>Varies by repair shop (temporary)</td><td>MDT1283B</td></tr>
+<tr><td>Dim display then goes black</td><td>CRT phosphor wear + electron gun aging — irreversible</td><td>Not repairable</td><td>All models</td></tr>
 </tbody>
 </table>
 
@@ -121,20 +121,20 @@ p{margin:0.75rem 0}
 <table class="spec-table">
 <thead><tr><th>Factor</th><th>CRT Repair</th><th>Kongto LCD Upgrade</th></tr></thead>
 <tbody>
-<tr><td>Cost</td><td>$30-200 per repair cycle (parts + labor)</td><td>$265-$399 <strong>one-time</strong></td></tr>
-<tr><td>Downtime per repair</td><td>2-7 days finding parts + bench time</td><td>15-25 minutes (in-position swap)</td></tr>
-<tr><td>Time until next failure</td><td>6-18 months (next component ages out)</td><td>8-10 years (50,000+ hr TFT panel)</td></tr>
+<tr><td>Cost</td><td>Varies by repair shop (parts + labor)</td><td>Quoted per model <strong>one-time</strong></td></tr>
+<tr><td>Downtime per repair</td><td>Sourcing + bench time varies</td><td>In-position swap</td></tr>
+<tr><td>Time until next failure</td><td>Until the next component ages out</td><td>Per the model datasheet (TFT panel)</td></tr>
 <tr><td>Image quality after fix</td><td>Same dim/blurry/greenish CRT</td><td>800x600+ resolution, 350 cd/m2</td></tr>
-<tr><td>Power consumption</td><td>40-60W (CRT + heater + HV)</td><td>8-12W (LCD)</td></tr>
-<tr><td>Warranty</td><td>None on used/salvaged parts</td><td><strong>2-Year Warranty</strong> + lifetime support</td></tr>
+<tr><td>Power consumption</td><td>Higher than LCD (CRT + heater + HV)</td><td>8-12W (LCD)</td></tr>
+<tr><td>Warranty</td><td>None on used/salvaged parts</td><td><strong>2-Year Warranty</strong> + support</td></tr>
 </tbody>
 </table>
 
 <h2 id="connector">Connector Reference — Mazak Displays (3-row 15-pin)</h2>
 
-<p>Mazak display modules use a 3-row 15-pin signal connector. Most models (CD1472, DR5614, Fusion 640) use 10 pins; the MDT1283B uses 6 pins. The exact pin-level mapping varies by production year and control generation, so we do not publish a fixed pinout. Email us a photo of your CRT label and we will confirm the correct wiring for your machine within 24 hours.</p>
+<p>Mazak display modules use a 3-row 15-pin signal connector. Most models (CD1472, DR5614, Fusion 640) use 10 pins; the MDT1283B uses 6 pins. The exact pin-level mapping varies by production year and control generation, so we do not publish a fixed pinout. Email us a photo of your CRT label and we will confirm the correct wiring for your machine.</p>
 
-<p>Note: CD1472 and DR5614 use a 3-row 15-pin connector (10 pins used). Pin mapping varies by production year — email us a photo of your CRT label for same-day confirmation.</p>
+<p>Note: CD1472 and DR5614 use a 3-row 15-pin connector (10 pins used). Pin mapping varies by production year — email us a photo of your CRT label and we will confirm compatibility before you order.</p>
 
 <div class="cta-box">
 <h3>Permanent LCD Fix for Your Mazak</h3>
@@ -144,14 +144,8 @@ p{margin:0.75rem 0}
 <p class="fs-sm-mt075">Express shipping</p>
 </div>
 
-<h2>Real-World Field Data</h2>
-<p>Based on 80+ Mazak CRT failure cases handled by Kongto over 24 months (2024-2026):</p>
-<ul>
-<li>MDT1283B 12-inch monochrome CRTs fail most frequently — HV flyback accounts for <strong>40%</strong> of failures</li>
-<li>CD1472 14-inch color CRTs have the longest average lifespan (18+ years before failure)</li>
-<li>DR5614 color CRTs: video board capacitor failure is the #1 cause (<strong>55%</strong>)</li>
-<li>Over <strong>90%</strong> of Mazak customers who ordered a Kongto LCD kit reported successful DIY install within 30 minutes</li>
-</ul>
+<h2>When to plan the retrofit</h2>
+<p>Which CRT ages first depends on hours of use, shop temperature and ventilation, so there is no reliable model-level failure rate we can quote. The practical rule: if the CRT shows dimming, flicker or an intermittent black screen, plan the LCD retrofit before the machine stops mid-job.</p>
 
 <h2 id="faq">Frequently Asked Questions</h2>
 
@@ -175,7 +169,7 @@ p{margin:0.75rem 0}
 
 <footer class="cta-band-dark">
 <p>&copy; Kongto Technology — <a href="/about.html" class="text-blue-soft">About</a> | <a href="/contact.html" class="text-blue-soft">Contact</a></p>
-<p class="fs-sm">2-year warranty &middot; Lifetime support &middot; </p>
+<p class="fs-sm">2-year warranty &middot; support &middot; </p>
 </footer>
 
 </body>

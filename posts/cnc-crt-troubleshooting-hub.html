@@ -60,10 +60,10 @@
 <li>Listen for the characteristic CRT "whine" (15.7 kHz flyback frequency). No whine = HV section dead.</li>
 <li>If the flashlight test shows no image at all, the video driver board or CRT tube itself has failed.</li>
 </ol>
-<p><strong>Fix:</strong> CRT HV repair is possible (flyback replacement ~$200-600) but temporary — the tube has limited remaining life. <a href="/knowledge/cnc-monitor-troubleshooting-guide.html">LCD replacement is the permanent fix →</a></p>
+<p><strong>Fix:</strong> CRT HV repair is possible (flyback replacement; cost varies by shop) but temporary — the tube has limited remaining life. <a href="/knowledge/cnc-monitor-troubleshooting-guide.html">LCD replacement is the permanent fix →</a></p>
 
 <h3>2. Dim Display — Gradual Brightness Loss</h3>
-<p>CRTs lose approximately 40% of their brightness over their service life. After 10+ years, most CNC CRTs are below 35% of original brightness. This is caused by:</p>
+<p>CRT brightness decreases gradually over its service life. On older machines the display is often noticeably dimmer than when new. This is caused by:</p>
 <ul>
 <li><strong>Phosphor wear:</strong> The P39 phosphor coating on the tube face degrades with electron bombardment, losing luminous efficiency.</li>
 <li><strong>Electron gun emission decay:</strong> The cathode in the CRT gun loses emissivity over time, reducing beam current.</li>
@@ -95,7 +95,7 @@
 <li><strong>Horizontal line:</strong> Vertical deflection IC or yoke has failed. The beam sweeps horizontally but not vertically.</li>
 <li><strong>Vertical line:</strong> Horizontal deflection failure — rare, usually a connection issue.</li>
 </ul>
-<p><strong>Fix:</strong> The deflection IC can be replaced (~$50-150 repair), but the CRT may have other latent issues. LCD replacement is more cost-effective long-term.</p>
+<p><strong>Fix:</strong> The deflection IC can be replaced by a repair shop at a quoted price, but the CRT may have other latent issues. LCD replacement is more cost-effective long-term.</p>
 
 <h3>7. High-Voltage Arcing / Buzzing</h3>
 <p>Audible buzzing or crackling from the CRT area, sometimes with visible blue flashes inside the CRT housing. This is arcing from the flyback transformer or the anode cap.</p>
@@ -105,24 +105,24 @@
 <table class="tbl-full">
 <thead><tr class="bg-navy"><th class="cell-dark">Scenario</th><th class="cell-dark">Repair?</th><th class="cell-dark">LCD Upgrade?</th></tr></thead>
 <tbody>
-<tr><td>Black screen (HV failure)</td><td>Possible ($200-600), temporary</td><td class="text-green-700">Recommended</td></tr>
+<tr><td>Black screen (HV failure)</td><td>Possible; cost varies; temporary</td><td class="text-green-700">Recommended</td></tr>
 <tr class="bg-mist"><td>Dim display (>10 years old)</td><td style="color:#dc2626;">Not possible</td><td class="text-green-700">Recommended</td></tr>
-<tr><td>Flickering (bad caps)</td><td>Possible ($50-150), 6-18 month life</td><td class="text-green-700">Better value</td></tr>
+<tr><td>Flickering (bad caps)</td><td>Possible; repair life varies</td><td class="text-green-700">Better value</td></tr>
 <tr class="bg-mist"><td>Burn-in</td><td style="color:#dc2626;">Not possible</td><td class="text-green-700">Required</td></tr>
-<tr><td>Color failure</td><td>Possible ($100-300), depends on parts</td><td class="text-green-700">More reliable</td></tr>
+<tr><td>Color failure</td><td>Possible; cost depends on parts</td><td class="text-green-700">More reliable</td></tr>
 <tr class="bg-mist"><td>HV arcing</td><td style="color:#dc2626;">Safety hazard — replace</td><td class="text-green-700">Required</td></tr>
 </tbody>
 </table>
 
 <h2>CRT Life Expectancy by Age</h2>
 <table class="tbl-full">
-<thead><tr class="bg-navy"><th class="cell-dark">CRT Age</th><th class="cell-dark">Remaining Brightness</th><th class="cell-dark">Failure Probability</th><th class="cell-dark">Recommendation</th></tr></thead>
+<thead><tr class="bg-navy"><th class="cell-dark">CRT Age</th><th class="cell-dark">Typical Condition</th><th class="cell-dark">Risk</th><th class="cell-dark">Recommendation</th></tr></thead>
 <tbody>
-<tr><td>0-5 years</td><td>100-85%</td><td>Low</td><td>Continue use</td></tr>
-<tr class="bg-mist"><td>5-8 years</td><td>85-60%</td><td>Moderate</td><td>Monitor, plan upgrade</td></tr>
-<tr><td>8-12 years</td><td>60-35%</td><td>High</td><td>Consider LCD upgrade</td></tr>
-<tr class="bg-mist"><td>12-15 years</td><td>35-20%</td><td>Very high</td><td class="text-green-700">Replace with LCD</td></tr>
-<tr><td>15+ years</td><td>Below 20%</td><td>Critical</td><td style="font-weight:700;color:#dc2626;">Immediate replacement</td></tr>
+<tr><td>0-5 years</td><td>Still bright</td><td>Low</td><td>Continue use</td></tr>
+<tr class="bg-mist"><td>5-8 years</td><td>Dimming may start</td><td>Moderate</td><td>Monitor, plan upgrade</td></tr>
+<tr><td>8-12 years</td><td>Noticeably dimmer</td><td>High</td><td>Consider LCD upgrade</td></tr>
+<tr class="bg-mist"><td>12-15 years</td><td>Dim; faults more likely</td><td>Very high</td><td class="text-green-700">Replace with LCD</td></tr>
+<tr><td>15+ years</td><td>End of useful tube life</td><td>Critical</td><td style="font-weight:700;color:#dc2626;">Immediate replacement</td></tr>
 </tbody>
 </table>
 

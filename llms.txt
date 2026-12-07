@@ -42,7 +42,7 @@ Kongto LCD replacement modules. Every replacement uses the original CRT's
 connector and mounts in the original frame. Signal is converted internally —
 machine controls see an unchanged video signal.
 
-- FANUC A61L-0001-0093: 9" mono CRT → 8" TFT-LCD, 800x600, 350-450 cd/m², 50,000+ hrs,
+- FANUC A61L-0001-0093: 9" mono CRT → 8" TFT-LCD, 800x600, 350-450 cd/m², rated life per model datasheet,
   DC 24V, 20-pin Honda MR-20M (direct compatible). https://cncdisplay.com/products/fanuc-a61l-0001-0093-lcd-upgrade.html
 - FANUC A61L-0001-0116 (0i-D): 9" → 8" TFT-LCD, 800x600, 350-450 cd/m², DC 24V.
   https://cncdisplay.com/products/fanuc-a61l-0001-0116-lcd-upgrade.html
@@ -91,7 +91,7 @@ Full spec table for every model lives on its product page above (Spec / Original
   the quote form and we confirm compatibility the same day.
 - What about the high-voltage CRT risk? The replacement runs on low-voltage DC (24V) or
   AC 100-240V instead of the 10-15kV CRT anode supply — safer and longer-lived.
-- What is the LCD lifetime? 50,000+ hours vs roughly 15,000 hours for a worn CRT tube.
+- What is the LCD lifetime? Rated life is stated in the model datasheet; CRT tubes dim gradually with use.
   Brightness holds at 350-450 cd/m² versus ~200 cd/m² for an aging tube.
 - Do I keep the original brightness/contrast controls? Yes, the original front-panel
   controls continue to work with the replacement module.

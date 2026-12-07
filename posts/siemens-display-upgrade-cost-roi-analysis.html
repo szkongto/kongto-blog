@@ -38,7 +38,7 @@
 
 
 
-<title>Siemens CNC Display Upgrade Cost & ROI Analysis</title>
+<title>Siemens CNC Display Upgrade: Cost Factors</title>
 
 
 
@@ -46,7 +46,7 @@
 
 
 
-<meta name="description" content="How much does a Siemens SINUMERIK display upgrade cost? Detailed ROI analysis: LCD retrofit vs. new display, payback period, and hidden costs to avoid.">
+<meta name="description" content="What determines the cost of a Siemens SINUMERIK display upgrade? Compare an LCD retrofit with a new display, and the cost factors to check before you buy.">
 
 
 
@@ -126,7 +126,7 @@
 
 
 
-  "headline": "Siemens CNC Display Upgrade Cost & ROI Analysis",
+  "headline": "Siemens CNC Display Upgrade: Cost Factors",
 
 
 
@@ -134,7 +134,7 @@
 
 
 
-  "description": "Detailed cost breakdown and ROI analysis for Siemens SINUMERIK display LCD upgrade vs. new display replacement",
+  "description": "Cost factors for a Siemens SINUMERIK display LCD upgrade versus a new display replacement",
 
 
 
@@ -334,7 +334,7 @@
 
 
 
-    <meta property="og:title" content="Siemens CNC Display Upgrade Cost &amp; ROI Analysis">
+    <meta property="og:title" content="Siemens CNC Display Upgrade: Cost Factors">
 
 
 
@@ -342,7 +342,7 @@
 
 
 
-<meta property="og:description" content="How much does a Siemens SINUMERIK display upgrade cost? Detailed ROI analysis: LCD retrofit vs. new display, payback period, and hidden costs to avoid.">
+<meta property="og:description" content="What determines the cost of a Siemens SINUMERIK display upgrade? Compare an LCD retrofit with a new display, and the cost factors to check before you buy.">
 
 
 
@@ -438,9 +438,9 @@
 
 
 <main class="container">
-<h1 style="font-size:1.9rem;margin:1rem 0 0.5rem;color:#1a1a2e;">Siemens CNC Display Upgrade Cost &amp; ROI Analysis</h1>
+<h1 style="font-size:1.9rem;margin:1rem 0 0.5rem;color:#1a1a2e;">Siemens CNC Display Upgrade: Cost Factors</h1>
     <p class="cluster-cta mt-11"><a href="/quote.html" class="btn-orange">Buy Now &rarr;</a></p>
-    <h2>ROI Calculation: Upgrade vs. New (Real Numbers)</h2>
+    <h2>Cost Factors: Upgrade vs. New</h2>
 
 
 
@@ -456,407 +456,15 @@
 
 
 
-<p>Let's run a realistic scenario:</p>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<p>Two cost paths matter: keep repairing the CRT, or replace the display interface with an LCD module. Compare them with your own numbers:</p>
 <ul style="line-height:2;">
-
-
-
-
-
-
-
-<li>Your machine: Mazak with Siemens SINUMERIK (6FC3988-7FA20 display)</li>
-
-
-
-
-
-
-
-<li>Machine hour rate: $399/hour</li>
-
-
-
-
-
-
-
-<li>2-shift operation: 16 hours/day, 25 days/month</li>
-
-
-
-
-
-
-
-<li>Display failed: complete downtime (no display = can't operate)</li>
-
-
-
-
-
-
-
+<li>Price of the LCD module for your exact model</li>
+<li>Price and lead time of an OEM display or a CRT repair</li>
+<li>Your machine hour rate and shift pattern</li>
+<li>Expected downtime for each path on your machine</li>
 </ul>
+<p>We do not publish a generic payback estimate. The result depends on the figures above and on your machine's failure history.</p>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="roi-calc">
-
-
-
-
-
-
-
-<h3 class="mt-0">Interactive ROI Calculator</h3>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<label>Machine hour rate ($):</label>
-
-
-
-
-
-
-
-<input type="number" id="hourRate" value="200" onchange="calcROI()"><br><br>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<label>Shifts lost (per week waiting):</label>
-
-
-
-
-
-
-
-<input type="number" id="shiftsLost" value="2" onchange="calcROI()"><br><br>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<label>Upgrade kit cost ($):</label>
-
-
-
-
-
-
-
-<input type="number" id="upgradeCost" value="585" onchange="calcROI()"><br><br>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<label>New display cost ($):</label>
-
-
-
-
-
-
-
-<input type="number" id="newCost" value="1800" onchange="calcROI()"><br><br>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="result" id="roiResult">Fill in the numbers above to calculate ROI</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<script>
-
-
-
-
-
-
-
-function calcROI() {
-
-
-
-
-
-
-
-  var rate = parseFloat(document.getElementById('hourRate').value) || 200;
-
-
-
-
-
-
-
-  var shifts = parseFloat(document.getElementById('shiftsLost').value) || 2;
-
-
-
-
-
-
-
-  var upgrade = parseFloat(document.getElementById('upgradeCost').value) || 585;
-
-
-
-
-
-
-
-  var newdisp = parseFloat(document.getElementById('newCost').value) || 1800;
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-  // Assume 8-hr shift, 2 shifts lost per week waiting for new display
-
-
-
-
-
-
-
-  // Upgrade kit ships in 1 day, new display takes 2 weeks
-
-
-
-
-
-
-
-  var downtime_cost_new = rate * 8 * shifts * 2; // 2 weeks waiting
-
-
-
-
-
-
-
-  var downtime_cost_upgrade = rate * 8 * 1; // 1 day waiting
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-  var total_new = newdisp + downtime_cost_new;
-
-
-
-
-
-
-
-  var total_upgrade = upgrade + downtime_cost_upgrade;
-
-
-
-
-
-
-
-  var savings = total_new - total_upgrade;
-
-
-
-
-
-
-
-  var payback = "Immediate";
-
-
-
-
-
-
-
-  
-
-
-
-
-
-
-
-  document.getElementById('roiResult').innerHTML = 
-
-
-
-
-
-
-
-    '<strong>Total cost (New Display):</strong> $' + (newdisp).toFixed(0) + ' (parts) + $' + downtime_cost_new.toFixed(0) + ' (downtime) = <strong>$' + total_new.toFixed(0) + '</strong><br>' +
-
-
-
-
-
-
-
-    '<strong>Total cost (LCD Upgrade):</strong> $' + (upgrade).toFixed(0) + ' (parts) + $' + downtime_cost_upgrade.toFixed(0) + ' (downtime) = <strong>$' + total_upgrade.toFixed(0) + '</strong><br>' +
-
-
-
-
-
-
-
-    '<span style="color:#27ae60;font-size:1.2em;">You save: $' + savings.toFixed(0) + ' by choosing the upgrade kit</span>';
-
-
-
-
-
-
-
-}
-
-
-
-
-
-
-
-calcROI();
-
-
-
-
-
-
-
-</script>
-
-
-
-
-
-
-
-</div>
 
 
 
@@ -944,7 +552,7 @@ calcROI();
 
 
 
-<tr><td>Display is 3–5 years old, backlight failed</td><td>❌ No</td><td>Upgrade kit is cheaper and will outlast a new CCFL display</td></tr>
+<tr><td>Display is 3–5 years old, backlight failed</td><td>❌ No</td><td>Compare the kit price against a CCFL replacement quote</td></tr>
 
 
 
@@ -952,7 +560,7 @@ calcROI();
 
 
 
-<tr><td>Display is 10+ years old, any failure</td><td>❌ No</td><td>Other components (inverter, controller) will fail soon — full upgrade is smarter</td></tr>
+<tr><td>Display is 10+ years old, any failure</td><td>❌ No</td><td>Other aging components may also need attention</td></tr>
 
 
 
@@ -1040,7 +648,7 @@ calcROI();
 
 
 
-<li><strong>LED backlight array</strong> — 50,000+ hour rated life, instant-on, no warm-up</li>
+<li><strong>LED backlight array</strong> — rated life per the model datasheet, instant-on, no warm-up</li>
 
 
 
@@ -1064,7 +672,7 @@ calcROI();
 
 
 
-<li><strong>2-year warranty</strong> — we stand behind our kits (most cheap kits offer 3–6 months)</li>
+<li><strong>2-year warranty</strong> — we stand behind our kits (warranty terms from other sellers vary)</li>
 
 
 
@@ -1360,7 +968,7 @@ calcROI();
 
 
 
-<strong>Our rule of thumb:</strong> If your Siemens display is over 5 years old and the backlight has failed, <strong>always choose the LCD upgrade kit</strong>. The math works out better every time — lower upfront cost, zero warm-up time, brighter display, and 2–3× longer lifespan than a new CCFL display.
+<strong>Our rule of thumb:</strong> If your Siemens display is over 5 years old and the backlight has failed, <strong>consider the LCD upgrade kit</strong>. Compare the kit price against a CCFL replacement quote, and check the rated life in the datasheet.
 
 
 
@@ -1528,7 +1136,7 @@ calcROI();
 
 
 
-                <li><a href="/compatibility-matrix.html">95+ Model Compatibility Matrix</a> — Find your CRT model</li>
+                <li><a href="/compatibility-matrix.html">Model Compatibility Matrix</a> — Find your CRT model</li>
 
 
 
@@ -1544,7 +1152,7 @@ calcROI();
 
 
 
-                <li><a href="/quote.html">Get a Quote</a> — Reply within 24 hours</li>
+                <li><a href="/quote.html">Get a Quote</a></li>
 
 
 
