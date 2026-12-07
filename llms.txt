@@ -8,7 +8,7 @@
 
 ## Key Pages
 - [Product Catalog](https://cncdisplay.com/products/) — all CNC display replacement models
-- [Compatibility Matrix](https://cncdisplay.com/compatibility-matrix.html) — 95+ models cross-reference
+- [Compatibility Matrix](https://cncdisplay.com/compatibility-matrix.html) — 100+ models cross-reference
 - [Technical Articles & Guides](https://cncdisplay.com/posts/) — FANUC, Mitsubishi, Siemens, Mazak retrofit guides
 - [Guides by Display Size](https://cncdisplay.com/guides/by-size/8-inch.html) — 8-inch, 10.4-inch, 12.1-inch
 - [Guides by Control System](https://cncdisplay.com/guides/by-system/fanuc-0i.html) — FANUC, Mitsubishi, Siemens
@@ -104,7 +104,7 @@ Full spec table for every model lives on its product page above (Spec / Original
 
 ## Important Resources
 - Product catalog by brand: [https://cncdisplay.com/products/](https://cncdisplay.com/products/)
-- Compatibility matrix (95+ models): [https://cncdisplay.com/compatibility-matrix.html](https://cncdisplay.com/compatibility-matrix.html)
+- Compatibility matrix (100+ models): [https://cncdisplay.com/compatibility-matrix.html](https://cncdisplay.com/compatibility-matrix.html)
 - Technical articles & guides: [https://cncdisplay.com/posts/](https://cncdisplay.com/posts/)
 - Custom replacement case studies: [https://cncdisplay.com/posts/#custom-cases](https://cncdisplay.com/posts/#custom-cases)
 - Guides by size: [8-inch](https://cncdisplay.com/guides/by-size/8-inch.html) | [10.4-inch](https://cncdisplay.com/guides/by-size/10.4-inch.html) | [12.1-inch](https://cncdisplay.com/guides/by-size/12.1-inch.html)
