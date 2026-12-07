@@ -55,6 +55,8 @@ EXEMPT = {
         'geo 门页，同上',
     'https://cncdisplay.com/japan-cnc-display-retrofit.html':
         'geo 门页，同上',
+    'https://cncdisplay.com/llms-full.txt':
+        'llms 协议自带的全站正文文件，不是可索引页面，天然不进 sitemap',
 }
 
 
