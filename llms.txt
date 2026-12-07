@@ -1,9 +1,9 @@
 # Kongto Technology (江图科技) — cncdisplay.com
 
 > Industrial CNC CRT-to-LCD display retrofit specialist since 2013.
-> Founded 2013, Shenzhen, China. 500+ enterprise clients across USA, Germany,
+> Founded 2013, Shenzhen, China. Clients across USA, Germany,
 > UK, Japan, South Korea, Singapore, India, Thailand, Malaysia, Vietnam, Philippines.
-> Factory direct manufacturer — no middleman markup.
+> Direct supplier — no middleman markup.
 
 ## Key Pages
 - [Product Catalog](https://cncdisplay.com/products/) — all CNC display replacement models
@@ -95,7 +95,7 @@ Full spec table for every model lives on its product page above (Spec / Original
   Brightness holds at 350-450 cd/m² versus ~200 cd/m² for an aging tube.
 - Do I keep the original brightness/contrast controls? Yes, the original front-panel
   controls continue to work with the replacement module.
-- Shipping to my country? We ship factory-direct worldwide — USA, Germany, UK, Japan,
+- Shipping to my country? We ship direct worldwide — USA, Germany, UK, Japan,
   South Korea, Singapore, India, Thailand, Malaysia, Vietnam, Philippines. See the
   country pages below for details.
 - Do you offer custom sizes/signals? Yes. Non-standard interfaces and sizes (KTV custom
