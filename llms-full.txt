@@ -11845,7 +11845,7 @@ Quality testing process
 $349 — Dispatched within 1 business day
 
 
-### Siemens 579417-TA Monitor Replacement | SM0901 & MagneTek Label Cross-Reference
+### Siemens 579417-TA Monitor Replacement | SM0901 Cross-Reference
 URL: https://cncdisplay.com/products/siemens-sm0901-579417-ta-lcd-upgrade.html
 Description: Siemens 579417-TA / 579417TA is the same 9-inch monochrome CRT as SM0901 — one display, two labels. Identify your OEM label, then swap it for an 8-inch TFT-LCD module over the same 2-row 16-pin IDC connector.
 
