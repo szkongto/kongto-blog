@@ -3,7 +3,7 @@
 ## Kongto Technology (Jiangtu Technology)
 Industrial Video Display Solutions - CNC CRT-to-LCD Retrofit, Video Signal Converters, Custom Industrial Displays
 Site: https://cncdisplay.com
-Pages included: 355
+Pages included: 360
 
 This file contains the readable content of every page in the sitemap, so AI
 agents can read the site without crawling. Each entry lists the page title,
@@ -45153,7 +45153,7 @@ Contact us with your machine model and we'll confirm LCD compatibility.
 Request Compatibility Check →
 
 
-## Knowledge Base (中文) (2)
+## Knowledge Base (中文) (7)
 
 ### CRT与LCD数控显示器完整对比指南 | CRT替换LCD | 江图科技
 URL: https://cncdisplay.com/zh/knowledge/crt-vs-lcd-cnc-display-comparison.html
@@ -45254,3 +45254,227 @@ A61L-0001-0116 | 9英寸等离子(PDP) | 8英寸TFT-LCD | FANUC 0i-D |
 获取报价 →
 
 本文由江图科技撰写 —— 专注 FANUC CRT 转 LCD 替换。更多技术指南 →
+
+
+### 马扎克Mazak CRT转LCD改装指南 | Mazatrol显示器升级 | 江图科技
+URL: https://cncdisplay.com/zh/knowledge/mazak-crt-to-lcd-retrofit-guide.html
+Description: 马扎克Mazak CRT转LCD改装指南。覆盖CD1472、MDT1283B、DR5614、AIQA8DSP40型号，适用于Mazatrol T/M系列数控系统。
+
+#### 马扎克 Mazak CRT转LCD改装指南
+
+江图科技技术团队 | 更新于2026年7月 | 7分钟阅读
+
+采用 Mazatrol 系统的马扎克机床以耐用著称 —— 但它们的CRT显示器终究会失效。本指南覆盖 CD1472、MDT1283B、DR5614、AIQA8DSP40 等常见马扎克CRT型号的LCD替换方案。
+
+##### 兼容的马扎克CRT型号
+
+CRT型号 | CRT尺寸与类型 | Mazatrol系统 | LCD替换 |
+CD1472 | 14英寸彩色CRT | Mazatrol T/M系列 | 12.1英寸TFT-LCD |
+MDT1283B | 12英寸CRT | Mazatrol Fusion 640 | 10.4英寸TFT-LCD |
+DR5614 | 14英寸彩色CRT | Mazatrol T/M系列 | 12.1英寸TFT-LCD |
+AIQA8DSP40 | 14英寸彩色CRT | Mazatrol | 12.1英寸TFT-LCD |
+C5470NS | 14英寸彩色CRT | Mazatrol M-32 | 12.1英寸TFT-LCD |
+
+##### 马扎克专有注意事项
+
+马扎克 Mazatrol 系统使用3排15针接口（14英寸彩色机型使用10针，12英寸单色 MDT1283B 使用6针）。江图所有马扎克LCD替换模块均为直接替换设计 —— 接口相同、安装尺寸相同、视频信号时序相同。
+
+提示：部分马扎克机床的CRT集成在控制柜内，而非独立安装。江图LCD模块与原装CRT的外观尺寸和安装孔位一致。
+
+##### 安装步骤
+
+- 关闭机床电源并断开主电源
+- 拧下安装框架螺丝（通常4-6颗），拆下CRT
+- 断开3排15针视频线与24V直流电源线
+- 用原装螺孔安装LCD模块
+- 接好线缆并上电
+
+耗时：视现场情况。工具：十字螺丝刀。
+
+##### 常见问题
+
+问：我的马扎克 Mazatrol 系统能识别这个LCD吗？
+答：可以。LCD模块使用相同的视频信号格式，控制系统无需修改任何参数即可正常运行。
+
+问：我的马扎克CRT型号不在列表里怎么办？
+答：把机床型号与CRT件号发给我们，我们可确认兼容性。
+
+###### 需要马扎克 LCD 升级？
+
+发来机床型号，确认兼容性。
+
+获取报价 →
+
+
+### 大隈Okuma CRT转LCD替换指南 | OSP显示器升级 | 江图科技
+URL: https://cncdisplay.com/zh/knowledge/okuma-crt-to-lcd-replacement-guide.html
+Description: Okuma OSP CRT显示器替换LCD指南。覆盖OSP5000、OSP5020、OSP7000数控系统，深圳直供LCD替换模块。
+
+#### 大隈 Okuma CRT转LCD替换指南
+
+江图科技 | 更新于2026年7月 | 6分钟阅读
+
+配 OSP（Okuma Special Purpose）系统的 Okuma 数控机床使用高品质CRT显示器，但它们终会失效。本指南覆盖 Okuma OSP5000、OSP5020 与 OSP7000 系统的LCD替换方案。
+
+##### 兼容的Okuma型号
+
+CRT显示器型号 | OSP系统 | LCD替换 |
+12英寸CRT | OSP5000 | 10.4英寸TFT-LCD |
+12英寸CRT | OSP5020 | 10.4英寸TFT-LCD |
+14英寸CRT | OSP7000 | 12.1英寸TFT-LCD |
+
+##### 安装步骤
+
+- 关闭 Okuma 机床电源并锁定主电源
+- 拆下CRT面框，拧下安装支架
+- 断开视频信号线与24V直流电源
+- 安装LCD模块并接好原有线缆
+- 上电 —— 画面立即显示
+
+耗时：取决于现场情况。无需修改参数。
+
+##### Okuma 专有优势
+
+Okuma OSP 系统尤其适合升级LCD：更高的分辨率（800x600 对比 640x400）让 OSP 的详细状态画面明显更清晰易读。
+
+###### 需要 Okuma LCD 升级？
+
+联系我们，确认兼容性。
+
+获取报价 →
+
+
+### 哈斯Haas CRT显示器替换指南 | VF/SL系列LCD升级 | 江图科技
+URL: https://cncdisplay.com/zh/knowledge/haas-crt-monitor-replacement-guide.html
+Description: Haas CNC CRT显示器替换LCD指南。覆盖9针单色、12英寸与28HM-NM4显示器，适用于Haas VF与SL系列机床。
+
+#### 哈斯 Haas CRT显示器替换指南
+
+江图科技 | 更新于2026年7月 | 6分钟阅读
+
+美国大量加工车间仍在使用配原装CRT显示器的 Haas Automation 机床。随着CRT老化，替换成为必需。本指南覆盖 Haas VF 与 SL 系列机床的LCD升级方案。
+
+##### 兼容的Haas CRT型号
+
+CRT显示器 | CRT尺寸与类型 | Haas机型系列 | LCD替换 |
+9针单色CRT | 9英寸CRT | VF-1 至 VF-5、SL-10 至 SL-30 | 8英寸TFT-LCD |
+12英寸CRT | VF-6 至 VF-12、大机型 | 10.4英寸TFT-LCD |
+28HM-NM4 | 12英寸CRT | VF系列较新机型 | 10.4英寸TFT-LCD |
+
+##### Haas 专有说明
+
+Haas CRT 显示器使用9针接口（不是日本品牌常见的20针 Honda）。江图 Haas 替换模块已配好对应的9针线缆，可直接安装。
+
+Haas机床的CRT组件通常安装在悬臂式外壳内。拧下4颗螺丝，换掉显示模块，再装回即可。全程为直接替换。
+
+##### 安装步骤
+
+- 关闭 Haas 机床电源（主断路器）
+- 拆下CRT外壳盖板（4颗螺丝）
+- 断开9针线缆与电源接头
+- 用原装支架安装LCD模块
+- 接好线缆并上电
+
+###### 需要 Haas LCD 升级？
+
+联系我们，确认兼容性。
+
+获取报价 →
+
+
+### 西门子CRT转LCD升级指南 | SINUMERIK显示器替换 | 江图科技
+URL: https://cncdisplay.com/zh/knowledge/siemens-crt-to-lcd-upgrade-guide.html
+Description: 西门子SINUMERIK CRT转LCD升级指南。覆盖6FC3988-7FA20、6FC5103、6FC5203、SM0901、SM1200，适用于810T/820T/840C/840D。
+
+#### 西门子 CRT转LCD升级指南
+
+江图科技技术团队 | 更新于2026年7月 | 7分钟阅读
+
+西门子 SINUMERIK 系统驱动着全球大量机床。其CRT显示器（包括 810T、820T、840C、840D 系列型号）现已进入生命末期。本指南覆盖常见西门子 SINUMERIK CRT 显示器的LCD替换方案。
+
+##### 兼容的西门子CRT型号
+
+CRT型号 | CRT尺寸与类型 | SINUMERIK系统 | LCD替换 |
+6FC3988-7FA20 | 9英寸单色CRT | 810T/820T/840C | 8英寸TFT-LCD |
+SM0901 | 9英寸CRT | 810T/820T | 8英寸TFT-LCD |
+SM1200 | 12英寸CRT | 810T/820T | 10.4英寸TFT-LCD |
+
+##### 安装步骤
+
+- 关闭机床电源并断开主电源
+- 拆下CRT（4-6颗安装螺丝）
+- 断开信号线与电源线
+- 安装LCD模块并接好线缆
+- 上电 —— 无需修改参数
+
+耗时：取决于现场情况。工具：十字螺丝刀。
+
+##### 常见问题
+
+问：这个LCD能用在西门子 840D 系统上吗？
+答：可以。江图LCD模块兼容西门子 840D、810D、840C、820T 与 810T 系统。
+
+问：需要修改西门子 PLC 参数吗？
+答：不需要。LCD输出的视频信号与原装CRT相同，无需修改任何参数或软件。
+
+问：如何确认我的西门子显示器型号？
+答：型号印在CRT外壳的标签上。常见型号：6FC3988-7FA20、6FC5103、SM0901。
+
+###### 需要西门子 LCD 升级？
+
+发来机床型号，确认兼容性。
+
+获取报价 →
+
+
+### 三菱CNC显示器替换指南 | MDT962B/FCUA-CT100 | 江图科技
+URL: https://cncdisplay.com/zh/knowledge/mitsubishi-cnc-display-replacement-guide.html
+Description: 三菱CNC CRT显示器替换LCD指南。覆盖MDT962B、FCUA-CT100、BM09DF、MDT925PS型号，适用于M500/M520/M60/M64/M70/M700系统。
+
+#### 三菱 CNC显示器替换指南
+
+江图科技技术团队 | 更新于2026年7月 | 8分钟阅读
+
+三菱CNC数控系统在工业机床上广泛使用。其CRT显示器在多年运行后，常因电容老化与CRT荧光粉衰减而失效。本指南覆盖 M500、M520、M60、M64、M70、M700 系列的三菱CRT转LCD方案。
+
+##### 兼容的三菱CRT型号
+
+CRT型号 | CRT尺寸与类型 | 兼容数控系统 | LCD替换 |
+MDT962B | 9英寸CRT | M64/E60系列 | 8英寸TFT-LCD |
+MDT925PS | 9英寸CRT | M500系列 | 8英寸TFT-LCD |
+MDT947B | 9英寸CRT（相当于 FANUC A61L-0001-0092） | M500系列 | 8英寸TFT-LCD |
+FCUA-CT100 | 9英寸CRT | M500/M520系列 | 8英寸TFT-LCD |
+BM09DF | 9英寸CRT | E60系列 | 8英寸TFT-LCD |
+
+注：C3470 与 C5470 属于马扎克机床（并非三菱）。参见 马扎克CRT转LCD指南。
+
+##### 常见故障症状
+
+- MDT962B 黑屏 — 行输出变压器损坏，使用5年以上最常见
+
+- FCUA-CT100 画面昏暗 — CRT荧光粉老化，亮度无法恢复
+
+- BM09DF 画面闪烁 — 电源电路电容衰减
+
+- MDT925PS 间歇性显示 — 内部连接器松动或焊点开裂
+
+##### 安装
+
+安装耗时取决于现场情况，只需一把十字螺丝刀。关闭机床电源，拆下原CRT，把LCD模块接到原有线缆上，然后上电。无需修改参数。
+
+##### 常见问题
+
+问：我的三菱 M70 系统能用这个LCD吗？
+答：可以。江图LCD模块兼容三菱 M70 与 M700 系列，相同的20针接口，相同的视频信号。
+
+问：需要重新接线吗？
+答：不需要。LCD使用与原装CRT相同的线缆和接口，即插即用。
+
+问：三菱LCD升级的价格是多少？
+答：单台 $199 至 $480，按型号与配置报价，具体请询价。
+
+###### 需要三菱 LCD 升级？
+
+发来机床型号与CRT件号，确认兼容性。
+
+获取报价 →
