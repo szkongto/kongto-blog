@@ -36,6 +36,8 @@ GATES = [
     ("llms_index",          ["python", "scripts/check_llms.py"],                True),
     ("css_comments",        ["python", "scripts/check_css_comments.py"],        True),
     ("cta_links",           ["python", "scripts/check_cta_links.py"],           True),
+    ("claims_audit",        ["python", "scripts/check_claims.py"],              True),
+    ("feed_parity",         ["python", "scripts/check_feed_parity.py"],         True),
 ]
 
 

@@ -100,7 +100,7 @@ Full spec table for every model lives on its product page above (Spec / Original
   South Korea, Singapore, India, Thailand, Malaysia, Vietnam, Philippines. See the
   country pages below for details.
 - Do you offer custom sizes/signals? Yes. Non-standard interfaces and sizes (KTV custom
-  series) are available for OEM and batch orders.
+  series) are available for custom and batch orders.
 
 ## Important Resources
 - Product catalog by brand: [https://cncdisplay.com/products/](https://cncdisplay.com/products/)

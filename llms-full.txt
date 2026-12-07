@@ -5837,7 +5837,7 @@ A: 2年质保，技术支持。2年质保。
 
 查看哈斯LCD升级方案 →
 
-起 — 厂家2年质保 — 全球配送
+起 — 2年质保 — 全球配送
 
 ##### 全部 哈斯 HAAS 升级方案
 
@@ -6171,7 +6171,7 @@ A: 不需要。LCD模块使用原信号接口和DC 24V电源，安装尺寸与�
 
 查看大隈OSP LCD升级方案 →
 
-起 — 厂家2年质保 —
+起 — 2年质保 —
 
 ##### 全部 大隈 OKUMA 升级方案
 
@@ -20088,7 +20088,7 @@ Surface Acoustic Wave | SAW | 12.1" - 19" | High clarity, no coating, drift-free
 
 ##### 4. Accessories
 
-Complete your display upgrade with Kongto Technology's range of industrial accessories. From signal adapter cables and mounting brackets to anti-glare filters and power supplies, every accessory is designed to meet the demands of factory-floor installations. Custom original/ODM configurations are available for volume orders.
+Complete your display upgrade with Kongto Technology's range of industrial accessories. From signal adapter cables and mounting brackets to anti-glare filters and power supplies, every accessory is designed to meet the demands of factory-floor installations. Custom configurations are available for volume orders.
 
 - Signal adapter cables: HONDA 20-pin to VGA, BNC to VGA, custom pinout configurations
 
@@ -31285,7 +31285,7 @@ Expect 10 to 15 minutes of work. Because the module reuses the original AC suppl
 ##### Frequently Asked Questions
 
 Q: My machine is a FANUC but the display says TOSHIBA D15CM. Is that normal?
-A: Yes. Toshiba supplied CRT displays to CNC control manufacturers as an original-equipment supplier, so the display brand and the control brand frequently differ. Order against the display marking.
+A: Yes. Toshiba supplied CRT displays to CNC control manufacturers, so the display brand and the control brand frequently differ. Order against the display marking.
 
 Q: Is the D15CM the same as the D14CM-01A?
 A: No. The D14CM-01A and D9MM-11A correspond to FANUC A61L part numbers and use the 20-pin Honda MR-20M connector. The D15CM is a separate 14-inch colour unit — send a photo of the label and connector and we will match it.
@@ -33482,7 +33482,7 @@ PLC 控制柜 | 旧式工业监视器 | 10‑15 年 | 难以兼容现代上位�
 
 方案 | 初始投入 | 维护成本 | 安装周期 | 兼容性 | 备注 |
 
-直接更换为工控专用显示器 | 按项目报价 | 低（厂家保修） | 1–2 天（需重新布线） | 完全兼容 | 需要拆除旧 CRT、重新布线、可能影响已有机箱结构 |
+直接更换为工控专用显示器 | 按项目报价 | 低（供方保修） | 1–2 天（需重新布线） | 完全兼容 | 需要拆除旧 CRT、重新布线、可能影响已有机箱结构 |
 
 改造为 RGBHV 显示 | 按型号报价（转换器+配件） | 中等（转换器寿命 5 年） | 4–6 小时（现场即插即用） | 完全兼容 | 复用原有显示器外壳、减小改动幅度、降低停机时间 |
 
@@ -36679,7 +36679,7 @@ GBS-8219是江图科技（Kongto Technology）推出的一款工业级RGB转VGA�
 
 - 无风扇静音设计：被动散热，无机械风扇，避免粉尘积累和风扇故障，适合洁净车间使用。
 
-- 原厂技术支持：江图科技提供从选型到安装的全程技术支持，确保改造方案可行。
+- 技术支持：江图科技提供从选型到安装的全程技术支持，确保改造方案可行。
 
 ##### 产品实物图
 
@@ -42455,11 +42455,11 @@ SM1200 | 彩色 TFT | 12.1" | 已停产 | KTV121 → |
 
 ##### 深圳直供的优势
 
-- 库存：常备 200+ 件库存，无需等待
+- 发货：单台 1 个工作日内发出，批量交期下单时确认
 
 - 质保：2 年质保（经销商通常只有 1 年）
 
-- 定制：需要特殊的支架或线缆长度？我们是工厂，可以定制
+- 定制：需要特殊的支架或线缆长度？可以定制
 
 ##### 如何订购
 
@@ -42962,7 +42962,7 @@ D14CM-01A 与 D9MM-11A 之所以能给出 FANUC 对应件号，是因为这两�
 
 - LCD 比 CRT 寿命长多少？CRT 标称约 15,000 小时；LCD 模块标称 以型号规格书为准，且没有显像管、没有高压包、没有高压部分会老化。
 
-- 如果我的接口比较特殊，还能供货吗？可以。我们是工厂，线缆长度与接口形式可按原机定制。把铭牌与接口照片发来，4 个工作小时内确认。
+- 如果我的接口比较特殊，还能供货吗？可以。线缆长度与接口形式可按原机定制。把铭牌与接口照片发来，4 个工作小时内确认。
 
 ###### 相关资源
 
