@@ -38803,7 +38803,7 @@ Description: FANUC 0-M、0-Mate、0-T 系统 9 英寸单色 CRT 转 9 英寸 TFT
 
 ### FANUC A02B-0094-C022 CRT/MDI一体机改LCD - CRT转LCD完整升级指南 | 江图科技
 URL: https://cncdisplay.com/zh/posts/fanuc-a02b-0094-c022-lcd-upgrade-guide.html
-Description: FANUC A02B-0094-C022 CRT/MDI一体机改LCD方案。保留原MDI键盘功能，替换CRT显示部分为工业TFT液晶。即插即用，不改参数。2年质保。
+Description: FANUC A02B-0094-C022 CRT/MDI一体机改LCD完整指南：原屏常见故障、技术参数对比、安装步骤逐项说明，保留MDI键盘功能，2年质保。
 
 #### FANUC A02B-0094-C022 CRT/MDI一体机改LCD - CRT转LCD完整升级指南
 
@@ -38885,7 +38885,7 @@ A02B-0094-C022-LCD 原装CRT显示器为14-inch彩色CRT单元，采用Honda MR-
 
 ### FANUC A02B-0099-C094 单绿色CRT改LCD升级指南 - Series 0-P | 江图科技
 URL: https://cncdisplay.com/zh/posts/fanuc-a02b-0099-c094-lcd-upgrade-guide.html
-Description: FANUC Series 0-P A02B-0099-C094 单绿色CRT改LCD方案。用于FANUC 0系列/0-Mate经典数控。8英寸单绿色TFT液晶，即插即用，不改参数。2年质保。
+Description: FANUC Series 0-P A02B-0099-C094 单绿色CRT改LCD完整指南：适用0系列/0-Mate，含常见故障、参数对比与安装步骤，8英寸TFT液晶。
 
 #### FANUC Series 0-P A02B-0099-C094 单绿色CRT改LCD升级 - 完整指南
 
@@ -39122,7 +39122,7 @@ FANUC系列 | 适用型号 | 兼容性说明 |
 
 ### FANUC A61L-0001-0116 LCD升级显示屏 - 等离子(PDP)转LCD完整升级指南 | 江图科技
 URL: https://cncdisplay.com/zh/posts/fanuc-a61l-0001-0116-lcd-upgrade-guide.html
-Description: FANUC A61L-0001-0116 9英寸等离子(PDP)屏改LCD升级方案。兼容FANUC 0i/16i/18i/21i系列。即插即用，不改参数。2年质保，1 个工作日内发货。
+Description: FANUC A61L-0001-0116 等离子(PDP)屏改LCD完整指南：兼容0i/16i/18i/21i，含常见故障、参数对比、安装步骤，2年质保。
 
 #### FANUC A61L-0001-0116 LCD升级显示屏 - 等离子(PDP)转LCD完整升级指南
 
