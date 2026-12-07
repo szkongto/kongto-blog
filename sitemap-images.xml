@@ -3,10 +3,258 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://cncdisplay.com/products/bruce-systems-6.6inch-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/KTV800M_01.webp</image:loc>
+      <image:title>BRUCE SYSTEMS 6.6-inch LCD Module</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/delem-dm54-crt-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/KTV148_01.webp</image:loc>
+      <image:title>Delem DM-54 LCD Replacement Module</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fagor-8055-crt-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/custom-cases/fagor-8055/8055-8050-FAGOR-1.webp</image:loc>
+      <image:title>FAGOR 8050/8055 video converter (Color.50/55M CONV) with DC 5V power adapter</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a02b-0094-c022-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0094-c022-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0094-c022-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC A02B-0094-C022 14-inch Color CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0094-c022-lcd-upgrade_label_2.jpg</image:loc>
+      <image:title>FANUC A02B-0094-C022 14-inch Color CRT product label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0094-c022-lcd-upgrade_crt_3.jpg</image:loc>
+      <image:title>FANUC A02B-0094-C022 14-inch Color CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a02b-0099-c094-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0099-c094-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0099-c094-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC Series O-P A02B-0099-C094 PBR 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0099-c094-lcd-upgrade_label_3.jpg</image:loc>
+      <image:title>FANUC A02B-0099-C094 original CRT unit rear frame with blank screen</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0099-c094-lcd-upgrade_label_4.jpg</image:loc>
+      <image:title>FANUC A02B-0099-C094 original CRT screen showing the FANUC Series O-P control display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0099-c094-lcd-upgrade_crt_5.jpg</image:loc>
+      <image:title>FANUC Series O-P A02B-0099-C094 PBR 9-inch CRT original CRT monitor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0099-c094-lcd-upgrade_label_7.jpg</image:loc>
+      <image:title>FANUC A02B-0099-C094 CRT/MDI unit nameplate - TYPE A02B-0099-C094/PBR, NO. N0187, 2000 04, FANUC LTD, MADE IN JAPAN</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0099-c094-lcd-upgrade_connector_6.jpg</image:loc>
+      <image:title>FANUC Series O-P A02B-0099-C094 PBR 9-inch CRT to LCD replacement connector</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a02b-0200-c071-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0200-c071-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0200-c071-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC A02B-0200-C071 / TATUNG CD14JBS 14-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0200-c071-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>FANUC A02B-0200-C071 / TATUNG CD14JBS 14-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0200-c071-lcd-upgrade_label_3.jpg</image:loc>
+      <image:title>FANUC A02B-0200-C071 original CRT screen showing the FANUC Series 16-P control display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0200-c071-lcd-upgrade_crt_4.jpg</image:loc>
+      <image:title>FANUC A02B-0200-C071 / TATUNG CD14JBS 14-inch CRT original CRT monitor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0200-c071-lcd-upgrade_crt_rear_5.jpg</image:loc>
+      <image:title>FANUC A02B-0200-C071 / TATUNG CD14JBS 14-inch color CRT rear view - nameplate, interface connectors and high-voltage warning</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0200-c071-lcd-upgrade_label_7.jpg</image:loc>
+      <image:title>FANUC A02B-0200-C071 original CRT/MDI nameplate - 'ANALOG CRT/MDI', TYPE A02B-0200-C071/MBR, NO. N 00105, DATE 1996-04, FANUC LTD, MADE IN JAPAN</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a02b-0200-c071-lcd-upgrade_connectors_6.jpg</image:loc>
+      <image:title>FANUC A02B-0200-C071 original CRT connector close-up - D-sub video input and control connector on the rear panel</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a61l-0001-0072-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0072-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0072-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0072 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0072-lcd-upgrade_crt_2.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0072 9-inch original CRT monitor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0072-lcd-upgrade_label_0.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0072 nameplate - MODEL TR-9DK1, P/N A61L-0001-0072, Matsushita</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a61l-0001-0074-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0074-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0074-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0074 14-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0074-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0074 14-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0074-lcd-upgrade_effect_3.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0074 14-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0074-lcd-upgrade_label_4.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0074 nameplate version 1 - P/N A61L-0001-0074#A, MODEL No. TX-1450ABA, Matsushita, AC 200V 55W</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0074-lcd-upgrade_label_6.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0074 nameplate version 2 - P/N A61L-0001-0074, MODEL No. TX-1424AB-PZRT, Matsushita, AC 115/220V 65W</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0074-lcd-upgrade_crt_6.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0074 14-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a61l-0001-0076-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0076-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0076-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0076 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0076-lcd-upgrade_crt_2.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0076 9-inch CRT original CRT monitor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0076-lcd-upgrade_label_3.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0076 original CRT nameplate - MODEL No. TR-9DK1 B, A61L-0001-0076, Matsushita Electric Fujisawa TV Division</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a61l-0001-0086-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0086-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0086-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0086 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0086-lcd-upgrade_crt_2.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0086 9-inch original CRT monitor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0086-lcd-upgrade_label_0.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0086 nameplate version 1 - MODEL No. TR-9DKYC, P/N A61L-0001-0086, Matsushita</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0086-lcd-upgrade_label_1.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0086 nameplate version 2 - MODEL MDT-947, A61L-0001-0086, TOTOKU</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a61l-0001-0090-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0090-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0090-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0090 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0090-lcd-upgrade_label_2.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0090 9-inch CRT product label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0090-lcd-upgrade_crt_3.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0090 9-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a61l-0001-0092-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0092-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0092-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0092 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0092-lcd-upgrade_crt_2.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0092 9-inch original CRT monitor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0092-lcd-upgrade_label_0.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0092 nameplate - MODEL MDT947B-1A, A61L-0001-0092, TOTOKU</image:title>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://cncdisplay.com/products/fanuc-a61l-0001-0093-lcd-upgrade.html</loc>
     <image:image>
       <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0093-lcd-upgrade_lcd_front_0.jpg</image:loc>
-      <image:title>FANUC A61L-0001-0093 9-inch CRT to LCD replacement panel - front view</image:title>
+      <image:title>FANUC A61L-0001-0093 LCD upgrade installed</image:title>
     </image:image>
     <image:image>
       <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0093-lcd-upgrade_lcd_back_1.jpg</image:loc>
@@ -27,10 +275,522 @@
   </url>
 
   <url>
+    <loc>https://cncdisplay.com/products/fanuc-a61l-0001-0094-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0094-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0094-lcd-upgrade_effect_1.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0094 14-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0094-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0094 14-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0094-lcd-upgrade_label_3.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0094 nameplate version 1 - Hitachi C14C-1472D1F-A 511 with A61L-0001-0094#A, 200V</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0094-lcd-upgrade_label_4.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0094 nameplate version 2 - Matsushita TX-1450AB5, P/N A61L-0001-0094, AC 200V 55W</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0094-lcd-upgrade_crt_4.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0094 14-inch CRT original CRT monitor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0094-lcd-upgrade_crt_5.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0094 14-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a61l-0001-0095-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0095-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0095-lcd-upgrade_effect_1.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0095 9-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0095-lcd-upgrade_label_2.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0095 nameplate - TYPE D9CM-01A, A61L-0001-0095, OZUCHI</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0095-lcd-upgrade_crt_3.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0095 9-inch original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a61l-0001-0096-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0096-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0096-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0096 14-inch Color CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0096-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0096 14-inch Color CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0096-lcd-upgrade_label_3.jpg</image:loc>
+      <image:title>A61L-0001-0096 nameplate - Toshiba CRT DISPLAY MODULE TYPE D14CM-01A with the FANUC A61L-0001-0096 label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0096-lcd-upgrade_crt_4.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0096 14-inch Color CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a61l-0001-0097-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0097-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0097-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0097 14-inch Color CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0097-lcd-upgrade_crt_2.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0097 14-inch Color CRT original CRT monitor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0097-lcd-upgrade_label_4.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0097 original CRT nameplate - Toshiba TYPE D14CM-03A, INPUT 200-240V 50/60Hz 0.6A, SERIAL 50400179A, MANUFACTURED APRIL 1995, FANUC sticker A61L-0001-0097#A</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0097-lcd-upgrade_connector_3.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0097 14-inch Color CRT to LCD replacement connector</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-a61l-0001-0116-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0116-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0116-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0116 9-inch PDP to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0116-lcd-upgrade_crt_2.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0116 9-inch original plasma (PDP) display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0116-lcd-upgrade_rear_3.jpg</image:loc>
+      <image:title>FANUC A61L-0001-0116 original plasma display unit rear - board N168-5801-0 and FANUC LIMITED label DATE 1991-04</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-d9cm-01a-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-d9cm-01a-lcd-upgrade_lcd_front.jpg</image:loc>
+      <image:title>FANUC D9CM-01A CRT to LCD Upgrade — CNC Display Monitor Replacement</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/fanuc-tx-1424ab-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0074-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>FANUC TX-1424AB (A61L-0001-0074) 12.1-inch LCD upgrade module front view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0074-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>FANUC TX-1424AB (A61L-0001-0074) 14-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-a61l-0001-0074-lcd-upgrade_crt_5.jpg</image:loc>
+      <image:title>FANUC TX-1424AB nameplate variant - P/N A61L-0001-0074#A, MODEL No. TX-1450ABA, shares the same FANUC part number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-tx-1424ab-lcd-upgrade_crt_3.jpg</image:loc>
+      <image:title>FANUC TX-1424AB original 14-inch colour CRT monitor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc-tx-1424ab-lcd-upgrade_label_4.jpg</image:loc>
+      <image:title>FANUC TX-1424AB nameplate - MODEL No. TX-1424AB-PZRT, P/N A61L-0001-0074, Matsushita</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/haas-28hm-nm4-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/haas-28hm-nm4-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Haas LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/haas-28hm-nm4-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>HAAS 28HM-NM4 93-5220C 12-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/haas-9-pin-monochrome-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/haas-9-pin-monochrome-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Haas LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/haas-9-pin-monochrome-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>HAAS 9-pin Monochrome CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/haas-9-pin-monochrome-lcd-upgrade_crt_2.jpg</image:loc>
+      <image:title>HAAS 9-pin Monochrome CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/heidenhain-bc110-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/heidenhain-bc110-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Heidenhain LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/heidenhain-bc110-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>HEIDENHAIN BC110 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/heidenhain-bc110-lcd-upgrade_label_2.jpg</image:loc>
+      <image:title>HEIDENHAIN BC110 9-inch CRT product label</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/kme-17dm14af03-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/KTV800M_01.webp</image:loc>
+      <image:title>KME 17DM14AF03 LCD Replacement Module</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/matsushita-kf-m7099h-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/kf-m7099h-label.jpg</image:loc>
+      <image:title>KF-M7099H CRT label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/matsushita-kf-m7099h-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>KF-M7099H 9-inch CRT to LCD replacement panel - front view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/matsushita-kf-m7099h-lcd-upgrade_effect_1.jpg</image:loc>
+      <image:title>KF-M7099H 9-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/matsushita-kf-m7099h-lcd-upgrade_label_2.jpg</image:loc>
+      <image:title>KF-M7099H 9-inch CRT product label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/matsushita-kf-m7099h-lcd-upgrade_crt_3.jpg</image:loc>
+      <image:title>KF-M7099H 9-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mazak-14-inch-crt-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-14-inch-crt-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Mazak LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-14-inch-crt-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>Mazak 14-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-14-inch-crt-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>Mazak 14-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-14-inch-crt-lcd-upgrade_crt_3.jpg</image:loc>
+      <image:title>Mazak 14-inch original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mazak-aiqa8dsp40-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-aiqa8dsp40-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Mazak LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-aiqa8dsp40-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>MAZAK AIQA8DSP40 14-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-aiqa8dsp40-lcd-upgrade_crt_2.jpg</image:loc>
+      <image:title>MAZAK AIQA8DSP40 14-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mazak-c5470ns-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-c5470ns-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Mazak LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-c5470ns-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>MAZAK C5470NS 14-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-c5470ns-lcd-upgrade_label_2.jpg</image:loc>
+      <image:title>MAZAK C5470NS 14-inch CRT product label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-c5470ns-lcd-upgrade_crt_3.jpg</image:loc>
+      <image:title>MAZAK C5470NS 14-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mazak-cd1472-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-cd1472-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Mazak LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-cd1472-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>MAZAK CD1472-D1M 14-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-cd1472-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>MAZAK CD1472-D1M 14-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-cd1472-lcd-upgrade_crt_3.jpg</image:loc>
+      <image:title>MAZAK CD1472-D1M 14-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mazak-dr5614-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-dr5614-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Mazak LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-dr5614-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>MAZAK DR5614 14-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-dr5614-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>MAZAK DR5614 14-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-dr5614-lcd-upgrade_crt_3.jpg</image:loc>
+      <image:title>MAZAK DR5614 14-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mazak-mdt1283b-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-mdt1283b-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Mazak LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-mdt1283b-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>MAZAK MDT1283B-1A (MDT-1283-02) 12-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak-mdt1283b-lcd-upgrade_crt_2.jpg</image:loc>
+      <image:title>MAZAK MDT1283B-1A (MDT-1283-02) 12-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mitsubishi-bm09df-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-bm09df-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Mitsubishi LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-bm09df-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>Mitsubishi BM09DF 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-bm09df-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>Mitsubishi BM09DF 9-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-bm09df-lcd-upgrade_crt_3.jpg</image:loc>
+      <image:title>Mitsubishi BM09DF 9-inch CRT original CRT monitor</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-bm09df-lcd-upgrade_connector_4.jpg</image:loc>
+      <image:title>Mitsubishi BM09DF 9-inch CRT to LCD replacement connector</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mitsubishi-c3470-crt-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/Mazak_CD1472D1M_LCD_01.webp</image:loc>
+      <image:title>Mitsubishi LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/Mazak_CD1472D1M_LCD_02.webp</image:loc>
+      <image:title>Mazak C3470 14-inch Color CRT to LCD replacement panel</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/Mazak_CD1472D1M_CRT.webp</image:loc>
+      <image:title>Mazak C3470 14-inch Color CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mitsubishi-c5470-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-c5470-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Mitsubishi LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-c5470-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>Mazak C5470 14-inch Color CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-c5470-lcd-upgrade_label_2.jpg</image:loc>
+      <image:title>Mazak C5470 14-inch Color CRT product label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-c5470-lcd-upgrade_crt_3.jpg</image:loc>
+      <image:title>Mazak C5470 14-inch Color CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mitsubishi-eum-1491a-crt-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi/eum-1491a/EUM-1491A.webp</image:loc>
+      <image:title>Mitsubishi EUM-1491A color monitor rating label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi/eum-1491a/EUM1491A.webp</image:loc>
+      <image:title>Mitsubishi EUM-1491A rear panel with 9-pin D-Sub signal connectors</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi/eum-1491a/KTV148-1.webp</image:loc>
+      <image:title>KTV148 12.1-inch TFT LCD replacement module front view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi/eum-1491a/ktv148_9Pin.webp</image:loc>
+      <image:title>KTV148 9-pin D-Sub connector interface</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mitsubishi-fcua-ct100-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-fcua-ct100-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Mitsubishi LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-fcua-ct100-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>Mitsubishi FCUA-CT100 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-fcua-ct100-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>Mitsubishi FCUA-CT100 9-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-fcua-ct100-lcd-upgrade_label_3.jpg</image:loc>
+      <image:title>Mitsubishi FCUA-CT100 9-inch CRT product label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-fcua-ct100-lcd-upgrade_crt_4.jpg</image:loc>
+      <image:title>Mitsubishi FCUA-CT100 9-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mitsubishi-jum-1482-crt-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi/jum-1482/jum-1482a.webp</image:loc>
+      <image:title>Mitsubishi JUM-1482 harness with 9-pin D-sub and DIN connector</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi/jum-1482/KTV148-1.webp</image:loc>
+      <image:title>KTV148 12.1-inch TFT LCD replacement module front view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi/jum-1482/ktv148_9Pin.webp</image:loc>
+      <image:title>KTV148 9-pin D-Sub connector interface</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mitsubishi-mdt-1283b-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt-1283b-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Totoku MDT1283B LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt-1283b-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>Mazak MDT1283B 12-inch Mono CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt-1283b-lcd-upgrade_label_2.jpg</image:loc>
+      <image:title>Mazak MDT1283B 12-inch Mono CRT product label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt-1283b-lcd-upgrade_crt_3.jpg</image:loc>
+      <image:title>Mazak MDT1283B 12-inch Mono CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mitsubishi-mdt925ps-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt925ps-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Mitsubishi LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt925ps-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>MITSUBISHI MDT925PS 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt925ps-lcd-upgrade_label_2.jpg</image:loc>
+      <image:title>MITSUBISHI MDT925PS 9-inch CRT product label</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/mitsubishi-mdt947b-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt947b-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Mitsubishi LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt947b-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>MDT947B A61L-0001-0092 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-mdt947b-lcd-upgrade_crt_2.jpg</image:loc>
+      <image:title>MDT947B A61L-0001-0092 9-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://cncdisplay.com/products/mitsubishi-mdt962b-lcd-upgrade.html</loc>
     <image:image>
       <image:loc>https://cncdisplay.com/images/mitsubishi-mdt962b-lcd-upgrade_lcd_front_0.webp</image:loc>
-      <image:title>LCD front view — crisp 800x600 TFT display</image:title>
+      <image:title>Mitsubishi MDT962B LCD upgrade front view — 9-inch TFT display</image:title>
     </image:image>
     <image:image>
       <image:loc>https://cncdisplay.com/images/mitsubishi-mdt962b-lcd-upgrade_lcd_back_1.webp</image:loc>
@@ -51,10 +811,74 @@
   </url>
 
   <url>
+    <loc>https://cncdisplay.com/products/num-760-crt-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/KTV800M_01.webp</image:loc>
+      <image:title>NUM 760 LCD Replacement Module</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/okuma-osp5000-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/okuma-osp5000-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Okuma LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/okuma-osp5000-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>OKUMA OSP5000 12-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/okuma-osp5000-lcd-upgrade_label_2.jpg</image:loc>
+      <image:title>OKUMA OSP5000 12-inch CRT product label</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/okuma-osp5020-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/okuma-osp5020-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Okuma LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/okuma-osp5020-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>OKUMA OSP5020 12-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/okuma-osp5020-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>OKUMA OSP5020 12-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/okuma-osp7000-crt-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/okuma-osp7000-crt-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Okuma LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/okuma-osp7000-crt-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>OKUMA OSP7000-CRT 12-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/okuma-osp7000-crt-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>OKUMA OSP7000-CRT 12-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/panasonic-9inch-green-crt-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/KTV804_01.webp</image:loc>
+      <image:title>KTV804 8.4-inch LCD module replacing a Panasonic 9-inch green CRT</image:title>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://cncdisplay.com/products/siemens-6fc3988-7fa20-lcd-upgrade.html</loc>
     <image:image>
       <image:loc>https://cncdisplay.com/images/siemens-6fc3988-7fa20-lcd-upgrade_lcd_front_0.jpg</image:loc>
-      <image:title>SIEMENS 6FC3988-7FA20 9-inch CRT to LCD replacement panel - front view</image:title>
+      <image:title>Siemens LCD upgrade display</image:title>
     </image:image>
     <image:image>
       <image:loc>https://cncdisplay.com/images/siemens-6fc3988-7fa20-lcd-upgrade_lcd_back_1.jpg</image:loc>
@@ -79,10 +903,358 @@
   </url>
 
   <url>
+    <loc>https://cncdisplay.com/products/siemens-8.4-inch-crt-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-6fc3988-7fa20-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Siemens LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-6fc3988-7fa20-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>8.4-inch LCD panel replacing the Siemens 9-inch monochrome CRT - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-6fc3988-7fa20-lcd-upgrade_crt_0.jpg</image:loc>
+      <image:title>Original CRT</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-6fc3988-7fa20-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>Replacement effect</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/siemens-sm0901-579417-ta-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm0901-579417-ta_lcd.jpg</image:loc>
+      <image:title>Siemens LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm0901-579417-ta_install.jpg</image:loc>
+      <image:title>Siemens SM0901-579417-TA 9-inch CRT to LCD upgrade installed on CNC</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm0901-579417-ta_effect.jpg</image:loc>
+      <image:title>Siemens SM0901-579417-TA 9-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-6fc3988-7fa20-lcd-upgrade_label_3.jpg</image:loc>
+      <image:title>Siemens SM0901-579417-TA 9-inch CRT product label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm0901-579417-ta_crt.jpg</image:loc>
+      <image:title>Siemens SM0901-579417-TA 9-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/siemens-sm0901-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm0901-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Siemens LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm0901-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>SIEMENS SM0901 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm0901-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>SIEMENS SM0901 9-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm0901-lcd-upgrade_label_3.jpg</image:loc>
+      <image:title>SIEMENS SM0901 9-inch CRT product label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm0901-lcd-upgrade_crt_4.jpg</image:loc>
+      <image:title>SIEMENS SM0901 9-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/siemens-sm1200-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm1200-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Siemens LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm1200-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>SIEMENS SM1200 12-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm1200-lcd-upgrade_effect_2.jpg</image:loc>
+      <image:title>SIEMENS SM1200 12-inch CRT to LCD upgrade installation effect</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm1200-lcd-upgrade_label_3.jpg</image:loc>
+      <image:title>SIEMENS SM1200 12-inch CRT product label</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens-sm1200-lcd-upgrade_crt_4.jpg</image:loc>
+      <image:title>SIEMENS SM1200 12-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/toshiba-d14cm-01a-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/toshiba-d14cm-01a-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Toshiba LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/toshiba-d14cm-01a-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>TOSHIBA D14CM-01A 14-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/toshiba-d14cm-01a-lcd-upgrade_label_2.jpg</image:loc>
+      <image:title>TOSHIBA D14CM-01A 14-inch CRT product label</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/toshiba-d15cm-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/toshiba-d15cm-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Toshiba LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/toshiba-d15cm-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>TOSHIBA D15CM 14-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/toshiba-d15cm-lcd-upgrade_crt_2.jpg</image:loc>
+      <image:title>TOSHIBA D15CM 14-inch CRT original CRT monitor</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/products/toshiba-d9mm-11a-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/toshiba-d9mm-11a-lcd-upgrade_lcd_front_0.jpg</image:loc>
+      <image:title>Toshiba LCD upgrade display</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/toshiba-d9mm-11a-lcd-upgrade_lcd_back_1.jpg</image:loc>
+      <image:title>TOSHIBA D9MM-11A 9-inch CRT to LCD replacement panel - back view</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/toshiba-d9mm-11a-lcd-upgrade_label_2.jpg</image:loc>
+      <image:title>TOSHIBA D9MM-11A 9-inch CRT product label</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a02b-0094-c022-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc/a02b-0094-c022-lcd-upgrade/Fanuc - CRT A02B-0094-C022.webp</image:loc>
+      <image:title>FANUC A02B-0094-C022 CRT/MDI一体机改LCD</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a02b-0099-c094-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc/a02b-0099-c094-lcd-upgrade/a02b-0099-c094-pbm-green-1.png</image:loc>
+      <image:title>FANUC Series 0-P 单绿色CRT改LCD升级</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a61l-0001-0072-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/A6100010093_install_effect_2.webp</image:loc>
+      <image:title>FANUC A61L-0001-0072 LCD升级显示器</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a61l-0001-0074-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/A6100010074_lcd_new.webp</image:loc>
+      <image:title>FANUC A61L-0001-0074 LCD升级显示器</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a61l-0001-0076-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/A6100010093_install_effect_2.webp</image:loc>
+      <image:title>FANUC A61L-0001-0076 LCD升级显示器</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a61l-0001-0086-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/A6100010086_lcd_front.webp</image:loc>
+      <image:title>FANUC A61L-0001-0086 LCD升级显示器</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a61l-0001-0090-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/A6100010090_8.webp</image:loc>
+      <image:title>FANUC A61L-0001-0090 LCD升级显示器</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a61l-0001-0092-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/A6100010092_10.webp</image:loc>
+      <image:title>FANUC A61L-0001-0092 LCD升级显示器</image:title>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://cncdisplay.com/zh/products/fanuc-a61l-0001-0093-lcd-upgrade.html</loc>
     <image:image>
       <image:loc>https://cncdisplay.com/images/A6100010093_install_effect_2.webp</image:loc>
       <image:title>FANUC A61L-0001-0093 LCD升级模块安装效果图</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a61l-0001-0094-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/A6100010094_lcd_front.webp</image:loc>
+      <image:title>FANUC A61L-0001-0094 LCD升级显示器</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a61l-0001-0095-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/A6100010095_12.webp</image:loc>
+      <image:title>FANUC A61L-0001-0095 LCD升级显示器</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a61l-0001-0096-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/A6100010096_LCD_front.webp</image:loc>
+      <image:title>FANUC A61L-0001-0096 LCD升级显示器</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a61l-0001-0097-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/0097_lcd_front.webp</image:loc>
+      <image:title>FANUC A61L-0001-0097 LCD升级显示器</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/fanuc-a61l-0001-0116-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/fanuc/a61l-0001-0116-lcd-upgrade/a61l-0001-0116-lcd-front.webp</image:loc>
+      <image:title>FANUC A61L-0001-0116 LCD升级显示屏</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/matsushita-kf-m7099h-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/kf-m7099h-label.jpg</image:loc>
+      <image:title>KF-M7099H CRT 标签图</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/mazak-14-inch-crt-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak/mazak-mazak.webp</image:loc>
+      <image:title>Mazak 14英寸CRT转LCD升级显示屏</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/mazak-aiqa8dsp40-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak/mazak-mazak.webp</image:loc>
+      <image:title>Sharp AIQA8DSP40 CRT转LCD升级显示屏</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/mazak-c5470ns-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak/mazak-mazak.webp</image:loc>
+      <image:title>Mazak C-5470NS CRT转LCD升级显示屏</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/mazak-dr5614-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak/mazak-mazak.webp</image:loc>
+      <image:title>Mazak DR5614 CRT转LCD升级显示屏</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/mazak-mdt1283b-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mazak/mazak-mazatrol-m-32.webp</image:loc>
+      <image:title>Mazak MDT1283B-1A LCD升级显示屏</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/mitsubishi-bm09df-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-lcd-replacement.webp</image:loc>
+      <image:title>Mitsubishi BM09DF LCD升级显示器</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/mitsubishi-eum-1491a-crt-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi/eum-1491a/EUM-1491A.webp</image:loc>
+      <image:title>三菱EUM-1491A彩色显示器铭牌</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/mitsubishi-jum-1482-crt-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi/jum-1482/jum-1482a.webp</image:loc>
+      <image:title>三菱JUM-1482线束，9针D-Sub与DIN插头</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/mitsubishi-mdt962b-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/mitsubishi-lcd-replacement.webp</image:loc>
+      <image:title>Mitsubishi MDT962B LCD升级显示器</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/siemens-sm0901-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/siemens/siemens-579417ta.jpg</image:loc>
+      <image:title>Siemens SM0901 LCD升级显示器 SINUMERIK 810M</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/toshiba-d14cm-01a-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/A6100010096_crt.webp</image:loc>
+      <image:title>Toshiba D14CM-01A / A61L-0001-0096 14英寸彩色CRT用于FANUC数控系统</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://cncdisplay.com/zh/products/toshiba-d9mm-11a-lcd-upgrade.html</loc>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/A6100010093_crt.webp</image:loc>
+      <image:title>Toshiba D9MM-11A 9英寸单色CRT，用于FANUC 0/0i系列数控系统</image:title>
     </image:image>
   </url>
 
