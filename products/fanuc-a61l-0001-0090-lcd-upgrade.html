@@ -882,6 +882,74 @@ function updateQty() { document.getElementById('qtyDisplay').textContent = qty; 
 
 </script>
 
+<script>
+/* PayPal form guard: block checkout until destination + phone are valid */
+(function () {
+  function byId(id) { return document.getElementById(id); }
+  function digits() {
+    var p = byId('buyerPhone');
+    return p ? String(p.value || '').replace(/\D/g, '') : '';
+  }
+  function state() {
+    var c = byId('shippingCountry');
+    var hasCountry = !!(c && c.value);
+    var d = digits().length;
+    var hasPhone = d >= 7 && d <= 15;
+    return { hasCountry: hasCountry, hasPhone: hasPhone, ok: hasCountry && hasPhone };
+  }
+  function hint(s) {
+    if (!s.hasCountry && !s.hasPhone) return 'Choose a destination country and enter your phone number (7-15 digits) to enable checkout.';
+    if (!s.hasCountry) return 'Choose a destination country to enable checkout.';
+    return 'Enter your phone number with country code (7-15 digits) to enable checkout.';
+  }
+  function wire() {
+    var box = byId('paypal-button-container');
+    if (!box) return;
+    box.style.position = 'relative';
+    var guard = document.createElement('div');
+    guard.id = 'ppGuard';
+    guard.style.cssText = 'position:absolute;inset:0;z-index:2147483000;background:transparent;cursor:not-allowed;display:none;';
+    box.appendChild(guard);
+    function update() {
+      var s = state();
+      guard.style.display = s.ok ? 'none' : 'block';
+      var err = byId('ppFormError');
+      if (!err) return;
+      if (s.ok) {
+        err.textContent = '';
+        err.style.display = 'none';
+      } else {
+        err.textContent = hint(s);
+        err.style.color = '#8a6d3b';
+        err.style.display = 'block';
+      }
+    }
+    guard.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      var s = state();
+      var err = byId('ppFormError');
+      if (err) {
+        err.textContent = hint(s);
+        err.style.color = '#c00';
+        err.style.display = 'block';
+      }
+      var el = !s.hasCountry ? byId('shippingCountry') : byId('buyerPhone');
+      if (el && el.focus) el.focus();
+    });
+    document.addEventListener('change', function (e) {
+      var t = e.target;
+      if (t && (t.id === 'shippingCountry' || t.id === 'buyerPhone')) update();
+    });
+    document.addEventListener('input', function (e) {
+      if (e.target && e.target.id === 'buyerPhone') update();
+    });
+    update();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire);
+  else wire();
+})();
+</script>
 </body>
 
 </html>

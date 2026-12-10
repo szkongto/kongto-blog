@@ -477,6 +477,74 @@
 
 
 
+<script>
+/* 购买前校验：未选收货地或电话不合规时挡住 PayPal 按钮，避免弹窗一闪即退 */
+(function () {
+  function byId(id) { return document.getElementById(id); }
+  function digits() {
+    var p = byId('buyerPhone');
+    return p ? String(p.value || '').replace(/\D/g, '') : '';
+  }
+  function state() {
+    var c = byId('shippingCountry');
+    var hasCountry = !!(c && c.value);
+    var d = digits().length;
+    var hasPhone = d >= 7 && d <= 15;
+    return { hasCountry: hasCountry, hasPhone: hasPhone, ok: hasCountry && hasPhone };
+  }
+  function hint(s) {
+    if (!s.hasCountry && !s.hasPhone) return '请先选择收货国家/地区并填写电话（7-15 位数字）后再付款。';
+    if (!s.hasCountry) return '请先选择收货国家/地区后再付款。';
+    return '请填写带国家区号的电话（7-15 位数字）后再付款。';
+  }
+  function wire() {
+    var box = byId('paypal-button-container');
+    if (!box) return;
+    box.style.position = 'relative';
+    var guard = document.createElement('div');
+    guard.id = 'ppGuard';
+    guard.style.cssText = 'position:absolute;inset:0;z-index:2147483000;background:transparent;cursor:not-allowed;display:none;';
+    box.appendChild(guard);
+    function update() {
+      var s = state();
+      guard.style.display = s.ok ? 'none' : 'block';
+      var err = byId('ppFormError');
+      if (!err) return;
+      if (s.ok) {
+        err.textContent = '';
+        err.style.display = 'none';
+      } else {
+        err.textContent = hint(s);
+        err.style.color = '#8a6d3b';
+        err.style.display = 'block';
+      }
+    }
+    guard.addEventListener('click', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      var s = state();
+      var err = byId('ppFormError');
+      if (err) {
+        err.textContent = hint(s);
+        err.style.color = '#c00';
+        err.style.display = 'block';
+      }
+      var el = !s.hasCountry ? byId('shippingCountry') : byId('buyerPhone');
+      if (el && el.focus) el.focus();
+    });
+    document.addEventListener('change', function (e) {
+      var t = e.target;
+      if (t && (t.id === 'shippingCountry' || t.id === 'buyerPhone')) update();
+    });
+    document.addEventListener('input', function (e) {
+      if (e.target && e.target.id === 'buyerPhone') update();
+    });
+    update();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire);
+  else wire();
+})();
+</script>
 </body>
 
 </html>
