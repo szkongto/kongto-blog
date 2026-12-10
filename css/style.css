@@ -138,6 +138,7 @@ a.text-accent:hover { color:#ff9800; } /* 守卫：homepage 上用于 <a> */
 .qty-val { min-width:28px;text-align:center;font-weight:700;font-size:1.1rem; }
 .qty-input { padding:8px 12px;border:2px solid #e2e8f0;border-radius:6px;font-size:0.9rem; }
 .qty-row { max-width:400px;min-height:45px; }
+#paypal-button-container:has(iframe) > p.text-muted-sm-c { display:none; }
 .text-muted-sm-c { color:#888;font-size:0.85rem;text-align:center; }
 .hint-sm { font-size:0.8rem;color:#888;margin:0.5rem 0 0 0; }
 .img-fluid { width:100%;height:auto; }
