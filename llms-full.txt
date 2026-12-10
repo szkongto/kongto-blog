@@ -8041,6 +8041,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### About the FANUC A61L-0001-0097 Display
 
 The A61L-0001-0097 is a 14-inch colour CRT used on FANUC controls. The original module is the Toshiba D14CM-03A; the FANUC number appears on a sticker on the same chassis. The tube shows program, offset and position data at 640x400 or 640x480 over an RGB analog signal, and the original nameplate rates the supply at AC 200-240V.
@@ -9966,6 +9968,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### About the C3470 Display
 
 C3470 is a Mitsubishi number for a 14-inch colour CRT used on Mazak Mazatrol machines, and the same unit is sold as Mazak CD1472-D1M. The tube shows 640x480 and takes AC 100-120V or 220-240V by tap selection on the original nameplate. The cabinet side is the Mazak 3-row 15-pin connector with 10 pins in use. The replacement is a 12.1-inch TFT panel at 800x600 and 400 cd/m², rated AC 100-240V, weighing about 3.5 kg.
@@ -10415,6 +10419,8 @@ $175
 USD
 
 ✔️ 2-Year Warranty
+
+##### See the CRT-to-LCD replacement
 
 ##### About the KF-M7099H Display
 
@@ -12421,6 +12427,8 @@ $175
 USD
 
 ✔️ 2-Year Warranty
+
+##### See the CRT-to-LCD replacement
 
 ##### About the Toshiba D9MM-11A Display
 
