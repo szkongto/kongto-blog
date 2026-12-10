@@ -13373,24 +13373,6 @@ $175 USD
 
 获取报价安装指南
 
-Qty:
-
-1
-
-Ship to:
-
-— Select —
-
-Total Wt:
-
-Shipping:
-
-—
-
-Total:
-
-—
-
 ##### Tech Specs: CRT vs Kongto LCD
 
 Spec | Original CRT | Kongto LCD |
@@ -14509,24 +14491,6 @@ $350 USD
 
 获取报价安装指南
 
-Qty:
-
-1
-
-Ship to:
-
-— Select —
-
-Total Wt:
-
-Shipping:
-
-—
-
-Total:
-
-—
-
 ##### 技术参数对比：原CRT vs 江图LCD
 
 参数 | 原CRT显示器 | 江图LCD升级屏 |
@@ -14621,24 +14585,6 @@ $350 USD
 
 获取报价安装指南
 
-Qty:
-
-1
-
-Ship to:
-
-— Select —
-
-Total Wt:
-
-Shipping:
-
-—
-
-Total:
-
-—
-
 ##### 技术参数对比：原CRT vs 江图LCD
 
 参数 | 原CRT显示器 | 江图LCD升级屏 |
@@ -14724,24 +14670,6 @@ Mazak C-5470NS 14寸彩色CRT转12.1寸TFT-LCD即插即用升级方案。专为M
 $480 USD
 
 获取报价安装指南
-
-Qty:
-
-1
-
-Ship to:
-
-— Select —
-
-Total Wt:
-
-Shipping:
-
-—
-
-Total:
-
-—
 
 ##### 技术参数对比：原CRT vs 江图LCD
 
@@ -14881,24 +14809,6 @@ $350 USD
 
 获取报价安装指南
 
-Qty:
-
-1
-
-Ship to:
-
-— Select —
-
-Total Wt:
-
-Shipping:
-
-—
-
-Total:
-
-—
-
 ##### 技术参数对比：原CRT vs 江图LCD
 
 参数 | 原CRT显示器 | 江图LCD升级屏 |
@@ -14992,24 +14902,6 @@ Description: Totoku MDT1283B-1A / Mazak MDT-1283-02 12 英寸单色 CRT 转 10.4
 $350 USD
 
 获取报价安装指南
-
-Qty:
-
-1
-
-Ship to:
-
-— Select —
-
-Total Wt:
-
-Shipping:
-
-—
-
-Total:
-
-—
 
 ##### 技术参数对比：原CRT vs 江图LCD
 
