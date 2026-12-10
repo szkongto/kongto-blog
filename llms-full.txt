@@ -6918,6 +6918,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### About the A61L-0001-0074 Display
 
 A61L-0001-0074 is a 14-inch colour CRT built for FANUC controls. It shows 640x480, draws 55W at AC 200V on the common nameplate, and feeds the control through a 20-pin Honda MR-20M connector. The replacement is the KTV148 module: a 12.1-inch industrial TFT at 800x600 and 400 cd/m², rated AC 100-240V, drawing 7 to 10W and weighing about 3.5 kg.
@@ -7053,6 +7055,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### About the FANUC A61L-0001-0076 Display
 
 The A61L-0001-0076 is a 9-inch monochrome CRT made by Matsushita for FANUC. It carries the Matsushita model number TR-9DK1 B on the chassis label, and FANUC uses the A61L-0001-0076 number in parts lists. The tube shows program, offset and position data at 640x400 or 640x480 and is powered from the machine's DC 24V supply.
@@ -7160,6 +7164,8 @@ $280
 USD
 
 ✔️ 2-Year Warranty
+
+##### See the CRT-to-LCD replacement
 
 ##### About the A61L-0001-0086 Display
 
@@ -7409,6 +7415,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### About the FANUC A61L-0001-0092 Display
 
 The A61L-0001-0092 is a 9-inch monochrome CRT from the FANUC A61L series. TOTOKU built the tube, so the same unit carries two identities: the FANUC part number A61L-0001-0092 and the TOTOKU model MDT947B-1A. Both fields sit on one nameplate, next to a serial number and a manufacture date such as NOV-1988.
@@ -7540,6 +7548,8 @@ $175
 USD
 
 ✔️ 2-Year Warranty
+
+##### See the CRT-to-LCD replacement
 
 ##### About the A61L-0001-0093 Display
 
@@ -7702,6 +7712,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### Specifications
 
 Spec | Original CRT | Kongto LCD |
@@ -7786,6 +7798,8 @@ $199
 USD
 
 ✔️ 2-Year Warranty
+
+##### See the CRT-to-LCD replacement
 
 ##### About the FANUC A61L-0001-0095 Display
 
@@ -7902,6 +7916,8 @@ $350
 USD
 
 ✔️ 2-Year Warranty
+
+##### See the CRT-to-LCD replacement
 
 ##### About the FANUC A61L-0001-0096 Display
 
@@ -8656,6 +8672,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### About the HAAS 28HM-NM4 Display
 
 The 28HM-NM4 is the 12-inch monochrome CRT fitted to Haas VF and SL machines; Haas lists the same monitor under part number 93-5220C. It displays the program, offsets, alarms and axis position at 640x480. The tube is bright enough for a shop floor when new, but after roughly 15,000 hours the picture dims, the focus drifts and reading the screen at arm's length becomes difficult.
@@ -8779,6 +8797,8 @@ $380
 USD
 
 ✔️ 2-Year Warranty
+
+##### See the CRT-to-LCD replacement
 
 ##### About the HAAS 9-pin Monochrome Display
 
@@ -9519,6 +9539,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### About the CD1472-D1M Display
 
 CD1472-D1M is Mazak's part number for a 14-inch colour CRT built by Hitachi as the CD1472D1M-2. Both strings appear on the same unit, so either one confirms the match. The tube displays 640x480 from an AC 100-120V supply and connects through the Mazak 3-row 15-pin connector, using 10 of the 15 pins.
@@ -9731,6 +9753,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### About the MDT1283B Display
 
 MDT1283B is a 12-inch monochrome CRT fitted to Mazak Mazatrol machines. Four labels turn up on the same unit: Totoku MDT1283B-1A, Mazak MDT-1283-02, Mitsubishi 12A-VXC and BKO-NC6225. The tube runs at 640x480 from an AC 100V supply and connects through the Mazak 3-row 15-pin connector, using 6 of the 15 pins.
@@ -9829,6 +9853,8 @@ $199
 USD
 
 ✔️ 2-Year Warranty
+
+##### See the CRT-to-LCD replacement
 
 ##### About the Mitsubishi BM09DF Display
 
@@ -10174,6 +10200,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### About the Mitsubishi FCUA-CT100 Display
 
 The FCUA-CT100 is the display identifier on Mitsubishi M500 and M520 CNC systems, and the same unit appears on M3, M310, C64, M64, E60 and M50 machines. It sits between the control and the screen: the control sends the picture, the display unit turns it into a visible image.
@@ -10511,6 +10539,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### About the Mitsubishi MDT-1283B Display
 
 MDT-1283B is a 12-inch monochrome CRT that reaches the machine under several labels. The TOTOKU plate reads MDT1283B-1A; Mitsubishi prints 12A-VXC and BKO-NC6225; Mazak lists the same unit as MDT-1283-02. It shows 640x480 from an AC 100V supply and connects through the Mazak 3-row 15-pin connector, using 6 of the 15 pins. The replacement is a 10.4-inch TFT panel at 800x600, rated AC 100-240V, on the same 6 pins.
@@ -10733,6 +10763,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### About the MDT947B Display
 
 MDT947B is the TOTOKU model number for a 9-inch monochrome CRT that FANUC lists as A61L-0001-0092. The tube shows 640x400 or 640x480 and connects through a 20-pin Honda MR-20M harness. The replacement is an 8-inch TFT panel at 800x600 on the same connector, weighing about 1.5 kg.
@@ -10845,6 +10877,8 @@ $199
 USD
 
 ✔️ 2-Year Warranty
+
+##### See the CRT-to-LCD replacement
 
 ##### About the Mitsubishi MDT962B Display
 
@@ -11266,6 +11300,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### About the Okuma OSP5000 Display
 
 OSP5000 is a 12-inch monochrome CRT fitted to Okuma controls of the OSP5000 generation. It shows 640x480 from an AC 100-240V supply and uses the machine's existing display cable and mounting points. The replacement is a 10.4-inch TFT panel at 800x600, also rated AC 100-240V, weighing about 3.5 kg.
@@ -11374,6 +11410,8 @@ $350
 USD
 
 ✔️ 2-Year Warranty
+
+##### See the CRT-to-LCD replacement
 
 ##### About the OKUMA OSP5020 Display
 
@@ -11663,6 +11701,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### Specifications
 
 Spec | Original CRT | Kongto LCD |
@@ -11858,6 +11898,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### Specifications
 
 Spec | Original CRT | Kongto LCD |
@@ -11934,6 +11976,8 @@ $399
 USD
 
 ✔️ 2-Year Warranty
+
+##### See the CRT-to-LCD replacement
 
 ##### About the Siemens SM0901 Display
 
@@ -12128,6 +12172,8 @@ $480
 USD
 
 ✔️ 2-Year Warranty
+
+##### See the CRT-to-LCD replacement
 
 ##### About the TOSHIBA D14CM-01A Display
 
