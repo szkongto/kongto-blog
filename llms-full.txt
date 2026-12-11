@@ -275,7 +275,7 @@ Every LCD module passes multiple inspection stages before shipment, including pa
 We work with manufacturing partners to support custom display solutions for CNC machine builders, retrofit companies, and industrial distributors. Contact us to discuss custom connector pinouts, form factors, or volume pricing.
 
 
-### Kongto Technical Team | 12 Years Display Expert
+### Kongto Technical Team | Display Experts Since 2013
 URL: https://cncdisplay.com/author.html
 Description: Kongto Technology engineering team with industrial video display expertise since 2013. Technical support for CNC machine users worldwide.
 
@@ -7797,6 +7797,8 @@ $175 — Dispatched within 1 business day
 - FANUC A61L-0001-0093 LCD Retrofit Solution
 
 - FANUC D9MM-11A 9-inch CRT to LCD Replacement
+
+- FANUC A61L-0001-0093 CRT-to-LCD Retrofit: Bringing a Legacy CNC Display Back to Life
 
 - Download FANUC A61L-0001-0093 CRT to LCD PDF Guide
 
