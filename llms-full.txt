@@ -2005,8 +2005,14 @@ will confirm how it applies to your order.
 
 ##### 4. Who Pays Return Shipping
 
-The buyer pays the shipping cost of sending the item back, in all cases. We cover the cost of
-shipping the replacement or repaired unit back to the buyer.
+The buyer pays the shipping cost of sending the item back to us, in all cases. For a
+replacement or repair required by a confirmed defect on our side, we pay the cost of shipping the
+unit back to the buyer only for orders delivered within mainland China. For all international
+orders, including defect replacement or repair, the buyer pays the international courier cost in
+both directions, together with any import duty, tax or customs fee. If the replacement or repair
+is not required by a defect on our side (for example a wrong model ordered, misuse, damage after
+delivery, or an out-of-warranty repair requested by the buyer), the buyer pays the courier cost in
+both directions.
 
 ##### 5. Refunds
 
@@ -4174,7 +4180,10 @@ Description: 江图科技退换货政策：30 天质量问题换新，2 年保�
 
 ##### 4. 退货运费
 
-退货寄回的运费在任何情况下均由买家承担。更换或维修后的产品寄回运费由我们承担。
+退货寄回我方的运费在任何情况下均由买家承担。经确认属我方产品缺陷而需要更换或维修的，仅中国大陆境内
+订单由我方承担更换或维修后产品寄回买方的运费。所有国际订单（含我方缺陷导致的更换或维修），往返国际快递
+运费、进口关税及清关费用均由买家承担。非我方原因（例如型号选错、使用不当、收货后损坏，或应买方要求进行
+的保修范围外维修）需要更换或维修的，往返运费均由买家承担。
 
 ##### 5. 退款
 
@@ -4964,13 +4973,13 @@ Heidenhain TNC controls output CGA-compatible video signals (15.75 kHz horizonta
 ##### Heidenhain LCD Upgrade Products
 
 Heidenhain BC110 LCD
-$299 9" Mono CRT replacement — TNC 355/360
+$480 9" Mono CRT replacement — TNC 355/360
 
 Heidenhain BE211 LCD
 9" Mono CRT replacement — TNC 310/320
 
 Heidenhain BE411 LCD
-$299 - 9" Mono CRT replacement — TNC 410/415
+$480 - 9" Mono CRT replacement — TNC 410/415
 
 Heidenhain BE510 LCD
 12" Color CRT replacement — TNC 425/430
@@ -9090,7 +9099,7 @@ Heidenhain BC110 is a 9-inch monochrome CRT. Kongto kit model KTO-HDN-BC110 repl
 Heidenhain BC110 9-inch CRT to 8-inch TFT-LCD upgrade. Direct replacement for Heidenhain CNC systems. Plug-and-play.
 View Specs & Guide
 
-$299
+$480
 
 USD
 
@@ -9147,7 +9156,7 @@ Quality testing process
 
 ##### Ready to replace your CRT?
 
-$299 — Dispatched within 1 business day
+$480 — Dispatched within 1 business day
 
 ##### Heidenhain BC120 vs BC110 — What's the Difference?
 
