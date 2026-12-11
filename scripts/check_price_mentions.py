@@ -13,6 +13,9 @@
      - 只有一个金额且 ≠ 现价 → FAIL（精确命中，几乎不可能是别的东西）
      - 多个金额（区间、竞品对比、停机损失）→ 只 WARN，列出来人工看
   4. `_redirects` 的死源文件跳过：改了也不上线，报出来只是噪音。
+  5. 卡片规则：`<a href="/products/xxx.html">` 卡片里写的金额必须等于该产品页现价。
+     品牌页会把「同一模块覆盖的兼容型号」也做成卡片（BE411 链到 BC110 页），
+     这种卡片没有自己的产品页，型号映射抓不到，只能按链接目标校验。
 
 用法：python scripts/check_price_mentions.py
 退出码 0 = 无单值冲突（可能带 WARN），1 = 有单值冲突。
@@ -72,8 +75,47 @@ def dead_sources() -> set:
     return out
 
 
+def slug_prices() -> dict:
+    """产品页 slug → 现价。用于品牌页卡片这类「卡片链到产品页」的写法。"""
+    out = {}
+    for path in sorted(glob.glob("products/*.html")):
+        if path.endswith("index.html"):
+            continue
+        text = open(path, encoding="utf-8").read()
+        m = PRICE_RE.search(text)
+        if m:
+            out[os.path.basename(path)[:-5]] = int(m.group(1).replace(",", ""))
+    return out
+
+
+# <a href="/products/xxx.html"> ... 卡片内容 ... </a>
+CARD_RE = re.compile(r'<a[^>]+href="/products/([a-z0-9\-]+)\.html"[^>]*>(.*?)</a>', re.S | re.I)
+
+
+def check_cards(f: str, text: str, prices: dict) -> list:
+    """卡片链到产品页，卡片里写的价格必须等于该产品页现价。
+
+    品牌页常把「同一模块覆盖的兼容型号」也做成卡片（如 BE411 链到 BC110 页），
+    这类卡片没有自己的产品页，正文型号映射抓不到，只能按链接目标校验。
+    """
+    rows = []
+    for m in CARD_RE.finditer(text):
+        slug, body = m.group(1), m.group(2)
+        if slug not in prices:
+            continue
+        amounts = {int(a.replace(",", "")) for a in AMOUNT_RE.findall(body)}
+        if not amounts or amounts == {prices[slug]}:
+            continue
+        line = text.count("\n", 0, m.start()) + 1
+        plain = re.sub(r"<[^>]+>", " ", body)
+        plain = re.sub(r"\s+", " ", plain).strip()[:100]
+        rows.append((f, line, prices[slug], sorted(amounts), plain))
+    return rows
+
+
 def main() -> int:
     models = catalog()
+    prices = slug_prices()
     dead = dead_sources()
     skip_dirs = ("products" + os.sep, "zh" + os.sep, "_site" + os.sep, ".git" + os.sep)
     files = [f for f in glob.glob("**/*.html", recursive=True)
@@ -84,7 +126,9 @@ def main() -> int:
     for f in files:
         if f.replace(os.sep, "/") in dead:
             continue
-        for i, line in enumerate(open(f, encoding="utf-8", errors="replace").read().splitlines(), 1):
+        raw = open(f, encoding="utf-8", errors="replace").read()
+        card_lines = {r[1] for r in check_cards(f, raw, prices)}
+        for i, line in enumerate(raw.splitlines(), 1):
             price = None
             for pat, p in models.items():
                 if pat.search(line):
@@ -95,10 +139,15 @@ def main() -> int:
             amounts = {int(a.replace(",", "")) for a in AMOUNT_RE.findall(line)}
             if not amounts or amounts == {price}:
                 continue
+            # 同一行已被卡片规则按链接目标判过，避免重复报。
+            if i in card_lines:
+                continue
             text = re.sub(r"<[^>]+>", " ", line)
             text = re.sub(r"\s+", " ", text).strip()[:120]
             row = (f, i, price, sorted(amounts), text)
             (hard if len(amounts) == 1 else warn).append(row)
+        for row in check_cards(f, raw, prices):
+            (hard if row[2] not in row[3] else warn).append(row)
 
     for row in hard:
         print("FAIL %s:%d 现价 $%d 行内 $%s | %s" % row)
