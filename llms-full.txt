@@ -8360,6 +8360,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### About the FANUC TX-1424AB Display
 
 The TX-1424AB is a 14-inch colour CRT built by Matsushita for FANUC and supplied under FANUC part number A61L-0001-0074. It displays at 640x480 pixels and connects to the control through a 20-pin Honda connector. The unit was fitted to FANUC 0i, 16i and 18i series controls, so it turns up on machining centres, lathes and wire EDMs of that generation.
