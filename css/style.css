@@ -160,6 +160,8 @@ a.text-accent:hover { color:#ff9800; } /* 守卫：homepage 上用于 <a> */
 .hint-muted { margin-top:0.5rem;font-size:0.85rem;color:#666; }
 .mt-10 { margin:1rem 0; }
 .body-gray { font-size:1rem;color:#555;line-height:1.7; }
+.kit-fact { font-size:0.98rem;color:#1f2937;line-height:1.7;background:#f0f7ff;border-left:3px solid #2563eb;border-radius:6px;padding:0.9rem 1.1rem;margin:0.9rem 0; }
+.kit-fact strong { color:#111827; }
 .cta-sub { display:block;text-align:center;margin-top:0.8rem;font-size:0.85rem;padding:0.5rem; }
 .tag-blue { display:inline-block;padding:6px 14px;margin:4px;background:#2563eb;color:#fff;border-radius:6px;text-decoration:none;font-size:0.9rem; }
 .sub-gray { color:#555;font-size:0.95rem;margin:0.5rem 0 1.5rem; }
