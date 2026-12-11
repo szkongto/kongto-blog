@@ -45,7 +45,9 @@ INCLUDE_ROOT_FILES = [
 ]
 
 # 由 Cloudflare 边缘处理，不进产物
-IGNORE_PREFIXES = ("/cdn-cgi/",)
+# /cdn-cgi/ is injected by Cloudflare. /api/ is served by the cncdisplay-orders
+# Worker, not by Pages, so it has no file in the artifact.
+IGNORE_PREFIXES = ("/cdn-cgi/", "/api/")
 
 REF_RE = re.compile(r"""["\x27](/(?!/)[A-Za-z0-9_\-./%]{1,200})["\x27]""")
 
