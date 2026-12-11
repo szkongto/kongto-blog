@@ -6547,6 +6547,8 @@ USD
 
 ✔️ 2-Year Warranty
 
+##### See the CRT-to-LCD replacement
+
 ##### What the A02B Number Refers To
 
 FANUC uses two kinds of number on these machines. The plate on the CRT/MDI assembly carries a unit number in the A02B-####-C### form, while the label on the display module inside it carries an A61L-0001-#### part number. The sample photographed in the gallery above reads CRT/MDI UNIT, TYPE A02B-0094-C022, NO. N1192, 1991 05, FANUC LTD MADE IN JAPAN.
@@ -6714,6 +6716,8 @@ $480
 USD
 
 ✔️ 2-Year Warranty
+
+##### See the CRT-to-LCD replacement
 
 ##### Specifications
 
