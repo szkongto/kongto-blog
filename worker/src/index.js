@@ -39,8 +39,22 @@
  */
 
 import { adminPage } from './admin.js';
+import CATALOG from './catalog.js';
 
 const PAYPAL_API = 'https://api-m.paypal.com';
+const SITE = 'https://cncdisplay.com';
+
+// Same zone rates as the PayPal widget on the product pages. Keep the two in
+// sync: the static no-JavaScript form quotes the same shipping as the page.
+const SHIP_RATES = {
+  CN: ['China', 0], US: ['United States', 22], DE: ['Germany', 22],
+  GB: ['United Kingdom', 22], FR: ['France', 22], IT: ['Italy', 22],
+  ES: ['Spain', 22], NL: ['Netherlands', 20], BE: ['Belgium', 20],
+  CH: ['Switzerland', 25], SG: ['Singapore', 15], JP: ['Japan', 15],
+  KR: ['S.Korea', 15], AU: ['Australia', 25], CA: ['Canada', 22],
+  BR: ['Brazil', 35], IN: ['India', 20], ZA: ['South Africa', 28],
+  OT: ['Other', 30],
+};
 const SESSION_COOKIE = 'cncd_admin';
 const SESSION_TTL = 7 * 24 * 3600; // seconds
 const STAGES = ['new', 'paid', 'packed', 'shipped', 'delivered', 'cancelled'];
@@ -453,6 +467,148 @@ async function handleWebhook(request, env) {
   const mail = await notify(record, env);
   console.log('order stored', record.captureId, 'mail', mail);
   return json({ ok: true, captureId: record.captureId, mail });
+}
+
+/* ------------------------------------------------- static checkout form */
+
+// Plain HTML form target. The product page has a <form method="post"> so a
+// buyer without JavaScript still has a working "Buy Now" path, and Google's
+// checkout check can see a real button in the HTML source.
+async function handleStaticCheckout(request, env) {
+  let form;
+  try {
+    form = await request.formData();
+  } catch (e) {
+    return checkoutError('Could not read the order form.', 400);
+  }
+
+  const sku = String(form.get('sku') || '').trim();
+  const product = CATALOG[sku];
+  if (!product) return checkoutError('Unknown product.', 400);
+
+  const qty = Number.parseInt(String(form.get('qty') || '1'), 10);
+  if (!Number.isInteger(qty) || qty < 1 || qty > 20) {
+    return checkoutError('Quantity must be between 1 and 20.', 400);
+  }
+
+  const dest = String(form.get('dest') || '').trim().toUpperCase();
+  if (!SHIP_RATES[dest]) return checkoutError('Please select a shipping country.', 400);
+
+  const phone = String(form.get('phone') || '').replace(/[^0-9+]/g, '').slice(0, 20);
+  const digits = phone.replace(/\D/g, '');
+  if (digits.length < 7 || digits.length > 15) {
+    return checkoutError('Please enter a phone number with country code (7-15 digits).', 400);
+  }
+
+  const src = String(form.get('src') || '').replace(/[^a-z]/gi, '').toLowerCase().slice(0, 12);
+  const unit = product.price;
+  const itemTotal = Math.round(unit * qty * 100) / 100;
+  const weight = product.weight * qty;
+  const shipping = Math.round(SHIP_RATES[dest][1] * Math.max(weight, 0.5) * 100) / 100;
+  const total = Math.round((itemTotal + shipping) * 100) / 100;
+
+  let token;
+  try {
+    token = await paypalToken(env);
+  } catch (e) {
+    console.error('checkout oauth', e.message);
+    return checkoutError('Payment service is temporarily unavailable. Please try again.', 503);
+  }
+
+  const orderRes = await fetch(`${PAYPAL_API}/v2/checkout/orders`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      intent: 'CAPTURE',
+      purchase_units: [{
+        description: `${product.title} | qty ${qty} | Express ${SHIP_RATES[dest][0]}`.slice(0, 127),
+        custom_id: `${sku}|qty=${qty}|dest=${dest}|tel=${phone}|src=${src}`.slice(0, 127),
+        invoice_id: 'CNCD-' + Date.now(),
+        items: [{
+          name: product.title.slice(0, 127),
+          quantity: String(qty),
+          unit_amount: { currency_code: 'USD', value: unit.toFixed(2) },
+        }],
+        amount: {
+          currency_code: 'USD',
+          value: total.toFixed(2),
+          breakdown: {
+            item_total: { currency_code: 'USD', value: itemTotal.toFixed(2) },
+            shipping: { currency_code: 'USD', value: shipping.toFixed(2) },
+          },
+        },
+      }],
+      application_context: {
+        brand_name: 'Kongto Technology',
+        shipping_preference: 'GET_FROM_FILE',
+        user_action: 'PAY_NOW',
+        return_url: `${SITE}/api/checkout/return`,
+        cancel_url: `${SITE}/products/${sku}.html?buy=cancelled`,
+      },
+    }),
+  });
+  const order = await orderRes.json().catch(() => ({}));
+  const approve = (order.links || []).find((l) => l.rel === 'approve');
+  if (!orderRes.ok || !approve) {
+    console.error('checkout create', orderRes.status, JSON.stringify(order).slice(0, 300));
+    return checkoutError('Payment service could not start the order. Please try again.', 502);
+  }
+  return Response.redirect(approve.href, 303);
+}
+
+// PayPal sends the buyer back here after approval. Capture immediately so the
+// order is paid even if the webhook is delayed, then show the confirmation page.
+async function handleStaticReturn(request, url, env) {
+  const orderId = url.searchParams.get('token');
+  if (!orderId) return Response.redirect(`${SITE}/`, 303);
+
+  let token;
+  try {
+    token = await paypalToken(env);
+  } catch (e) {
+    console.error('return oauth', e.message);
+    return Response.redirect(`${SITE}/quote.html?order=${encodeURIComponent(orderId)}&status=pending`, 303);
+  }
+
+  const capRes = await fetch(`${PAYPAL_API}/v2/checkout/orders/${encodeURIComponent(orderId)}/capture`, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+    body: '{}',
+  });
+  const captured = await capRes.json().catch(() => ({}));
+  if (!capRes.ok) {
+    console.error('return capture', capRes.status, JSON.stringify(captured).slice(0, 300));
+    return Response.redirect(`${SITE}/quote.html?order=${encodeURIComponent(orderId)}&status=pending`, 303);
+  }
+
+  const unit = (captured.purchase_units || [])[0] || {};
+  const capture = (unit.payments && unit.payments.captures && unit.payments.captures[0]) || {};
+  if (capture.id) {
+    const order = await fetchOrder(orderId, env).catch(() => null);
+    const record = buildRecord({ resource: capture }, order);
+    record.source = 'checkout-return';
+    const existing = await env.ORDERS.get(`order:${record.captureId}`);
+    if (!existing) {
+      await saveRecord(env, record);
+      await notify(record, env).catch(() => 'failed');
+    }
+  }
+  return Response.redirect(`${SITE}/order-confirmed.html?order=${encodeURIComponent(orderId)}`, 303);
+}
+
+function checkoutError(message, status) {
+  const body = `<!doctype html><html lang="en"><head><meta charset="utf-8">`
+    + `<meta name="viewport" content="width=device-width,initial-scale=1">`
+    + `<title>Checkout error | Kongto</title></head>`
+    + `<body style="font-family:system-ui,sans-serif;max-width:36rem;margin:4rem auto;padding:0 1rem">`
+    + `<h1 style="font-size:1.4rem">We could not start your order</h1>`
+    + `<p>${escapeHtml(message)}</p>`
+    + `<p><a href="${SITE}/products/">Back to products</a> · <a href="${SITE}/quote.html">Request a quote</a></p>`
+    + `</body></html>`;
+  return new Response(body, {
+    status,
+    headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' },
+  });
 }
 
 async function handleLogin(request, env) {
@@ -1253,6 +1409,14 @@ export default {
     // Public contact form. No auth: this is what the website posts to.
     if (path === '/api/inquiry' && request.method === 'POST') {
       return handleInquiry(request, env);
+    }
+
+    // Server-rendered purchase path. Plain HTML form posts here, no JS needed.
+    if (path === '/api/checkout' && request.method === 'POST') {
+      return handleStaticCheckout(request, env);
+    }
+    if (path === '/api/checkout/return' && request.method === 'GET') {
+      return handleStaticReturn(request, url, env);
     }
 
     const authed = await isAdmin(request, url, env).catch(() => false);

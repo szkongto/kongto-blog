@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmed | Kongto Technology</title>
+    <meta name="description" content="Your Kongto Technology order is confirmed. Check the confirmation email for tracking. Express courier delivery from Shenzhen, 1 business day handling, 2-year warranty.">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://cncdisplay.com/order-confirmed.html">
+    <link rel="stylesheet" href="/css/style.css?v=6">
+    <style>
+        .confirm-box{max-width:760px;margin:40px auto;padding:0 20px}
+        .confirm-box h1{font-size:1.9rem;margin-bottom:8px}
+        .confirm-card{border:1px solid #e2e8f0;border-radius:10px;padding:20px;margin:24px 0;background:#fff}
+        .confirm-row{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid #f1f5f9}
+        .confirm-row:last-child{border-bottom:0}
+        .confirm-label{min-width:150px;color:#64748b}
+        .confirm-actions a{display:inline-block;margin:6px 14px 6px 0}
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/" class="logo">Kongto Technology</a>
+            <div class="nav-links">
+                <a href="/">Home</a><a href="/compatibility-matrix.html">Compatibility</a>
+                <a href="/products/">Products</a>
+                <a href="/posts/">Articles</a>
+                <a href="/case-studies.html">Cases</a>
+                <a href="/docs/">Downloads</a>
+                <a href="/about.html">About</a>
+                <a href="/quote.html" class="text-accent">Get Quote</a>
+            </div>
+            <a href="/search.html" class="nav-search">&#128269; Search</a>
+        </nav>
+    </header>
+
+    <main class="confirm-box">
+        <h1>Thank you, your order is confirmed</h1>
+        <p>PayPal has approved the payment and we have received your order. A confirmation email with the order details goes to the PayPal email address on the order.</p>
+
+        <div class="confirm-card">
+            <div class="confirm-row"><span class="confirm-label">Order number</span><span id="orderNumber">&mdash;</span></div>
+            <div class="confirm-row"><span class="confirm-label">Payment</span><span>Paid via PayPal</span></div>
+            <div class="confirm-row"><span class="confirm-label">Handling</span><span>Dispatched within 1 business day</span></div>
+            <div class="confirm-row"><span class="confirm-label">Delivery estimate</span><span>4-10 business days after dispatch to the US, Canada, UK, EU, Japan, Korea and Singapore; 8-20 business days to other countries</span></div>
+            <div class="confirm-row"><span class="confirm-label">Warranty</span><span>2-Year Warranty</span></div>
+        </div>
+
+        <h2>What happens next</h2>
+        <ol>
+            <li>We prepare and test the unit, then hand the parcel to the express courier.</li>
+            <li>We email the tracking number as soon as the parcel is dispatched.</li>
+            <li>Customs duty or tax charged by the destination country is paid by the recipient.</li>
+        </ol>
+
+        <p class="confirm-actions">
+            <a href="/shipping.html">Shipping policy</a>
+            <a href="/returns.html">Returns policy</a>
+            <a href="/terms.html">Terms</a>
+            <a href="/contact.html">Contact us</a>
+            <a href="/quote.html">Request a quote</a>
+        </p>
+
+        <p>Question about this order? Email <a href="mailto:info@cncdisplay.com">info@cncdisplay.com</a> or call +86-13686889647, Monday-Friday 09:00-18:00 (GMT+8). Quote the order number above.</p>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="footer-logo">Kongto Technology 江图科技</span>
+                <p>Industrial Video Display Solutions &mdash; CNC CRT-to-LCD Retrofit, Video Signal Converters, Custom Industrial Displays</p>
+            </div>
+            <div class="footer-links">
+                <a href="/posts/">&#128196; Articles</a>
+                <a href="/brands/FANUC.html">FANUC</a>
+                <a href="/brands/Mitsubishi.html">Mitsubishi</a>
+                <a href="/brands/Siemens.html">Siemens</a>
+                <a href="/docs/">Downloads</a>
+                <a href="/about.html">About Us</a>
+            </div>
+            <p class="footer-copy">&copy; 2013-2026 Kongto Technology | Tengchang Garden 3-602, Henggang Street, Longgang District, Shenzhen 518115, China | +86-13686889647 | info@cncdisplay.com</p>
+        </div>
+        <div class="footer-links">
+            <a href="/glossary.html">Glossary</a>
+            <a href="/crt-dead-symptoms.html">CRT Symptoms</a>
+            <a href="/comparison-tool.html">Compare</a>
+            <a href="/compatibility-matrix.html">Compatibility</a>
+            <a href="/shipping.html">Shipping</a>
+            <a href="/returns.html">Returns</a>
+            <a href="/privacy.html">Privacy</a>
+            <a href="/terms.html">Terms</a>
+            <a href="/sitemap.xml">Sitemap</a>
+        </div>
+    </footer>
+
+    <script>
+    (function () {
+        var id = new URLSearchParams(window.location.search).get('order');
+        if (id) document.getElementById('orderNumber').textContent = id;
+    })();
+    </script>
+</body>
+</html>

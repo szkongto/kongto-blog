@@ -225,9 +225,28 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;l
 
             <div><label class="th-bold">Ship to:</label>
 
-              <select id="shippingCountry" class="qty-input">
+              <select name="dest" form="staticBuyForm" id="shippingCountry" class="qty-input">
 
-                <option value="">— Select — </option>
+                <option value="">&mdash; Select &mdash;</option>
+                <option value="CN">China</option>
+                <option value="US">United States</option>
+                <option value="DE">Germany</option>
+                <option value="GB">United Kingdom</option>
+                <option value="FR">France</option>
+                <option value="IT">Italy</option>
+                <option value="ES">Spain</option>
+                <option value="NL">Netherlands</option>
+                <option value="BE">Belgium</option>
+                <option value="CH">Switzerland</option>
+                <option value="SG">Singapore</option>
+                <option value="JP">Japan</option>
+                <option value="KR">S.Korea</option>
+                <option value="AU">Australia</option>
+                <option value="CA">Canada</option>
+                <option value="BR">Brazil</option>
+                <option value="IN">India</option>
+                <option value="ZA">South Africa</option>
+                <option value="OT">Other</option>
 
               </select></div>
 
@@ -246,10 +265,10 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;l
           </div>
 
             <div><label class="th-bold">Phone <span style="color:#c00">*</span>:</label>
-              <input id="buyerPhone" class="qty-input" type="tel" inputmode="tel" autocomplete="tel" required aria-required="true" maxlength="32" placeholder="Required - needed for delivery" style="width:180px" oninput="var e=document.getElementById('ppFormError');if(e){e.style.display='none'}">
+              <input name="phone" form="staticBuyForm" id="buyerPhone" class="qty-input" type="tel" inputmode="tel" autocomplete="tel" required aria-required="true" maxlength="32" placeholder="Required - needed for delivery" style="width:180px" oninput="var e=document.getElementById('ppFormError');if(e){e.style.display='none'}">
             </div>
             <div><label class="th-bold">How did you find us?</label>
-              <select id="buyerSource" class="qty-input" style="width:180px">
+              <select name="src" form="staticBuyForm" id="buyerSource" class="qty-input" style="width:180px">
                 <option value="">Select (optional)</option>
                 <option value="google">Google search</option>
                 <option value="bing">Bing / other search</option>
@@ -260,7 +279,13 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;l
               </select></div>
             <div id="ppFormError" role="alert" style="display:none;color:#c00;font-size:13px;margin:6px 0"></div>
 
-          <div id="paypal-button-container" class="qty-row"><p class="text-muted-sm-c">Payment button loading...</p></div>
+                    <form id="staticBuyForm" method="post" action="/api/checkout" style="margin:12px 0">
+            <input type="hidden" name="sku" value="fanuc-a61l-0001-0092-lcd-upgrade">
+            <input type="hidden" name="qty" id="staticQty" value="1">
+            <button type="submit" class="btn btn-primary" style="background:#ff6b00;color:#fff;border:0;border-radius:6px;padding:12px 28px;font-size:1rem;font-weight:700;cursor:pointer">Buy Now &mdash; <span id="staticPrice">$280.00</span></button>
+            <p style="margin:6px 0 0;font-size:13px;color:#555">Secure checkout. PayPal account or credit/debit card. Select country and phone above first.</p>
+          </form>
+<div id="paypal-button-container" class="qty-row"><p class="text-muted-sm-c">Payment button loading...</p></div>
 
           <p class="hint-sm">🔒 Secure checkout via PayPal. Credit/debit cards accepted.</p>
           <p class="hint-sm">📦 Your full ship-to address (street, city, postal code) is entered on the PayPal page. Incomplete address or missing phone delays shipment.</p>
@@ -430,7 +455,7 @@ function toggleFaq(el) {
 
 var sel = document.getElementById('shippingCountry');
 
-Object.keys(DHL).forEach(function(k) { var o = document.createElement('option'); o.value = k; o.textContent = DHL[k].name; sel.appendChild(o); });
+Object.keys(DHL).filter(function(k){return !sel.querySelector('option[value="'+k+'"]');}).forEach(function(k) { var o = document.createElement('option'); o.value = k; o.textContent = DHL[k].name; sel.appendChild(o); });
 
 var qty = 1;
 
@@ -526,7 +551,7 @@ function updateQty() { document.getElementById('qtyDisplay').textContent = qty; 
 
   if (sel) {
 
-    Object.keys(DHL).forEach(function(k) {
+    Object.keys(DHL).filter(function(k){return !sel.querySelector('option[value="'+k+'"]');}).forEach(function(k) {
 
       var o = document.createElement('option'); o.value = k; o.textContent = DHL[k].name;
 
@@ -650,7 +675,7 @@ function updateQty() { document.getElementById('qtyDisplay').textContent = qty; 
 
   if (sel) {
 
-    Object.keys(DHL).forEach(function(k) {
+    Object.keys(DHL).filter(function(k){return !sel.querySelector('option[value="'+k+'"]');}).forEach(function(k) {
 
       var o = document.createElement('option'); o.value = k; o.textContent = DHL[k].name;
 
@@ -780,7 +805,7 @@ function updateQty() { document.getElementById('qtyDisplay').textContent = qty; 
 
   if (sel) {
 
-    Object.keys(window._DHL).forEach(function(k) {
+    Object.keys(window._DHL).filter(function(k){return !sel.querySelector('option[value="'+k+'"]');}).forEach(function(k) {
 
       var o = document.createElement('option'); o.value = k; o.textContent = window._DHL[k].name;
 
@@ -962,6 +987,21 @@ function updateQty() { document.getElementById('qtyDisplay').textContent = qty; 
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire);
   else wire();
+})();
+</script>
+<script>
+(function () {
+  var q = document.getElementById('staticQty');
+  var d = document.getElementById('qtyDisplay');
+  if (!q || !d) return;
+  var sync = function () {
+    var n = parseInt(String(d.textContent).replace(/\D/g, ''), 10);
+    q.value = String(n >= 1 && n <= 20 ? n : 1);
+  };
+  if (window.MutationObserver) {
+    new MutationObserver(sync).observe(d, { childList: true, characterData: true, subtree: true });
+  }
+  sync();
 })();
 </script>
 </body>
