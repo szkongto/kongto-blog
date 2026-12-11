@@ -98,6 +98,168 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;l
 </table><p class="mt-10"></p>
 
 <a href="/quote.html" class="cta">Get Quote →</a>
+
+<div class="paypal-section" style="margin:1.5rem 0;padding:1rem;background:#f8f9fa;border:1px solid #e2e8f0;border-radius:8px;">
+  <h3 style="margin:0 0 12px;font-size:1.1rem;">🛒 Buy Now</h3>
+  <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;">
+    <div><label style="font-weight:600;font-size:0.9rem;">Unit Price:</label><span class="paypal-price" style="font-size:1.3rem;font-weight:700;color:#FF6600;"></span></div>
+    <div><label style="font-weight:600;font-size:0.9rem;">Qty:</label>
+      <div style="display:flex;align-items:center;gap:4px;">
+        <button id="qtyDown" type="button" style="width:32px;height:32px;border:1px solid #ccc;border-radius:4px;background:#fff;font-size:1.2rem;cursor:pointer;">−</button>
+        <span id="qtyDisplay" style="min-width:28px;text-align:center;font-weight:700;font-size:1.1rem;">1</span>
+        <button id="qtyUp" type="button" style="width:32px;height:32px;border:1px solid #ccc;border-radius:4px;background:#fff;font-size:1.2rem;cursor:pointer;">+</button>
+      </div></div>
+    <div><label style="font-weight:600;font-size:0.9rem;">Ship to:</label>
+      <select id="shippingCountry" style="padding:8px 12px;border:2px solid #e2e8f0;border-radius:6px;font-size:0.9rem;">
+        <option value="">— Select —</option>
+      </select></div>
+    <div><label style="font-weight:600;font-size:0.9rem;">Total Wt:</label><span id="totalWeight" style="font-size:1.1rem;font-weight:600;"></span></div>
+    <div><label style="font-weight:600;font-size:0.9rem;">Shipping:</label><span id="shippingCost" style="font-size:1.1rem;font-weight:600;">—</span></div>
+    <div><label style="font-weight:600;font-size:0.9rem;">Total:</label><span id="totalCost" style="font-size:1.4rem;font-weight:800;color:#FF6600;">—</span></div>
+  </div>
+  <div style="margin-top:10px;"><label style="font-weight:600;font-size:0.9rem;">Phone <span style="color:#c00">*</span>:</label>
+    <input id="buyerPhone" type="tel" inputmode="tel" autocomplete="tel" required aria-required="true" maxlength="32" placeholder="Required - needed for delivery" style="width:180px;padding:8px 12px;border:2px solid #e2e8f0;border-radius:6px;font-size:0.9rem;" oninput="var e=document.getElementById('ppFormError');if(e){e.style.display='none'}"></div>
+  <div style="margin-top:10px;"><label style="font-weight:600;font-size:0.9rem;">How did you find us?</label>
+    <select id="buyerSource" style="width:180px;padding:8px 12px;border:2px solid #e2e8f0;border-radius:6px;font-size:0.9rem;">
+      <option value="">Select (optional)</option>
+      <option value="google">Google search</option>
+      <option value="bing">Bing / other search</option>
+      <option value="youtube">YouTube</option>
+      <option value="ai">AI assistant</option>
+      <option value="referral">Referral / forum</option>
+      <option value="other">Other</option>
+    </select></div>
+  <div id="ppFormError" role="alert" style="display:none;color:#c00;font-size:13px;margin:6px 0"></div>
+  <div id="paypal-button-container" style="margin-top:10px;"><p style="color:#666;font-size:0.9rem;">Payment button loading...</p></div>
+  <p style="font-size:0.85rem;color:#555;margin:8px 0 0;">🔒 Secure checkout via PayPal. Credit/debit cards accepted.</p>
+  <p style="font-size:0.85rem;color:#555;margin:4px 0 0;">📦 Enter the full ship-to address on the PayPal page. Incomplete address or missing phone delays shipment.</p>
+</div>
+<script>
+(function () {
+  var qty = 1, selectedCountry = null, productWeight = 2.0;
+  var DHL = {"CN":{"name":"China","rate":0},"US":{"name":"United States","rate":22},"DE":{"name":"Germany","rate":22},"GB":{"name":"United Kingdom","rate":22},"FR":{"name":"France","rate":22},"IT":{"name":"Italy","rate":22},"ES":{"name":"Spain","rate":22},"NL":{"name":"Netherlands","rate":20},"BE":{"name":"Belgium","rate":20},"CH":{"name":"Switzerland","rate":25},"SG":{"name":"Singapore","rate":15},"JP":{"name":"Japan","rate":15},"KR":{"name":"S.Korea","rate":15},"AU":{"name":"Australia","rate":25},"CA":{"name":"Canada","rate":22},"BR":{"name":"Brazil","rate":35},"IN":{"name":"India","rate":20},"ZA":{"name":"South Africa","rate":28},"OT":{"name":"Other","rate":30}};
+  window._ppDHL = DHL;
+  function getShipping(zone, totalKg) {
+    var z = DHL[zone] || DHL["OT"];
+    return z.rate * Math.max(totalKg, 0.5);
+  }
+  function priceValue() {
+    var el = document.querySelector('.paypal-price');
+    return el ? parseFloat(el.textContent.replace(/[$,]/g, '')) || 0 : 0;
+  }
+  function recalc() {
+    var totalKg = qty * productWeight;
+    var tw = document.getElementById('totalWeight');
+    if (tw) tw.textContent = totalKg.toFixed(1) + 'kg';
+    var sc = document.getElementById('shippingCost');
+    var tc = document.getElementById('totalCost');
+    if (!selectedCountry) {
+      if (sc) sc.textContent = '—';
+      if (tc) tc.textContent = '—';
+      window._ppState = { qty: qty, price: priceValue(), ship: 0, total: null, country: null };
+      return;
+    }
+    var ship = getShipping(selectedCountry, totalKg);
+    var sub = priceValue() * qty;
+    if (sc) sc.textContent = '$' + ship.toFixed(2);
+    if (tc) tc.textContent = '$' + (sub + ship).toFixed(2);
+    window._ppState = { qty: qty, price: priceValue(), ship: ship, total: sub + ship, country: selectedCountry };
+  }
+  var tw = document.getElementById('totalWeight');
+  if (tw) tw.textContent = productWeight.toFixed(1) + 'kg';
+  var pv = document.querySelector('.price');
+  if (pv) {
+    var m = pv.textContent.match(/([0-9]+(?:\.[0-9]+)?)/);
+    var pp = document.querySelector('.paypal-price');
+    if (m && pp) pp.textContent = '$' + parseFloat(m[1]).toFixed(2);
+  }
+  var sel = document.getElementById('shippingCountry');
+  if (sel) {
+    Object.keys(DHL).forEach(function (k) {
+      if (k === 'OT') return;
+      var o = document.createElement('option');
+      o.value = k;
+      o.textContent = DHL[k].name;
+      sel.appendChild(o);
+    });
+    sel.onchange = function () { selectedCountry = this.value; recalc(); };
+  }
+  var qd = document.getElementById('qtyDown');
+  if (qd) qd.onclick = function () { if (qty > 1) { qty--; document.getElementById('qtyDisplay').textContent = qty; recalc(); } };
+  var qu = document.getElementById('qtyUp');
+  if (qu) qu.onclick = function () { qty++; document.getElementById('qtyDisplay').textContent = qty; recalc(); };
+  recalc();
+})();
+</script>
+<script src="https://www.paypal.com/sdk/js?client-id=ATA9xm7AUziU3FgSDP7iSTAFIpiidjk9kvfmavhlObwerZ7Wu-41EMKSaFo9kQuAq1GAX6lxOfuTTV03&currency=USD"></script>
+<script>
+(function () {
+  paypal.Buttons({
+    onClick: function (data, actions) {
+      var perr = document.getElementById('ppFormError');
+      var pcountry = document.getElementById('shippingCountry');
+      var pinput = document.getElementById('buyerPhone');
+      var digits = pinput ? String(pinput.value || '').replace(/\D/g, '') : '';
+      var msg = '';
+      if (!pcountry || !pcountry.value) {
+        msg = 'Please select a shipping country.';
+      } else if (digits.length < 7 || digits.length > 15) {
+        msg = 'Please enter your phone number with country code (7-15 digits). The carrier needs a phone number to deliver.';
+      }
+      if (msg) {
+        if (perr) { perr.textContent = msg; perr.style.display = 'block'; }
+        if (digits.length < 7 && pinput) pinput.focus();
+        if (actions && actions.reject) return actions.reject();
+        return false;
+      }
+      if (perr) { perr.style.display = 'none'; perr.textContent = ''; }
+      return actions && actions.resolve ? actions.resolve() : true;
+    },
+    createOrder: function (data, actions) {
+      var st = window._ppState || {};
+      if (!st.country || !st.total) {
+        var perr = document.getElementById('ppFormError');
+        if (perr) { perr.textContent = 'Please select a shipping country.'; perr.style.display = 'block'; }
+        return Promise.reject();
+      }
+      var h1 = document.querySelector('h1');
+      var title = h1 ? h1.textContent.replace(/\s+/g, ' ').trim() : 'CNC LCD Upgrade Kit';
+      var destName = (window._ppDHL[st.country] || {}).name || st.country;
+      var phone = ((document.getElementById('buyerPhone') || {}).value || '').replace(/[^0-9+]/g, '').slice(0, 20);
+      var src = ((document.getElementById('buyerSource') || {}).value || '').replace(/[^a-z]/gi, '').toLowerCase().slice(0, 12);
+      return actions.order.create({ purchase_units: [{
+        description: (title + ' | qty ' + st.qty + ' | Express ' + destName).slice(0, 127),
+        custom_id: 'num-760-crt-lcd-upgrade|qty=' + st.qty + '|dest=' + st.country + '|tel=' + phone + '|src=' + src,
+        invoice_id: 'CNCD-' + Date.now(),
+        items: [{
+          name: title.slice(0, 127),
+          quantity: '' + st.qty,
+          unit_amount: { currency_code: 'USD', value: st.price.toFixed(2) }
+        }],
+        amount: {
+          currency_code: 'USD',
+          value: st.total.toFixed(2),
+          breakdown: {
+            item_total: { currency_code: 'USD', value: (st.price * st.qty).toFixed(2) },
+            shipping: { currency_code: 'USD', value: st.ship.toFixed(2) }
+          }
+        }
+      }] });
+    },
+    onApprove: function (data, actions) {
+      return actions.order.capture().then(function (details) {
+        alert('Payment successful! Order: ' + details.id);
+        window.location.href = '/quote.html?order=' + details.id;
+      });
+    },
+    onError: function (err) {
+      console.error('PayPal Error:', err);
+      alert('Payment error. Please try again or contact info@cncdisplay.com');
+    }
+  }).render('#paypal-button-container');
+})();
+</script>
+
 <p class="hint-muted">Worldwide express shipping</p>
 </div>
 </div>
