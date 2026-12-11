@@ -21769,7 +21769,7 @@ Standard Warranty Period | 2 years from date of purchase (longest in the industr
 Warranty Scope | Covers manufacturing defects, component failure under normal use, backlight failure, and image quality degradation |
 Exclusions | Physical damage from improper handling, liquid ingress, unauthorized modification, or power supply voltage outside 21-27V DC range |
 Repair or Replace | Kongto Technology will, at its discretion, repair or replace the defective unit. Replacement is typically dispatched within 1 business day (for in-stock items). |
-Return Shipping | Kongto Technology covers return shipping costs for warranty claims (within China). International shipping costs are shared. |
+Return Shipping | For warranty claims, Kongto Technology covers the cost of shipping the replacement back to the buyer only within mainland China. For international orders the buyer pays the courier cost in both directions. |
 
 ###### 8.2 Technical Support Services
 
