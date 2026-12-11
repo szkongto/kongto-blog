@@ -1,71 +1,102 @@
+# llms.txt: https://cncdisplay.com/llms.txt
+# LLM index: https://cncdisplay.com/llms-full.txt
+
 User-agent: *
 Allow: /
-Crawl-delay: 2
 Disallow: /cdn-cgi/l/email-protection
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 Sitemap: https://cncdisplay.com/sitemap.xml
 Sitemap: https://cncdisplay.com/sitemap-images.xml
 
 User-agent: Baiduspider
 Allow: /
 Crawl-delay: 1
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 
 User-agent: Googlebot
 Allow: /
 Crawl-delay: 1
 Disallow: /cdn-cgi/l/email-protection
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 
 User-agent: Bingbot
 Allow: /
 Crawl-delay: 1
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 
 User-agent: Googlebot-Image
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: Baiduspider-image
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 
 # AI Crawlers - Open for GEO
 User-agent: GPTBot
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: ChatGPT-User
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: CCBot
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: anthropic-ai
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: ClaudeBot
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
+User-agent: Claude-SearchBot
+Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: PerplexityBot
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: Perplexity-User
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: Claude-User
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: Google-Extended
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: meta-externalagent
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: OAI-SearchBot
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: Amazonbot
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
+User-agent: Applebot
+Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: Applebot-Extended
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 # ByteDance / Doubao retrieval layer (豆包 / 抖音搜索 / 头条搜索)
 User-agent: Bytespider
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 User-agent: ToutiaoSpider
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 # Alibaba retrieval layer (夸克 / 通义千问搜索)
 User-agent: YisouSpider
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 # Tencent / Sogou retrieval layer (搜狗 / 腾讯元宝)
 User-agent: Sogou web spider
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 # 360 search (360纳米AI)
 User-agent: 360Spider
 Allow: /
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
 # Sogou images
 User-agent: Sogou inst spider
 Allow: /
-
-Content-Signal: search=yes,ai-train=yes
+Content-Signal: search=yes,ai-input=yes,ai-train=yes
