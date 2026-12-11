@@ -4964,7 +4964,7 @@ Heidenhain TNC controls output CGA-compatible video signals (15.75 kHz horizonta
 ##### Heidenhain LCD Upgrade Products
 
 Heidenhain BC110 LCD
-$480 9" Mono CRT replacement — TNC 355/360
+$299 9" Mono CRT replacement — TNC 355/360
 
 Heidenhain BE211 LCD
 9" Mono CRT replacement — TNC 310/320
@@ -22155,7 +22155,7 @@ Figure 1: FANUC A61L-0001-0093 Original 9-inch Monochrome CRT Display — showin
 
 A61L-0001-0093 Original CRT Label — identifying the correct replacement model
 
-⚠️ Quick Answer: Yes — the FANUC A61L-0001-0093 (9-inch CRT used in FANUC 0-series and 0i controls) can be replaced with a plug-and-play industrial TFT-LCD module from $155. The retrofit uses the original wiring and connector, installs in about 30 minutes with no CNC parameter changes, and carries a 2-year warranty.
+⚠️ Quick Answer: Yes — the FANUC A61L-0001-0093 (9-inch CRT used in FANUC 0-series and 0i controls) can be replaced with a plug-and-play industrial TFT-LCD module from $175. The retrofit uses the original wiring and connector, installs in about 30 minutes with no CNC parameter changes, and carries a 2-year warranty.
 
 ##### I. Equipment Status and Original Specifications
 
