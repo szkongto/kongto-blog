@@ -6542,7 +6542,7 @@ FANUC
 
 #### FANUC A02B-0094-C022 14-inch Color CRT to 12.1-inch LCD Upgrade | CNC Display Replacement
 
-Kongto kit model: KTO-FANUC-A02B0094C022. Replaces the FANUC A02B-0094-C022, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+FANUC A02B-0094-C022 is a 14-inch color CRT. Kongto kit model KTO-FANUC-A02B0094C022 replaces it with a 12.1-inch TFT-LCD panel.
 
 FANUC A02B-0094-C022 14-inch Color CRT to 12.1-inch TFT-LCD upgrade. Plug-and-play for FANUC Series O-P. Dispatched within 1 business day.
 View Specs & Guide
@@ -6644,7 +6644,7 @@ FANUC
 
 #### FANUC Series O-P A02B-0099-C094 PBR 9-inch CRT to 8-inch LCD Upgrade | CNC Display Replacement
 
-Kongto kit model: KTO-FANUC-A02B0099C094. Replaces the FANUC A02B-0099-C094, a 9-inch monochrome (PBR) CRT, with an 8-inch TFT-LCD panel.
+FANUC A02B-0099-C094 is a 9-inch monochrome (PBR) CRT. Kongto kit model KTO-FANUC-A02B0099C094 replaces it with an 8-inch TFT-LCD panel.
 
 FANUC Series O-P A02B-0099-C094 PBR monochrome green 9-inch CRT to 8-inch TFT-LCD upgrade. Plug-and-play, direct replacement for Series O-P CNC systems. Available to order.
 View Specs & Guide
@@ -6734,7 +6734,7 @@ FANUC
 
 #### FANUC A02B-0200-C071 14-inch CRT to LCD Upgrade | CNC Display Replacement
 
-Kongto kit model: KTO-FANUC-A02B0200C071. Replaces the FANUC A02B-0200-C071, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+FANUC A02B-0200-C071 is a 14-inch color CRT. Kongto kit model KTO-FANUC-A02B0200C071 replaces it with a 12.1-inch TFT-LCD panel.
 
 FANUC A02B-0200-C071 14-inch color CRT to 12.1-inch TFT-LCD upgrade. Plug-and-play, in-position replacement for FANUC CNC systems. Available to order.
 View Specs & Guide
@@ -6823,7 +6823,7 @@ FANUC
 
 #### FANUC A61L-0001-0072 9-inch CRT to LCD Upgrade
 
-Kongto kit model: KTO-FANUC-0072. Replaces the FANUC A61L-0001-0072, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+FANUC A61L-0001-0072 is a 9-inch monochrome CRT. Kongto kit model KTO-FANUC-0072 replaces it with an 8-inch TFT-LCD panel.
 
 FANUC A61L-0001-0072 9-inch CRT to 8-inch TFT-LCD upgrade. In-position replacement, direct swap.
 View Specs & Guide
@@ -6961,7 +6961,7 @@ FANUC
 
 #### FANUC A61L-0001-0074 14-inch CRT Monitor to LCD Upgrade | CNC Display Replacement
 
-Kongto kit model: KTO-FANUC-0074. Replaces the FANUC A61L-0001-0074, a 14-inch color CRT, with a 12.1-inch industrial TFT LCD.
+FANUC A61L-0001-0074 is a 14-inch color CRT. Kongto kit model KTO-FANUC-0074 replaces it with a 12.1-inch industrial TFT LCD.
 
 FANUC A61L-0001-0074 14-inch color CRT to LCD upgrade — KTV148 12.1-inch TFT LCD module with 400 cd/m² brightness. Plug-and-play, no rewiring. 30-minute installation.
 View Specs & Guide
@@ -7106,7 +7106,7 @@ FANUC
 
 #### FANUC A61L-0001-0076 9-inch CRT to LCD | Monitor Replacement Upgrade
 
-Kongto kit model: KTO-FANUC-0076. Replaces the FANUC A61L-0001-0076, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+FANUC A61L-0001-0076 is a 9-inch monochrome CRT. Kongto kit model KTO-FANUC-0076 replaces it with an 8-inch TFT-LCD panel.
 
 FANUC A61L-0001-0076 9-inch CRT to 8-inch TFT-LCD replacement. Plug-and-play, in-position swap.
 View Specs & Guide
@@ -7226,7 +7226,7 @@ FANUC
 
 #### FANUC A61L-0001-0086 9-inch CRT to LCD Replacement (MDT-947)
 
-Kongto kit model: KTO-FANUC-0086. Replaces the FANUC A61L-0001-0086, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+FANUC A61L-0001-0086 is a 9-inch monochrome CRT. Kongto kit model KTO-FANUC-0086 replaces it with an 8-inch TFT-LCD panel.
 
 FANUC A61L-0001-0086 9-inch CRT to 8-inch TFT-LCD upgrade. per-datasheet lifespan, plug-and-play. Also cross-referenced as MDT-947.
 View Specs & Guide
@@ -7356,7 +7356,7 @@ FANUC
 
 #### FANUC A61L-0001-0090 9-inch CRT to LCD | CNC Display Replacement
 
-Kongto kit model: KTO-FANUC-0090. Replaces the FANUC A61L-0001-0090, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+FANUC A61L-0001-0090 is a 9-inch monochrome CRT. Kongto kit model KTO-FANUC-0090 replaces it with an 8-inch TFT-LCD panel.
 
 FANUC A61L-0001-0090 9-inch CRT to 8-inch TFT-LCD upgrade. For FANUC 0M/0i systems, in-position replacement.
 View Specs & Guide
@@ -7494,7 +7494,7 @@ FANUC
 
 #### FANUC A61L-0001-0092 9-inch CRT to LCD Replacement
 
-Kongto kit model: KTO-FANUC-0092. Replaces the FANUC A61L-0001-0092, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+FANUC A61L-0001-0092 is a 9-inch monochrome CRT. Kongto kit model KTO-FANUC-0092 replaces it with an 8-inch TFT-LCD panel.
 
 FANUC A61L-0001-0092 9-inch CRT to 8-inch TFT-LCD replacement. 800x600, plug-and-play, is available to order.
 View Specs & Guide
@@ -7638,7 +7638,7 @@ FANUC
 
 #### FANUC A61L-0001-0093 9-inch CRT to LCD Replacement (MDT947B-2A/2B, D9MM-11A)
 
-Kongto kit model: KTO-FANUC-0093. Replaces the FANUC A61L-0001-0093, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+FANUC A61L-0001-0093 is a 9-inch monochrome CRT. Kongto kit model KTO-FANUC-0093 replaces it with an 8-inch TFT-LCD panel.
 
 FANUC A61L-0001-0093 8-inch TFT-LCD replacement — also written A61L 0001 0093. In-position swap, plug-and-play for FANUC 0/0i/16i/18i series. Also cross-referenced as MDT947B-2B / MDT947B-2A / Toshiba D9MM-11A / TX-1424AB.
 View Specs & Guide
@@ -7807,7 +7807,7 @@ FANUC
 
 #### FANUC A61L-0001-0094 14-inch CRT to LCD Upgrade | CNC Display Replacement
 
-Kongto kit model: KTO-FANUC-0094. Replaces the FANUC A61L-0001-0094, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+FANUC A61L-0001-0094 is a 14-inch color CRT. Kongto kit model KTO-FANUC-0094 replaces it with a 12.1-inch TFT-LCD panel.
 
 FANUC A61L-0001-0094 14-inch color CRT to 12.1-inch TFT-LCD upgrade. 400 cd/m² brightness.
 View Specs & Guide
@@ -7904,7 +7904,7 @@ FANUC
 
 #### FANUC A61L-0001-0095 9-inch Color CRT to LCD Replacement | CNC Monitor Upgrade
 
-Kongto kit model: KTO-FANUC-0095. Replaces the FANUC A61L-0001-0095, a 9-inch color CRT, with an 8-inch TFT-LCD panel.
+FANUC A61L-0001-0095 is a 9-inch color CRT. Kongto kit model KTO-FANUC-0095 replaces it with an 8-inch TFT-LCD panel.
 
 FANUC A61L-0001-0095 9-inch CRT to 8-inch TFT-LCD replacement. 2-year warranty, plug-and-play.
 View Specs & Guide
@@ -8032,7 +8032,7 @@ FANUC
 
 #### FANUC A61L-0001-0096 14-inch CRT to LCD Upgrade | CNC Display Replacement
 
-Kongto kit model: KTO-FANUC-0096. Replaces the FANUC A61L-0001-0096, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+FANUC A61L-0001-0096 is a 14-inch color CRT. Kongto kit model KTO-FANUC-0096 replaces it with a 12.1-inch TFT-LCD panel.
 
 FANUC A61L-0001-0096 14-inch color CRT to 12.1-inch TFT-LCD upgrade. Plug-and-play, in-position install.
 View Specs & Guide
@@ -8166,7 +8166,7 @@ FANUC
 
 #### FANUC A61L-0001-0097 14-inch CRT to LCD Upgrade | CNC Display Replacement
 
-Kongto kit model: KTO-FANUC-0097. Replaces the FANUC A61L-0001-0097, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+FANUC A61L-0001-0097 is a 14-inch color CRT. Kongto kit model KTO-FANUC-0097 replaces it with a 12.1-inch TFT-LCD panel.
 
 FANUC A61L-0001-0097 14-inch color CRT to 12.1-inch TFT-LCD replacement. Direct fit, plug-and-play, dispatched within 1 business day.
 View Specs & Guide
@@ -8294,7 +8294,7 @@ FANUC
 
 #### FANUC A61L-0001-0116 9-inch Plasma (PDP) to LCD Upgrade
 
-Kongto kit model: KTO-FANUC-0116. Replaces the FANUC A61L-0001-0116, a 9-inch plasma (PDP), with an 8-inch TFT-LCD panel.
+FANUC A61L-0001-0116 is a 9-inch plasma (PDP). Kongto kit model KTO-FANUC-0116 replaces it with an 8-inch TFT-LCD panel.
 
 FANUC A61L-0001-0116 9-inch plasma (PDP) to 8-inch TFT-LCD upgrade. Plug-and-play, in-position replacement.
 View Specs & Guide
@@ -8507,7 +8507,7 @@ FANUC
 
 #### FANUC TX-1424AB 14-inch CRT to LCD | Color Display Upgrade
 
-Kongto kit model: KTO-FANUC-TX1424AB. Replaces the FANUC A61L-0001-0074, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+FANUC A61L-0001-0074 is a 14-inch color CRT. Kongto kit model KTO-FANUC-TX1424AB replaces it with a 12.1-inch TFT-LCD panel.
 
 FANUC TX-1424AB 14-inch color CRT to 12.1-inch TFT-LCD upgrade. High brightness 400 cd/m².
 View Specs & Guide
@@ -8833,7 +8833,7 @@ Haas
 
 #### HAAS 28HM-NM4 93-5220C 12-inch CRT to 10.4-inch LCD Upgrade | VF Series
 
-Kongto kit model: KTO-HAAS-28HMNM4. Replaces the Haas 28HM-NM4, a 12-inch monochrome CRT, with a 10.4-inch TFT-LCD panel.
+Haas 28HM-NM4 is a 12-inch monochrome CRT. Kongto kit model KTO-HAAS-28HMNM4 replaces it with a 10.4-inch TFT-LCD panel.
 
 HAAS 28HM-NM4 (93-5220C) 12-inch CRT to 10.4-inch TFT-LCD upgrade. Compatible with HAAS VF1, VF2, VF3 systems. In-position replacement.
 View Specs & Guide
@@ -9077,7 +9077,7 @@ Heidenhain
 
 #### HEIDENHAIN BC110 9-inch CRT to LCD Replacement | TNC Controller Display
 
-Kongto kit model: KTO-HDN-BC110. Replaces the Heidenhain BC110, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+Heidenhain BC110 is a 9-inch monochrome CRT. Kongto kit model KTO-HDN-BC110 replaces it with an 8-inch TFT-LCD panel.
 
 Heidenhain BC110 9-inch CRT to 8-inch TFT-LCD upgrade. Direct replacement for Heidenhain CNC systems. Plug-and-play.
 View Specs & Guide
@@ -9496,7 +9496,7 @@ Mazak
 
 #### MAZAK AIQA8DSP40 14-inch CRT to LCD Upgrade | Sharp Mazak AIQA8DSP40 LCD Upgrade
 
-Kongto kit model: KTO-MAZ-AIQA8DSP40. Replaces the Mazak AIQA8DSP40, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+Mazak AIQA8DSP40 is a 14-inch color CRT. Kongto kit model KTO-MAZ-AIQA8DSP40 replaces it with a 12.1-inch TFT-LCD panel.
 
 Sharp AIQA8DSP40 14-inch color CRT to 12.1-inch TFT-LCD upgrade. Compatible with Mazak Mazatrol systems.
 View Specs & Guide
@@ -9627,7 +9627,7 @@ Mazak
 
 #### MAZAK C5470NS 14-inch CRT to LCD Upgrade | Mazatrol CRT Display Replacement
 
-Kongto kit model: KTO-MAZ-C5470NS. Replaces the Mazak C5470NS, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+Mazak C5470NS is a 14-inch color CRT. Kongto kit model KTO-MAZ-C5470NS replaces it with a 12.1-inch TFT-LCD panel.
 
 Mazak C-5470NS 14-inch color CRT to 12.1-inch TFT-LCD upgrade. Plug-and-play. Available to order.
 View Specs & Guide
@@ -9730,7 +9730,7 @@ Mazak
 
 #### Hitachi CD1472D1M-2 / MAZAK CD1472-D1M 14-inch CRT to LCD Upgrade
 
-Kongto kit model: KTO-MAZ-CD1472. Replaces the Mazak CD1472, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+Mazak CD1472 is a 14-inch color CRT. Kongto kit model KTO-MAZ-CD1472 replaces it with a 12.1-inch TFT-LCD panel.
 
 Mazak CD1472-D1M 14-inch color CRT to 12.1-inch TFT-LCD upgrade. Direct replacement for Mazatrol CNC systems. Plug-and-play.
 View Specs & Guide
@@ -9857,7 +9857,7 @@ Mazak
 
 #### MAZAK DR5614 14-inch CRT to LCD Upgrade | Mazatrol T-32 Display Replacement
 
-Kongto kit model: KTO-MAZ-DR5614. Replaces the Mazak DR5614, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+Mazak DR5614 is a 14-inch color CRT. Kongto kit model KTO-MAZ-DR5614 replaces it with a 12.1-inch TFT-LCD panel.
 
 Mazak DR5614 14-inch color CRT to 12.1-inch TFT-LCD upgrade. Compatible with Mazatrol T-32 CNC systems. In-position replacement. Also sold under Mazak part CD0501.
 View Specs & Guide
@@ -9966,7 +9966,7 @@ Mazak
 
 #### MAZAK MDT1283B (MDT-1283-02) 12-inch CRT to LCD Upgrade
 
-Kongto kit model: KTO-MAZ-MDT1283B-1A. Replaces the Mazak MDT1283B-1A, a 12-inch monochrome CRT, with a 10.4-inch TFT-LCD panel.
+Mazak MDT1283B-1A is a 12-inch monochrome CRT. Kongto kit model KTO-MAZ-MDT1283B-1A replaces it with a 10.4-inch TFT-LCD panel.
 
 Mazak MDT1283B (MDT-1283-02) 12-inch monochrome CRT to 10.4-inch TFT-LCD upgrade. Same 3-row 15-pin interface, plug-and-play, 2-year warranty.
 View Specs & Guide
@@ -10075,7 +10075,7 @@ Mitsubishi
 
 #### Mitsubishi BM09DF 9-inch CRT to 8-inch LCD Upgrade | E60 System Display
 
-Kongto kit model: KTO-MAT-BM09DF. Replaces the Mitsubishi BM09DF, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+Mitsubishi BM09DF is a 9-inch monochrome CRT. Kongto kit model KTO-MAT-BM09DF replaces it with an 8-inch TFT-LCD panel.
 
 Mitsubishi BM09DF 9-inch CRT to 8-inch LCD replacement for M3, M310, C64, M64, E60, M50, M500, M520 CNC systems. Plug-and-play. Available to order.
 View Specs & Guide
@@ -10193,7 +10193,7 @@ Mitsubishi
 
 #### Mazak C3470 14-inch CRT to LCD Upgrade | CD1472 Display
 
-Kongto kit model: KTO-MAT-C3470. Replaces the Mitsubishi C3470, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+Mitsubishi C3470 is a 14-inch color CRT. Kongto kit model KTO-MAT-C3470 replaces it with a 12.1-inch TFT-LCD panel.
 
 Mazak C3470 14-inch color CRT to 12.1-inch TFT-LCD upgrade. Compatible with Mazak Mazatrol systems. Same as CD1472-D1M. Plug-and-play.
 View Specs & Guide
@@ -10286,7 +10286,7 @@ Mitsubishi
 
 #### Mazak C5470 14-inch CRT to LCD Upgrade | Mazatrol Display
 
-Kongto kit model: KTO-MAT-C5470. Replaces the Mitsubishi C5470, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+Mitsubishi C5470 is a 14-inch color CRT. Kongto kit model KTO-MAT-C5470 replaces it with a 12.1-inch TFT-LCD panel.
 
 Mazak C5470 14-inch color CRT to 12.1-inch TFT-LCD upgrade. Compatible with Mazak Mazatrol systems. Plug-and-play.
 View Specs & Guide
@@ -10369,7 +10369,7 @@ Mitsubishi
 
 #### Mitsubishi EUM-1491A 14-inch Color CRT to 12.1-inch LCD Replacement
 
-Kongto kit model: KTO-MIT-EUM1491A. Replaces the Mitsubishi EUM-1491A, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+Mitsubishi EUM-1491A is a 14-inch color CRT. Kongto kit model KTO-MIT-EUM1491A replaces it with a 12.1-inch TFT-LCD panel.
 
 Direct LCD replacement for the Mitsubishi EUM-1491A color monitor used on CNC controls. Keeps the original 9-pin D-Sub signal cable, raises the image to 800x600, and removes the 25 kV CRT high-voltage section.
 View Specs & Guide
@@ -10457,7 +10457,7 @@ Mitsubishi
 
 #### Mitsubishi FCUA-CT100 9-inch CRT to 8-inch LCD Upgrade | M500 M520 Display
 
-Kongto kit model: KTO-MAT-FCUA-CT100. Replaces the Mitsubishi FCUA-CT100, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+Mitsubishi FCUA-CT100 is a 9-inch monochrome CRT. Kongto kit model KTO-MAT-FCUA-CT100 replaces it with an 8-inch TFT-LCD panel.
 
 Mitsubishi FCUA-CT100 9-inch CRT to 8-inch TFT-LCD replacement for M3, M310, C64, M64, E60, M50, M500, M520 CNC systems. Plug-and-play. Dispatched within 1 business day.
 View Specs & Guide
@@ -10595,7 +10595,7 @@ Mitsubishi
 
 #### Mitsubishi JUM-1482 14-inch Color CRT to 12.1-inch LCD Replacement
 
-Kongto kit model: KTO-MIT-JUM1482. Replaces the Mitsubishi JUM-1482, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+Mitsubishi JUM-1482 is a 14-inch color CRT. Kongto kit model KTO-MIT-JUM1482 replaces it with a 12.1-inch TFT-LCD panel.
 
 LCD replacement for the Mitsubishi JUM-1482 color monitor on CNC equipment. The 9-pin D-Sub signal cable plugs straight into the new module, the image goes to 800x600, and the CRT high-voltage stage leaves the cabinet.
 View Specs & Guide
@@ -10691,7 +10691,7 @@ Matsushita
 
 #### KF-M7099H 9-inch CRT to LCD Upgrade | FANUC 0093 Compatible
 
-Kongto kit model: KTO-MAT-KF. Replaces the Matsushita KF-M7099H, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+Matsushita KF-M7099H is a 9-inch monochrome CRT. Kongto kit model KTO-MAT-KF replaces it with an 8-inch TFT-LCD panel.
 
 KF-M7099H 9-inch CRT to 8-inch TFT-LCD upgrade. Same as FANUC A61L-0001-0093 replacement. Plug-and-play. Available to order.
 View Specs & Guide
@@ -10818,7 +10818,7 @@ Totoku
 
 #### Totoku MDT-1283B 12-inch CRT to LCD Upgrade (Mitsubishi 12A-VXC)
 
-Kongto kit model: KTO-MAT-MDT1283B. Replaces the Totoku MDT-1283B, a 12-inch monochrome CRT, with a 10.4-inch TFT-LCD panel.
+Totoku MDT-1283B is a 12-inch monochrome CRT. Kongto kit model KTO-MAT-MDT1283B replaces it with a 10.4-inch TFT-LCD panel.
 
 Totoku MDT-1283B (also labelled Mitsubishi 12A-VXC, Mazak MDT-1283-02) 12-inch monochrome CRT to 10.4-inch TFT-LCD upgrade. In-position replacement.
 View Specs & Guide
@@ -10917,7 +10917,7 @@ Mitsubishi
 
 #### MITSUBISHI MDT925PS 9-inch CRT to LCD Upgrade | CNC Display Replacement
 
-Kongto kit model: KTO-MAT-MDT925PS. Replaces the Mitsubishi MDT925PS, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+Mitsubishi MDT925PS is a 9-inch monochrome CRT. Kongto kit model KTO-MAT-MDT925PS replaces it with an 8-inch TFT-LCD panel.
 
 Mitsubishi MDT925PS 9-inch CRT to 8-inch TFT-LCD upgrade. Direct replacement for Mitsubishi CNC. Plug-and-play.
 View Specs & Guide
@@ -11060,7 +11060,7 @@ Mitsubishi
 
 #### MDT947B A61L-0001-0092 9-inch CRT to LCD Upgrade | FANUC Display
 
-Kongto kit model: KTO-MAT-MDT947B. Replaces the Mitsubishi MDT947B, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+Mitsubishi MDT947B is a 9-inch monochrome CRT. Kongto kit model KTO-MAT-MDT947B replaces it with an 8-inch TFT-LCD panel.
 
 MDT947B 9-inch CRT to 8-inch TFT-LCD upgrade. Compatible with FANUC A61L-0001-0092 systems. Plug-and-play, direct replacement.
 View Specs & Guide
@@ -11181,7 +11181,7 @@ Mitsubishi
 
 #### Mitsubishi MDT962B / MDT962B-1A / BM09DF / FCUA-CT100 9-inch CRT to LCD | M64 E60 M520 CNC
 
-Kongto kit model: KTO-MAT-MDT962B. Replaces the Mitsubishi MDT962B, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+Mitsubishi MDT962B is a 9-inch monochrome CRT. Kongto kit model KTO-MAT-MDT962B replaces it with an 8-inch TFT-LCD panel.
 
 Mitsubishi MDT962B / BM09DF / FCUA-CT100 9-inch CRT to 8-inch TFT-LCD replacement. Compatible with M3, M310, C64, M64, E60, M50, M500, M520 CNC systems. Plug-and-play. Dispatched within 1 business day.
 View Specs & Guide
@@ -11610,7 +11610,7 @@ Okuma
 
 #### OKUMA OSP5000 12-inch CRT to LCD Upgrade | OSP5000 CRT LCD Replacement
 
-Kongto kit model: KTO-OKUMA-OSP5000. Replaces the Okuma OSP5000, a 12-inch monochrome CRT, with a 10.4-inch TFT-LCD panel.
+Okuma OSP5000 is a 12-inch monochrome CRT. Kongto kit model KTO-OKUMA-OSP5000 replaces it with a 10.4-inch TFT-LCD panel.
 
 Okuma OSP5000 12-inch monochrome CRT to 10.4-inch TFT-LCD upgrade. Plug-and-play. Dispatched within 1 business day.
 View Specs & Guide
@@ -11727,7 +11727,7 @@ Okuma
 
 #### OKUMA OSP5020 12-inch CRT to LCD Upgrade | OSP5020 LCD Upgrade CNC
 
-Kongto kit model: KTO-OKUMA-OSP5020. Replaces the Okuma OSP5020, a 12-inch monochrome CRT, with a 10.4-inch TFT-LCD panel.
+Okuma OSP5020 is a 12-inch monochrome CRT. Kongto kit model KTO-OKUMA-OSP5020 replaces it with a 10.4-inch TFT-LCD panel.
 
 Okuma OSP5020 12-inch CRT to 10.4-inch TFT-LCD replacement. Plug-and-play.
 View Specs & Guide
@@ -11858,7 +11858,7 @@ Okuma
 
 #### OKUMA OSP7000 Monitor Replacement | 12-inch CRT to LCD Upgrade
 
-Kongto kit model: KTO-OKUMA-OSP7000. Replaces the Okuma OSP7000, a 12-inch monochrome CRT, with a 10.4-inch TFT-LCD panel.
+Okuma OSP7000 is a 12-inch monochrome CRT. Kongto kit model KTO-OKUMA-OSP7000 replaces it with a 10.4-inch TFT-LCD panel.
 
 Okuma OSP7000 12-inch monochrome CRT to 10.4-inch TFT-LCD upgrade. Compatible with Okuma OSP7000 systems.
 View Specs & Guide
@@ -12026,7 +12026,7 @@ Siemens
 
 #### SIEMENS 6FC3988-7FA20 9-inch CRT to LCD Upgrade | SINUMERIK CRT Monitor Replacement
 
-Kongto kit model: KTO-SI-6FC3988. Replaces the Siemens 6FC3988-7FA20, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+Siemens 6FC3988-7FA20 is a 9-inch monochrome CRT. Kongto kit model KTO-SI-6FC3988 replaces it with an 8-inch TFT-LCD panel.
 
 Siemens 6FC3988-7FA20 9-inch monochrome CRT to 8-inch TFT-LCD upgrade. Compatible with SINUMERIK 810/820 systems. Plug-and-play.
 View Specs & Guide
@@ -12310,7 +12310,7 @@ Siemens
 
 #### SIEMENS SM0901 9-inch CRT to LCD Upgrade | SINUMERIK 810 / 820 Monitor Replacement
 
-Kongto kit model: KTO-SI-SM0901. Replaces the Siemens SM0901, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+Siemens SM0901 is a 9-inch monochrome CRT. Kongto kit model KTO-SI-SM0901 replaces it with an 8-inch TFT-LCD panel.
 
 Siemens SM0901 9-inch monochrome CRT to 8-inch TFT-LCD upgrade for SINUMERIK 810M / 810T / 810G and 820M / 820T controls. Keeps the original 2-row 16-pin IDC connector — plug-and-play.
 View Specs & Guide
@@ -12437,7 +12437,7 @@ Siemens
 
 #### SIEMENS SM1200 12-inch CRT to LCD Upgrade | SINUMERIK Large Display Upgrade
 
-Kongto kit model: KTO-SI-SM1200. Replaces the Siemens SM1200, a 12-inch monochrome CRT, with a 10.4-inch TFT-LCD panel.
+Siemens SM1200 is a 12-inch monochrome CRT. Kongto kit model KTO-SI-SM1200 replaces it with a 10.4-inch TFT-LCD panel.
 
 Siemens SM1200 12-inch CRT to 10.4-inch TFT-LCD upgrade. Plug-and-play replacement for SINUMERik systems.
 View Specs & Guide
@@ -12522,7 +12522,7 @@ Toshiba
 
 #### TOSHIBA D14CM-01A 14-inch CRT to LCD Upgrade | FANUC Compatible Display
 
-Kongto kit model: KTO-TOS-D14CM01A. Replaces the Toshiba D14CM-01A, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+Toshiba D14CM-01A is a 14-inch color CRT. Kongto kit model KTO-TOS-D14CM01A replaces it with a 12.1-inch TFT-LCD panel.
 
 Toshiba D14CM-01A 14-inch color CRT to 12.1-inch TFT-LCD upgrade. Compatible replacement for FANUC systems. Plug-and-play.
 View Specs & Guide
@@ -12657,7 +12657,7 @@ Toshiba
 
 #### TOSHIBA D15CM 14-inch CRT to LCD Upgrade | Color Display Replacement
 
-Kongto kit model: KTO-TOS-D15CM. Replaces the Toshiba D15CM, a 14-inch color CRT, with a 12.1-inch TFT-LCD panel.
+Toshiba D15CM is a 14-inch color CRT. Kongto kit model KTO-TOS-D15CM replaces it with a 12.1-inch TFT-LCD panel.
 
 Toshiba D15CM 14-inch color CRT to TFT-LCD upgrade. Direct replacement. Plug-and-play.
 View Specs & Guide
@@ -12785,7 +12785,7 @@ Toshiba
 
 #### TOSHIBA D9MM-11A 9-inch CRT to LCD Upgrade | FANUC Compatible LCD
 
-Kongto kit model: KTO-TOS-D9MM11A. Replaces the Toshiba D9MM-11A, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
+Toshiba D9MM-11A is a 9-inch monochrome CRT. Kongto kit model KTO-TOS-D9MM11A replaces it with an 8-inch TFT-LCD panel.
 
 Toshiba D9MM-11A 9-inch monochrome CRT to 8-inch TFT-LCD upgrade. Compatible replacement for FANUC systems. Plug-and-play, in-position install.
 View Specs & Guide
@@ -12916,6 +12916,8 @@ Description: FANUC A02B-0094-C022 CRT/MDI一体机改LCD方案。保留原MDI键
 
 #### FANUC A02B-0094-C022 CRT/MDI一体机改LCD
 
+FANUC A02B-0094-C022 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-FANUC-A02B0094C022 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 FANUC A02B-0094-C022 是一款CRT显示与MDI（手动数据输入）键盘一体机单元，用于FANUC 0系列、0i系列、16i、18i等数控系统。该一体机将9英寸CRT显示器与操作员数据输入键盘整合在同一机箱内。
 
 $480 USD
@@ -12926,7 +12928,7 @@ Get a Quote
 
 View FANUC Series
 
-##### Specifications
+##### 技术规格
 
 Spec | Original CRT | Kongto LCD |
 Technology | CRT Monochrome/Color | TFT-LCD Industrial Panel |
@@ -12938,11 +12940,11 @@ Power | AC 100-240V | AC 100-240V |
 Interface | Honda MR-20M 20-pin / MDI parallel | Honda MR-20M 20-pin / MDI parallel (direct compatible) |
 Safety | High voltage (10-15kV) | Low voltage DC |
 
-##### Compatible Systems
+##### 兼容系统
 
 - FANUC 0, 0i-A/B/C/D, 16i, 18i Series
 
-##### Common CRT Failure Symptoms
+##### 常见CRT故障
 
 - Blank screen / no power — Flyback transformer failure, the most common CRT failure mode
 
@@ -12954,13 +12956,13 @@ Safety | High voltage (10-15kV) | Low voltage DC |
 
 Our LCD module eliminates all CRT-related failure modes permanently. Plug-and-play replacement, no rewiring or parameter changes needed.
 
-##### Warranty & Service
+##### 质保与服务
 
 2-Year Warranty — Lifetime Technical Support — Worldwide Shipping
 
 Email: info@cncdisplay.com | Phone: +86-13686889647 | WhatsApp
 
-##### Ready to replace your CRT?
+##### 准备替换您的CRT？
 
 $480 — Available to order — Dispatched within 1 business day
 
@@ -12973,6 +12975,8 @@ Description: FANUC Series 0-P A02B-0099-C094 单绿色CRT改LCD方案。用于FA
 
 #### FANUC Series 0-P 单绿色CRT改LCD升级
 
+FANUC A02B-0099-C094 属于 9英寸单色(PBR) CRT，江图（Kongto）套件型号 KTO-FANUC-A02B0099C094 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 FANUC Series 0-P（亦称A02B-0099-C094）是用于经典FANUC 0系列和0-Mate数控系统的单绿色CRT显示器组件。这种9英寸单色CRT单元从1980年代到1990年代是无数机床的标准配置。
 
 $480 USD
@@ -12983,7 +12987,7 @@ Get a Quote
 
 View FANUC Series
 
-##### Specifications
+##### 技术规格
 
 Spec | Original CRT | Kongto LCD |
 Technology | CRT Monochrome/Color | TFT-LCD Industrial Panel |
@@ -12995,11 +12999,11 @@ Power | DC 24V | DC 24V |
 Interface | 20-pin Honda MR-20M | 20-pin Honda MR-20M (direct compatible) |
 Safety | High voltage (10-15kV) | Low voltage DC |
 
-##### Compatible Systems
+##### 兼容系统
 
 - FANUC Series 0, 0-Mate, 0-P, 0-T CNC controls
 
-##### Common CRT Failure Symptoms
+##### 常见CRT故障
 
 - Blank screen / no power — Flyback transformer failure, the most common CRT failure mode
 
@@ -13011,13 +13015,13 @@ Safety | High voltage (10-15kV) | Low voltage DC |
 
 Our LCD module eliminates all CRT-related failure modes permanently. Plug-and-play replacement, no rewiring or parameter changes needed.
 
-##### Warranty & Service
+##### 质保与服务
 
 2-Year Warranty — Lifetime Technical Support — Worldwide Shipping
 
 Email: info@cncdisplay.com | Phone: +86-13686889647 | WhatsApp
 
-##### Ready to replace your CRT?
+##### 准备替换您的CRT？
 
 $480 — Available to order — Dispatched within 1 business day
 
@@ -13029,6 +13033,8 @@ URL: https://cncdisplay.com/zh/products/fanuc-a02b-0200-c071-lcd-upgrade.html
 Description: FANUC A02B-0200-C071（TATUNG CD14JBS）14 英寸彩色 CRT 转 12.1 英寸 TFT 液晶升级：1024×768，20-pin Honda 直插直用，适配 FANUC 0/0i 系列，2 年质保。
 
 #### FANUC A02B-0200-C071 / TATUNG CD14JBS CRT 转 LCD 升级方案
+
+FANUC A02B-0200-C071 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-FANUC-A02B0200C071 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 A02B-0200-C071 是 FANUC 数控系统配套的14寸彩色CRT显示器（TATUNG 代工型号 CD14JBS）。本LCD替换模块采用12.1寸TFT-LCD工业屏，1024×768分辨率，450cd/m²亮度，直接替换无需修改CNC参数。
 
@@ -13077,6 +13083,8 @@ URL: https://cncdisplay.com/zh/products/fanuc-a61l-0001-0072-lcd-upgrade.html
 Description: FANUC A61L-0001-0072 LCD替换 — 8英寸TFT，即插即用。替换老化A61L-0001-0072 CRT。800×600分辨率。含2年质保。
 
 #### FANUC A61L-0001-0072LCD升级显示器
+
+FANUC A61L-0001-0072 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-FANUC-0072 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 9-inch CRT转TFT-LCD即插即用升级方案，无需修改CNC参数，30分钟安装。
 
@@ -13196,6 +13204,8 @@ Description: FANUC A61L-0001-0074 14 英寸彩色 CRT 转 12.1 英寸 TFT 液晶
 
 #### FANUC A61L-0001-0074LCD升级显示器
 
+FANUC A61L-0001-0074 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-FANUC-0074 提供 12.1英寸工业级TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 14-inch CRT转TFT-LCD 深圳直发，即插即用升级方案，无需修改CNC参数，30分钟安装。
 
 2年质保
@@ -13313,6 +13323,8 @@ Description: FANUC A61L-0001-0076 LCD替换 — 8英寸TFT，即插即用套件�
 
 #### FANUC A61L-0001-0076LCD升级显示器
 
+FANUC A61L-0001-0076 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-FANUC-0076 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 9-inch CRT转TFT-LCD即插即用升级方案，无需修改CNC参数，30分钟安装。
 
 2年质保
@@ -13427,6 +13439,8 @@ URL: https://cncdisplay.com/zh/products/fanuc-a61l-0001-0086-lcd-upgrade.html
 Description: FANUC A61L-0001-0086（MDT-947）LCD替换 — 8英寸TFT，即插即用升级。直接替换CRT，Honda 20针接口。含 2 年质保，1 个工作日内发货。
 
 #### FANUC A61L-0001-0086LCD升级显示器
+
+FANUC A61L-0001-0086 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-FANUC-0086 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 9-inch CRT转TFT-LCD 深圳直发，即插即用升级方案，无需修改CNC参数，30分钟安装。
 
@@ -13549,6 +13563,8 @@ Description: FANUC A61L-0001-0090 LCD升级替换 — 8英寸TFT，直接替换�
 
 #### FANUC A61L-0001-0090LCD升级显示器
 
+FANUC A61L-0001-0090 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-FANUC-0090 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 9-inch CRT转TFT-LCD即插即用升级方案，无需修改CNC参数，30分钟安装。
 
 2年质保
@@ -13665,6 +13681,8 @@ URL: https://cncdisplay.com/zh/products/fanuc-a61l-0001-0092-lcd-upgrade.html
 Description: FANUC A61L-0001-0092（TOTOKU MDT947B-1A / Ozuchi D9MR-10A）LCD替换 — 8英寸TFT，即插即用，兼容FANUC 0/0i/16i/18i系列。无需改线，2年质保。
 
 #### FANUC A61L-0001-0092LCD升级显示器
+
+FANUC A61L-0001-0092 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-FANUC-0092 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 9-inch CRT转TFT-LCD即插即用升级方案，无需修改CNC参数，30分钟安装。
 
@@ -13787,6 +13805,8 @@ Description: FANUC A61L-0001-0093（MDT947B-2B/MDT947B-2A）LCD升级替换方�
 
 #### FANUC A61L-0001-0093LCD升级显示器
 
+FANUC A61L-0001-0093 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-FANUC-0093 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 深圳直发 — 8英寸TFT-LCD即插即用替代方案。无需修改CNC参数，30分钟安装完成。
 
 2年质保
@@ -13795,7 +13815,7 @@ $175 USD
 
 获取报价安装指南
 
-##### Tech Specs: CRT vs Kongto LCD
+##### 技术参数对比：原CRT vs 江图LCD
 
 Spec | Original CRT | Kongto LCD |
 Technology | 9" Monochrome CRT | TFT-LCD Industrial Panel |
@@ -13808,7 +13828,7 @@ Interface | HONDA 20-pin | HONDA 20-pin (compatible) |
 Safety | High voltage (10-15kV) | Low voltage DC 24V |
 Weight | ~1.5kg | ~1.5kg |
 
-##### Compatible Systems
+##### 兼容系统
 
 - FANUC Series 0 / 0-Mate / 0-TMate
 - FANUC 0i-A/B/C/D
@@ -13816,7 +13836,7 @@ Weight | ~1.5kg | ~1.5kg |
 - FANUC OM-D / OM-C
 - All CNC machines with A61L-0001-0093 display
 
-##### Signal Wiring & Pinout (HONDA 20-Pin)
+##### 信号接线与针脚定义 (HONDA 20-Pin)
 
 The A61L-0001-0093 CRT connects via a standard HONDA 20-pin connector. Our LCD replacement module uses the same connector — no rewiring or adapter boards needed. Below is the pin mapping for reference:
 
@@ -13835,7 +13855,7 @@ Pin | Signal | Description | Wire Color (Typical) |
 
 Note: The A61L-0001-0093 uses TTL-level RGB signals (0–5V, not analog 0.7V). Our LCD module accepts both TTL and analog inputs on the same pins, so no signal conversion is needed. If your machine uses a different pin arrangement, refer to our compatibility matrix.
 
-##### Common FANUC A61L-0001-0093 Display Problems
+##### FANUC A61L-0001-0093 常见显示故障
 
 The FANUC A61L-0001-0093 is a 9-inch monochrome CRT display used extensively on FANUC 0-series and 0i-series CNC systems from the 1980s through early 2000s. After 15–30 years of operation, these CRTs develop characteristic failure modes:
 
@@ -13889,11 +13909,11 @@ No. Standard consumer LCD monitors cannot recognize the low-frequency RGB analog
 
 每台模块出厂前逐台测试，提供 2 年质保（覆盖制造缺陷）。订单 1 个工作日内发出。如模块与您的机床不匹配，请联系我们协助确认正确型号。
 
-##### Warranty & Service
+##### 质保与服务
 
 2-Year Warranty - Lifetime Technical Support -
 
-##### Ready to upgrade?
+##### 立即升级
 
 info@cncdisplay.com | +86-13686889647 | WhatsApp
 Contact Us
@@ -13914,6 +13934,8 @@ URL: https://cncdisplay.com/zh/products/fanuc-a61l-0001-0094-lcd-upgrade.html
 Description: FANUC A61L-0001-0094 LCD升级替换 — 12.1英寸TFT，即插即用，无需改参数。800×600，350-450cd/m²。含2年质保，可订购。
 
 #### FANUC A61L-0001-0094LCD升级显示器
+
+FANUC A61L-0001-0094 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-FANUC-0094 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 14-inch CRT转TFT-LCD 深圳直发，即插即用升级方案，无需修改CNC参数，30分钟安装。
 
@@ -14040,6 +14062,8 @@ Description: FANUC A61L-0001-0095 9 英寸彩色 CRT 转 8 英寸 TFT 液晶升�
 
 #### FANUC A61L-0001-0095LCD升级显示器
 
+FANUC A61L-0001-0095 属于 9英寸彩色CRT，江图（Kongto）套件型号 KTO-FANUC-0095 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 9-inch CRT转TFT-LCD 深圳直发，即插即用升级方案，无需修改CNC参数，30分钟安装。
 
 2年质保
@@ -14156,6 +14180,8 @@ URL: https://cncdisplay.com/zh/products/fanuc-a61l-0001-0096-lcd-upgrade.html
 Description: FANUC A61L-0001-0096 14 英寸彩色 CRT 转 12.1 英寸 TFT 液晶升级：800×600，HONDA 20-pin 直插直用，无需转接头或改线，含 2 年质保，1 个工作日内发货。
 
 #### FANUC A61L-0001-0096LCD升级显示器
+
+FANUC A61L-0001-0096 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-FANUC-0096 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 14寸彩色CRT转12.1 TFT-LCD 深圳直发，即插即用升级方案，无需修改CNC参数，30分钟安装。
 
@@ -14275,6 +14301,8 @@ URL: https://cncdisplay.com/zh/products/fanuc-a61l-0001-0097-lcd-upgrade.html
 Description: FANUC A61L-0001-0097 LCD替换 — 12.1英寸TFT，即插即用。与原CRT同接口。800×600。含 2 年质保，1 个工作日内发货。
 
 #### FANUC A61L-0001-0097LCD升级显示器
+
+FANUC A61L-0001-0097 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-FANUC-0097 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 14-inch CRT转TFT-LCD 深圳直发，即插即用升级方案，无需修改CNC参数，30分钟安装。
 
@@ -14618,6 +14646,8 @@ Description: HAAS 28HM-NM4 / 93-5220C 12 寸单色 CRT 转 10.4 寸 TFT 液晶�
 
 #### HAAS 28HM-NM4 / 93-5220C CRT 转 LCD 升级方案
 
+Haas 28HM-NM4 属于 12英寸单色CRT，江图（Kongto）套件型号 KTO-HAAS-28HMNM4 提供 10.4英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 HAAS 28HM-NM4 和 93-5220C 是 HAAS VF 系列数控机床使用的CRT显示器。本LCD替换模块采用10.4寸TFT-LCD工业屏，9-pin接口直接对插。
 
 原显示器 | 12" CRT（HAAS 28HM-NM4 / 93-5220C） |
@@ -14905,6 +14935,8 @@ Description: Mazak 14 英寸 CRT 改 LCD 替换：12.1 英寸 TFT，800×600，3
 
 #### Mazak 14英寸彩色CRTLCD升级显示屏
 
+Mazak DR5614 / C-5470NS 系列 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-MAZ-14IN 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 14英寸彩色CRT转TFT-LCD即插即用升级方案。无需修改CNC参数，15-30分钟安装。
 
 2年质保
@@ -14999,6 +15031,8 @@ Description: Mazak AIQA8DSP40 14 英寸彩色 CRT 转 12.1 英寸 TFT 液晶升�
 
 #### Sharp AIQA8DSP40 14寸彩色CRTLCD升级显示屏
 
+Mazak AIQA8DSP40 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-MAZ-AIQA8DSP40 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 Sharp AIQA8DSP40 14英寸彩色CRT转12.1英寸TFT-LCD即插即用升级方案。专为Mazak AIQA8DSP40设计，兼容Mazatrol T-32/640。3排15针接口（使用10针）直连，无需修改CNC参数，15-30分钟安装。
 
 2年质保
@@ -15084,6 +15118,8 @@ URL: https://cncdisplay.com/zh/products/mazak-c5470ns-lcd-upgrade.html
 Description: Mazak C-5470NS 14 英寸彩色 CRT 转 12.1 英寸 TFT 液晶升级：800×600，3 排 15 针（用 10 针）直插，适用于 Mazatrol M-32，功耗降 60%，2 年质保。
 
 #### Mazak C-5470NS 14寸彩色CRTLCD升级显示屏
+
+Mazak C5470NS 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-MAZ-C5470NS 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 Mazak C-5470NS 14寸彩色CRT转12.1寸TFT-LCD即插即用升级方案。专为Mazatrol M-32/M-PLUS设计。无需修改CNC参数，15-30分钟安装。
 
@@ -15175,6 +15211,8 @@ Description: Hitachi CD1472D1M-2 / Mazak CD1472-D1M 14 寸彩色 CRT 转 12.1 �
 
 #### Hitachi CD1472D1M-2 / Mazak CD1472-D1M CRT 转 LCD 升级方案
 
+Mazak CD1472 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-MAZ-CD1472 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 CD1472-D1M 是 Mazak 数控系统使用的14寸彩色CRT显示器（Totoku 代工）。本LCD替换模块采用12.1寸TFT-LCD工业屏，1024×768分辨率，450cd/m²亮度。
 
 原显示器 | 14" 彩色CRT（Mazak CD1472-D1M / Totoku） |
@@ -15222,6 +15260,8 @@ URL: https://cncdisplay.com/zh/products/mazak-dr5614-lcd-upgrade.html
 Description: Mazak DR5614 14 英寸彩色 CRT 转 12.1 英寸 TFT 液晶升级：800×600，3 排 15 针（用 10 针）直插，功耗 8-12W，适用于 Mazatrol T-32，2 年质保。
 
 #### Mazak 14英寸彩色CRTLCD升级显示屏
+
+Mazak DR5614 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-MAZ-DR5614 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 14英寸彩色CRT转TFT-LCD即插即用升级方案。无需修改CNC参数，15-30分钟安装。
 
@@ -15317,6 +15357,8 @@ Description: Totoku MDT1283B-1A / Mazak MDT-1283-02 12 英寸单色 CRT 转 10.4
 
 #### Mazak MDT1283B-1ALCD升级显示屏
 
+Mazak MDT1283B-1A 属于 12英寸单色CRT，江图（Kongto）套件型号 KTO-MAZ-MDT1283B-1A 提供 10.4英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 12英寸CRT转TFT-LCD即插即用升级方案。无需修改CNC参数，15-30分钟安装。
 
 2年质保
@@ -15402,6 +15444,8 @@ URL: https://cncdisplay.com/zh/products/mitsubishi-bm09df-lcd-upgrade.html
 Description: 三菱BM09DF LCD升级 — 9英寸CRT转LCD，用于三菱M3/M310/C64/M64/E60/M50/M500/M520数控系统。即插即用模组，无需改参数。可订购。
 
 #### Mitsubishi BM09DFLCD升级显示器
+
+Mitsubishi BM09DF 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-MAT-BM09DF 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 Mitsubishi BM09DF 9-inch CRT转TFT-LCD 深圳直发，即插即用升级方案，无需修改CNC参数，30分钟安装。
 
@@ -15526,6 +15570,8 @@ Description: Mazak C3470 14 英寸彩色 CRT 转 12.1 英寸 TFT 液晶升级：
 
 #### Mazak C3470 CRT 转 LCD 升级方案 — 与CD1472D1M同款替换
 
+Mitsubishi C3470 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-MAT-C3470 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 Mazak C3470 是 Mazak 数控系统使用的14寸彩色CRT显示器，与 CD1472D1M 为同款替换方案。本模块采用12.1寸TFT-LCD工业屏，1024×768分辨率，3排15针接口直接对插（使用10针）。
 
 原显示器 | 14" 彩色CRT（Mazak C3470） |
@@ -15574,6 +15620,8 @@ Description: Mazak C-5470NS 14 英寸彩色 CRT 转 12.1 英寸 TFT 液晶升级
 
 #### Mazak C-5470NS CRT 转 LCD 升级方案
 
+Mitsubishi C5470 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-MAT-C5470 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 Mazak C-5470NS 是 Mazak 数控系统使用的CRT显示器。本LCD替换模块采用12.1寸TFT-LCD工业屏。
 
 原显示器 | CRT（Mazak C-5470NS） |
@@ -15621,6 +15669,8 @@ URL: https://cncdisplay.com/zh/products/mitsubishi-eum-1491a-crt-lcd-upgrade.htm
 Description: 三菱EUM-1491A 14英寸彩色CRT改12.1英寸TFT-LCD，沿用原9针D-Sub信号线，800x600，无需修改CNC参数。2年质保，1 个工作日内发货。
 
 #### Mitsubishi EUM-1491A14英寸CRT改LCD显示器
+
+Mitsubishi EUM-1491A 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-MIT-EUM1491A 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 14英寸彩色CRT替换为12.1英寸工业TFT-LCD，沿用原机9针D-Sub信号线，无需转换器，无需修改CNC参数。
 
@@ -15694,6 +15744,8 @@ Description: Mitsubishi FCUA-CT100 9 英寸单色 CRT 转 8 英寸 TFT 液晶升
 
 #### Mitsubishi FCUA-CT100 CRT 转 LCD 升级方案
 
+Mitsubishi FCUA-CT100 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-MAT-FCUA-CT100 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 FCUA-CT100 是 Mitsubishi 数控系统使用的CRT显示器。本LCD替换模块采用8寸TFT-LCD工业屏。
 
 原显示器 | CRT（Mitsubishi FCUA-CT100），铭牌 AC 100V 50-60Hz 0.4A / DC 24V 2.7A |
@@ -15757,6 +15809,8 @@ URL: https://cncdisplay.com/zh/products/mitsubishi-jum-1482-crt-lcd-upgrade.html
 Description: 三菱JUM-1482 14英寸彩色CRT改12.1英寸TFT-LCD，沿用原9针D-Sub信号线，800x600，无需修改CNC参数。2年质保，1 个工作日内发货。
 
 #### Mitsubishi JUM-148214英寸CRT改LCD显示器
+
+Mitsubishi JUM-1482 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-MIT-JUM1482 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 14英寸彩色CRT替换为12.1英寸工业TFT-LCD，原机9针D-Sub信号线直插模块，分辨率提升到800x600，机柜内取消CRT高压部分。
 
@@ -15838,6 +15892,8 @@ Description: Totoku MDT-1283B（Mazak MDT1283B-1A / MDT-1283-02）12寸单色CRT
 
 #### Totoku MDT-1283B CRT转LCD升级方案（Mazak 数控显示器）
 
+Totoku MDT-1283B 属于 12英寸单色CRT，江图（Kongto）套件型号 KTO-MAT-MDT1283B 提供 10.4英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 MDT-1283B 是 Totoku（德土）为 Mazak 数控系统代工的 12 寸单色 CRT 显示器，同款另有 Mitsubishi 12A-VXC 标注。本 LCD 替换模块采用 10.4 寸 TFT-LCD 工业屏，800×600 分辨率，3 排 15 针接口直接对插（使用 6 针）。
 
 原显示器 | 12" 单色 CRT（Totoku MDT-1283B / MDT1283B-1A） |
@@ -15886,6 +15942,8 @@ Description: Mitsubishi MDT925PS 9 寸单色 CRT 转 8 寸 TFT 液晶升级：80
 
 #### Mitsubishi MDT925PS CRT 转 LCD 升级方案
 
+Mitsubishi MDT925PS 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-MAT-MDT925PS 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 Mitsubishi MDT925PS 是9寸单色CRT显示器，用于 Mitsubishi 数控系统。本LCD替换模块采用8寸TFT-LCD工业屏，800×600分辨率，10-pin接口直接对插。
 
 原显示器 | 9" 单色CRT（Mitsubishi MDT925PS） |
@@ -15933,6 +15991,8 @@ URL: https://cncdisplay.com/zh/products/mitsubishi-mdt962b-lcd-upgrade.html
 Description: 三菱MDT962B LCD替换 — 8英寸TFT，直接替换9英寸MELDAS CRT（M3/M310/C64/M64/E60/M50/M500/M520）。即插即用，无需改线。含2年质保。可订购。
 
 #### Mitsubishi MDT962BLCD升级显示器
+
+Mitsubishi MDT962B 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-MAT-MDT962B 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 9-inch CRT转TFT-LCD 深圳直发，即插即用升级方案，无需修改CNC参数，30分钟安装。
 
@@ -16304,6 +16364,8 @@ Description: OKUMA OSP5000 12 寸单色 CRT 转 10.4 寸 TFT 液晶升级：800�
 
 #### OKUMA OSP5000 CRT 转 LCD 升级方案
 
+Okuma OSP5000 属于 12英寸单色CRT，江图（Kongto）套件型号 KTO-OKUMA-OSP5000 提供 10.4英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 OKUMA OSP5000 数控系统使用12寸单色CRT显示器。本LCD替换模块采用10.4寸TFT-LCD工业屏，800×600分辨率，直接替换原CRT，无需更改任何CNC参数。
 
 原显示器 | 12" 单色CRT（OKUMA OSP5000） |
@@ -16350,6 +16412,8 @@ URL: https://cncdisplay.com/zh/products/okuma-osp5020-lcd-upgrade.html
 Description: OKUMA OSP5020 12 寸单色 CRT 转 10.4 寸 TFT 液晶升级：800×600，20-pin Honda 直插直用，适配 OSP5000/5020/7000，10-15 分钟安装，2 年质保。
 
 #### OKUMA OSP5020 CRT 转 LCD 升级方案
+
+Okuma OSP5020 属于 12英寸单色CRT，江图（Kongto）套件型号 KTO-OKUMA-OSP5020 提供 10.4英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 OKUMA OSP5020 数控系统使用12寸单色CRT显示器作为操作界面。本LCD替换模块采用10.4寸TFT-LCD工业屏，800×600分辨率，直接替换原CRT，无需更改任何CNC系统参数。
 
@@ -16398,6 +16462,8 @@ Description: Siemens 6FC3988-7FA20 9 英寸单色 CRT 转 8 英寸 TFT 液晶升
 
 #### Siemens 6FC3988-7FA20 CRT 转 LCD 升级方案
 
+Siemens 6FC3988-7FA20 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-SI-6FC3988 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 6FC3988-7FA20 是 Siemens SINUMERIK 810D/840D、810T/M、820T/M、840C 使用的9寸单色CRT显示器。本LCD替换模块采用8寸TFT-LCD工业屏，800×600分辨率。
 
 原显示器 | 9" 单色CRT（Siemens 6FC3988-7FA20） |
@@ -16444,6 +16510,8 @@ URL: https://cncdisplay.com/zh/products/siemens-sm0901-lcd-upgrade.html
 Description: Siemens SM0901 9 英寸单色 CRT 转 8 英寸 TFT 液晶升级：800×600，双排 16 针直插直用，适用于 SINUMERIK 810M，兼容 NFP 579417 TA，2 年质保。
 
 #### Siemens SM0901LCD升级显示器
+
+Siemens SM0901 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-SI-SM0901 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 Siemens SM0901（NFP 579417 TA）9英寸单色CRT转8英寸TFT液晶升级方案，深圳直发，即插即用，无需修改CNC参数，30分钟安装。兼容SINUMERIK 810M系统。
 
@@ -16564,6 +16632,8 @@ Description: Siemens SM1200 12 寸单色 CRT 转 10.4 寸 TFT 液晶升级：800
 
 #### Siemens SM1200 CRT 转 LCD 升级方案
 
+Siemens SM1200 属于 12英寸单色CRT，江图（Kongto）套件型号 KTO-SI-SM1200 提供 10.4英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 SM1200 是 Siemens SINUMERIK 数控系统使用的12寸单色CRT显示器。本LCD替换模块采用10.4寸TFT-LCD工业屏，800×600分辨率。
 
 原显示器 | 12" 单色CRT（Siemens SM1200） |
@@ -16610,6 +16680,8 @@ URL: https://cncdisplay.com/zh/products/toshiba-d14cm-01a-lcd-upgrade.html
 Description: Toshiba D14CM-01A 14 寸彩色 CRT 转 12.1 寸 TFT 液晶升级，对应 FANUC A61L-0001-0096，兼容 D15CM-01A 同款硬件，即插即用，2 年质保。
 
 #### Toshiba D14CM-01A14英寸CRT转LCD升级
+
+Toshiba D14CM-01A 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-TOS-D14CM01A 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 Toshiba D14CM-01A 14英寸彩色CRT的直接替代方案。与 FANUC A61L-0001-0096、4MDB049G、D15CM-01A 同款硬件。Honda MR-20M 20针接口，真正即插即用。
 
@@ -16785,6 +16857,8 @@ Description: 东芝 D9MM-11A 9 寸 CRT 转 8 寸 TFT 液晶升级，对应 FANUC
 
 #### Toshiba D9MM-11A9英寸CRT转LCD升级
 
+Toshiba D9MM-11A 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-TOS-D9MM11A 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 Toshiba D9MM-11A 9英寸单色CRT的直接替代方案。与 A61L-0001-0093、MDT94B-2B、KF-M7099H、4MDB059G 同款硬件。Honda MR-20M 20针接口，真正即插即用。
 
 2年质保
@@ -16958,6 +17032,8 @@ Description: FANUC A61L-0001-0116 9英寸等离子(PDP)屏改LCD升级方案。�
 
 #### FANUC A61L-0001-0116 LCD升级显示屏
 
+FANUC A61L-0001-0116 属于 9英寸等离子(PDP)屏幕，江图（Kongto）套件型号 KTO-FANUC-0116 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
+
 FANUC A61L-0001-0116 是一种9英寸等离子(PDP)显示模块，用于FANUC数控系统，包括0i、16i、18i和21i系列。注意：该型号为等离子屏，并非CRT。
 
 $350 USD
@@ -16968,7 +17044,7 @@ Get a Quote
 
 View FANUC Series
 
-##### Specifications
+##### 技术规格
 
 Spec | 原显示屏 | Kongto LCD |
 Technology | 9英寸等离子 (PDP) | TFT-LCD Industrial Panel |
@@ -16980,11 +17056,11 @@ Power | DC 24V | DC 24V |
 Interface | Honda MR-20M 20-pin | Honda MR-20M 20-pin (direct compatible) |
 Safety | High voltage (10-15kV) | Low voltage DC |
 
-##### Compatible Systems
+##### 兼容系统
 
 - FANUC 0i, 16i, 18i, 21i Series
 
-##### Common Failure Symptoms
+##### 常见故障现象
 
 - Blank screen / no power — Power supply or driver board failure, the most common failure mode
 
@@ -16996,13 +17072,13 @@ Safety | High voltage (10-15kV) | Low voltage DC |
 
 Our LCD module eliminates all of these failure modes permanently. Plug-and-play replacement, no rewiring or parameter changes needed.
 
-##### Warranty & Service
+##### 质保与服务
 
 2-Year Warranty — Lifetime Technical Support — Worldwide Shipping
 
 Email: info@cncdisplay.com | Phone: +86-13686889647 | WhatsApp
 
-##### Ready to upgrade your display?
+##### 立即升级您的显示器
 
 $350 — Available to order — Dispatched within 1 business day
 
@@ -17014,6 +17090,8 @@ URL: https://cncdisplay.com/zh/products/fanuc-tx-1424ab-lcd-upgrade.html
 Description: FANUC TX-1424AB 14寸彩色CRT转12.1寸LCD升级。与A61L-0001-0074同款方案，即插即用，2年保修。
 
 #### FANUC TX-1424AB CRT 转 LCD 升级方案
+
+FANUC TX-1424AB / A61L-0001-0074 属于 14英寸彩色CRT，江图（Kongto）套件型号 KTO-FANUC-TX1424AB 提供 12.1英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 FANUC TX-1424AB 是 Matsushita（松下）代工的14寸彩色CRT显示器，FANUC 零件号 A61L-0001-0074。本LCD替换模块采用12.1寸TFT-LCD工业屏，800×600分辨率。
 
@@ -17062,6 +17140,8 @@ URL: https://cncdisplay.com/zh/products/matsushita-kf-m7099h-lcd-upgrade.html
 Description: Matsushita KF-M7099H 9寸CRT显示器转8寸TFT-LCD升级方案。与FANUC A61L-0001-0093同款，即插即用，10分钟安装。2年保修。
 
 #### KF-M7099H CRT 转 LCD 升级方案 — Matsushita 数控显示器替换
+
+Matsushita KF-M7099H 属于 9英寸单色CRT，江图（Kongto）套件型号 KTO-MAT-KF 提供 8英寸TFT-LCD液晶屏 替换方案。适用于 CRT 老化、黑屏或显示异常后的整机替换，享 2 年质保。
 
 本替换模块适用于 Matsushita 品牌的 KF-M7099H 9寸单色CRT显示器。与 FANUC A61L-0001-0093 为同款替换方案，采用相同的 8寸 TFT-LCD 工业液晶面板，20-pin Honda 接口直接对插，无需更改任何CNC参数。
 
