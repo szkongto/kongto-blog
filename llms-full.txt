@@ -300,7 +300,7 @@ Every LCD module is tested before dispatch. 2-year warranty on all modules.
 Brand | CRT Models | CNC Systems | LCD Replacement |
 FANUC | A61L-0001-0072 to 0097, D9MM-11A, D14CM-01A | 0, 0i, 16i, 18i, 21i, 6M/6T, OM-D/OT | 14 models |
 Mitsubishi | MDT962B, MDT925PS, BM09DF, FCUA-CT100 | M50, M64, M500, M700, E60 | 8 models |
-Siemens | 6FC3988-7FA20, 6FC5103, SM0901 | SINUMERIK 810, 820, 840D | 4 models |
+Siemens | 6FC3988-7FA20, SM0901, SM1200 | SINUMERIK 810, 820, 840D | 5 models |
 Mazak | CD1472-D1M, C5470NS, DR5614, MDT1283B | Mazatrol M32, M35, T-32, TOSNUC | 6 models |
 Okuma | OSP 5000/5020/7000 | OSP series | 3 models |
 Haas | 28HM-NM4, 93-5220C, 93-5222 | VF, ST, SL series | 4 models |
@@ -827,8 +827,6 @@ info@cncdisplay.com
 Address
 
 Room 404, Building C, Building 2, Shenkeng Comprehensive Building, Henggang Street, Longgang District, Shenzhen 518115, China
-
-Henggang Street Office, Longgang District, Shenzhen, China
 
 🕐
 
@@ -1526,7 +1524,7 @@ Haas CNC CRT to LCD upgrade case study. VF Series, SL Series, EC Series. Plug-an
 ###### Siemens SINUMERIK CRT Black Screen — Diagnosis & LCD Replacement
 
 2026-07-28
-Siemens SINUMERIK 810/820/840 CRT black screen diagnosis. 6FC3988, 6FC5103, SM0901. Monitor LED flash code table with real field failure data from 60+ cases.
+Siemens SINUMERIK 810/820/840 CRT black screen diagnosis. 6FC3988, SM0901, SM1200. Monitor LED flash code table with real field failure data from 60+ cases.
 
 ###### Siemens Sinumerik CRT to LCD Upgrade Guide | 810 820 810D 840D 6FC3988-7FA20 SM0901 579417TA 6FC4600
 
@@ -1801,7 +1799,7 @@ Complete troubleshooting hub covering black screen, dim display, flickering, bur
 
 ###### Siemens CRT to LCD Upgrade Guide — Sinumerik 810T/820T/840C/840D
 
-2026-07-19Replace Siemens 6FC3988-7FA20, 6FC5103, SM0901 and more CRT displays.
+2026-07-19Replace Siemens 6FC3988-7FA20, SM0901, SM1200 and other CRT displays.
 
 ###### Haas CRT Monitor Replacement Guide — VF/SL Series LCD Upgrade
 
@@ -1935,18 +1933,19 @@ not available to order immediately, we confirm the production lead time by email
 
 After dispatch, delivery takes 4-10 business days to the United States, Canada,
 United Kingdom, EU countries, Japan, Korea and Singapore, and 8-20 business days
-to other countries. These are typical transit times. Customs inspection, public holidays and
-local delivery conditions are outside our control and can extend them.
+to Switzerland, Australia, India, Brazil, South Africa and other countries. These are typical
+transit times. Customs inspection, public holidays and local delivery conditions are outside
+our control and can extend them.
 
 ##### 4. Shipping Cost
 
 Shipping is charged by parcel weight and destination. Cost is the destination rate multiplied
 by the chargeable weight, with a minimum chargeable weight of 0.5 kg. The exact amount is
 calculated on the product page with the shipping calculator and shown again before payment. We
-do not offer free shipping. The rate table covers China, United States, Germany, United Kingdom,
-France, Italy, Spain, Netherlands, Belgium, Switzerland, Singapore, Japan, Korea, Australia,
-Canada, Brazil, India and South Africa; other destinations use the standard international rate,
-the same base rate as the United States.
+do not offer free shipping. Rates in USD per kg (minimum chargeable weight 0.5 kg): China $0;
+United States, Canada, United Kingdom, Germany, France, Italy, Spain $22; Netherlands, Belgium
+$20; Switzerland, Australia $25; Singapore, Japan, Korea $15; Brazil $35; India $20; South
+Africa $28; all other destinations $30.
 
 ##### 5. Tracking
 
@@ -2378,7 +2377,7 @@ Kongto General Upgrade Guide | General installation guide for Kongto LCD modules
 Brand | Products | Guides |
 FANUC | A61L series (0072–0097), D9MM, D14CM | A61L Series Guide, Troubleshooting, Cost Comparison |
 Mitsubishi | MDT962B, BM09DF, FCUA-CT100 | MDT962B Guide, BM09DF Guide |
-Siemens | 6FC3988, 6FC5103, SM0901 | Siemens Guide, Cost Factors |
+Siemens | 6FC3988, SM0901, SM1200 | Siemens Guide, Cost Factors |
 Mazak | MDT1283B, CD1472, C5470NS, DR5614 | Mazak Guide, C5470NS Case |
 Haas | 28HM-NM4, 93-5220, 93-5220C | Haas VF Guide |
 Okuma | OSP 500/5000/5020/7000 series | OSP Guide |
@@ -3156,7 +3155,7 @@ TR-120S9C | T-32/M-32 | KTO-TR120 | 9"单色 | 待确认 | DC12V |
 原CRT型号 | 系统兼容 | LCD替代型号 | 屏幕 | 接口 | 供电 |
 6FC3988-7FA20 | SINUMERIK 810/820 | KTO-SI6FC | 8"单色 | 双排16针 | 电源随信号线输入 |
 SM0901 (NFP 579417 TA) | SINUMERIK 810M | KTO-SISM09 | 8"单色 | 双排16针 | 电源随信号线输入 |
-6FC5203-0AD08-1AA0 | 840D/810D | KTO-SI6FC52 | 15"彩色 | VGA | 电源随信号线输入 |
+SM1200 (6FC5221) | 840D Power Line | KTV121 | 12.1"彩色 | 双排16针 | 电源随信号线输入 |
 
 ##### 大隈 Okuma
 
@@ -4124,14 +4123,15 @@ Description: 江图科技配送政策：深圳发货，国际快递，运费按�
 ##### 3. 运输时间
 
 发货后，寄往美国、加拿大、英国、欧盟国家、日本、韩国、新加坡通常为 4-10 个工作日；
-寄往其他国家和地区通常为 8-20 个工作日。以上为常规时效，清关查验、法定假日与当地派送情况
-不在我们控制范围内，可能导致延长。
+寄往瑞士、澳大利亚、印度、巴西、南非及其他国家和地区通常为 8-20 个工作日。以上为常规时效，
+清关查验、法定假日与当地派送情况不在我们控制范围内，可能导致延长。
 
 ##### 4. 运费
 
 运费按包裹重量与目的地计算：目的地费率乘以计费重量，最低计费重量 0.5 公斤。具体金额在产品页的运费计算器中显示，
-并在付款前再次确认。我们不提供免运费服务。费率表覆盖中国、美国、德国、英国、法国、意大利、西班牙、荷兰、比利时、
-瑞士、新加坡、日本、韩国、澳大利亚、加拿大、巴西、印度、南非；其他国家按国际标准费率，与美国同一基础费率。
+并在付款前再次确认。我们不提供免运费服务。费率（美元/公斤，最低计费重量 0.5 公斤）：中国 $0；美国、加拿大、
+英国、德国、法国、意大利、西班牙 $22；荷兰、比利时 $20；瑞士、澳大利亚 $25；新加坡、日本、韩国 $15；巴西 $35；
+印度 $20；南非 $28；其他所有目的地 $30。
 
 ##### 5. 物流跟踪
 
@@ -4273,7 +4273,7 @@ MDT1283B-1A
 
 SM0901 (579417TA)
 
-6FC5103-0AB01
+SM1200
 
 ##### Okuma 大隈
 
@@ -5441,7 +5441,7 @@ Description: Siemens CRT to LCD upgrade — SINUMERIK 810/820/840D, 6FC3988, SM0
 
 #### Siemens CNC Display Solutions
 
-Siemens SINUMERIK display upgrade solutions — 6FC3988, 6FC5103, SM0901 fully compatible
+Siemens SINUMERIK display upgrade solutions — 6FC3988, SM0901, SM1200, 8.4-inch CRT
 
 ##### About Siemens CRT Display Upgrades
 
@@ -5490,7 +5490,7 @@ Siemens 6FC3988-7FA20 industrial display, SINUMERIK system 9-inch monochrome CRT
 
 ###### Siemens SINUMERIK CRT to LCD Upgrade Guide
 
-Full-series guide covering 6FC3988, 6FC5103, 6FC5203, SM0901, SM1200, 8.4" CRT. Direct LCD replacement for all Siemens SINUMERIK controls.
+Guide covering 6FC3988, SM0901, SM1200 and the 8.4" CRT on Siemens SINUMERIK controls.
 
 ###### SINUMERIK 840C CRT to LCD Replacement
 
@@ -19404,7 +19404,7 @@ We do not publish model-level failure percentages. The mix depends on hours of u
 Brand / Model | Warranty | Expected lifespan |
 FANUC A61L-0001-0093 | 2 years | See model datasheet |
 FANUC A61L-0001-0074/0094 | 2 years | See model datasheet |
-Siemens 6FC5103-0AB01 | 2 years | See model datasheet |
+Siemens 6FC3988-7FA20 | 2 years | See model datasheet |
 Mazak MDT1283B | 2 years | See model datasheet |
 Mitsubishi MDT962B | 2 years | See model datasheet |
 HAAS 9-Pin / 28HM-NM4 | 2 years | See model datasheet |
@@ -30410,7 +30410,7 @@ Stock Availability | Dispatched within 1 business day | Varies, may require lead
 Custom Orders | Send requirements; feasibility confirmed before quotation | Standard products only |
 Tech Support | WhatsApp + Email + WeChat | Limited to warranty period |
 Supply Model | Supplier — we source and supply | Reseller |
-Siemens Models Covered | 6FC3988, 6FC5103, 6FC5203, SM0901, SM1200, 8.4" | 810, 840C, 840D, 880, SM1200 |
+Siemens Models Covered | 6FC3988, SM0901, SM1200, 8.4" | 810, 840C, 840D, 880, SM1200 |
 Payment Terms | T/T, PayPal, credit card, Western Union | Credit card, PayPal |
 Shipping Time | 4-10 business days to US, Canada, UK, EU, Japan, Korea, Singapore; 8-20 elsewhere | 5-15 business days |
 
@@ -31632,8 +31632,8 @@ Model | CRT Type | Size | Interface | Power | LCD Size | Price | Compatible Syst
 SM0901 | Monochrome | 9" | 2-row 16-pin | Via signal cable | 8" LCD | $399 | Sinumerik 810, 820 |
 579417TA | Monochrome | 9" | 2-row 16-pin | Via signal cable | 8" LCD | $399 | Sinumerik 810D, 820D |
 6FC4600-0AR04 | Color CRT | 10.4" | 2-row 16-pin | Via signal cable | 10.4" LCD | $399 | Sinumerik 840D sl |
-6FC5103 | Color CRT | 14" | 2-row 16-pin | Via signal cable | 12.1" LCD | $399 | Sinumerik 840C, 840CE |
-6FC5203 | Color CRT | 14" | 2-row 16-pin | Via signal cable | 12.1" LCD | $399 | Sinumerik 840D, 810D |
+6FC5103 | Color CRT | 14" | 2-row 16-pin | Via signal cable | Not supplied | — | Sinumerik 840C, 840CE |
+6FC5203 | Color CRT | 14" | 2-row 16-pin | Via signal cable | Not supplied | — | Sinumerik 840D, 810D |
 SM1200 | Monochrome | 12" | 2-row 16-pin | Via signal cable | 10.4" LCD | $399 | Sinumerik 810T, 820T |
 
 ##### SINUMERIK System Compatibility Guide
@@ -31676,9 +31676,9 @@ The 850 and 880 controls from the 1980s-1990s use the 6FC3988-7FA20 CRT display.
 
 The 6FC3988-7FA20 is a variant used on the larger SINUMERIK 850 and 880 controls. Functionally similar to the 6FC3988 but with slight differences in mounting bracket and cable routing. Our replacement module covers both.
 
-###### 6FC5103-0AB01 — 840C/840CE Color CRT Upgrade
+###### 6FC5103-0AB01 — 840C/840CE Color CRT (Not Supplied)
 
-The 6FC5103-0AB01 is a color CRT used on SINUMERIK 840C/840CE controls.
+The 6FC5103-0AB01 is a color CRT used on SINUMERIK 840C/840CE controls. Kongto does not currently offer a standard kit for this model; send us the nameplate photo and we will confirm whether a compatible module is available.
 
 ###### SM0901 / 579417 TA — Siemens-Indramat Display
 
@@ -31734,7 +31734,7 @@ Power on. LCD displays automatically. Adjust OSD.
 
 Q: Which Siemens SINUMERIK displays do you cover?
 
-A: All common models. See the Cross-Reference table above — we have direct LCD replacements for 6FC3988-7FA20, 6FC5103, 6FC5203, SM0901, SM1200, and the 9" monochrome CRT on SINUMERIK 810 GA.2/810M/810T. If your model isn't listed, contact us with the part number and we'll confirm.
+A: See the Cross-Reference table above — we have direct LCD replacements for 6FC3988-7FA20, SM0901, SM1200, and the 9" monochrome CRT on SINUMERIK 810 GA.2/810M/810T. We do not currently offer 6FC5103 or 6FC5203. If your model isn't listed, contact us with the part number and we'll confirm.
 
 Q: Is it really plug-and-play? No parameter changes?
 
@@ -43267,7 +43267,7 @@ CRT使用超过10,000小时后，荧光粉自然老化导致亮度衰减至初�
 
 - 6FC3988-7FA20 LCD升级 — 用于SINUMERIK 850/880系统，8英寸TFT，双排16针接口
 
-- 6FC5103-0AB01 LCD升级 — 用于SINUMERIK 840C/840CE系统，12.1英寸TFT，双排16针接口
+- SM1200 LCD升级 — 用于SINUMERIK 840D Power Line系统，12.1英寸TFT，双排16针接口
 
 - SM0901-579417-TA LCD升级 — 用于SINUMERIK 802D/810D系统，8英寸单色TFT
 
@@ -46609,11 +46609,11 @@ info@cncdisplay.com | +86-13686889647
 
 ### 西门子CRT转LCD升级指南 | SINUMERIK显示器 | 江图科技
 URL: https://cncdisplay.com/zh/guides/siemens-crt-to-lcd-guide.html
-Description: 西门子Siemens SINUMERIK CRT转LCD升级指南。覆盖6FC5103、6FC3988-7FA20、SM0901等型号，TTL电平RGB信号原生接收，无需信号转换器。
+Description: 西门子Siemens SINUMERIK CRT转LCD升级指南。覆盖6FC3988-7FA20、SM0901、SM1200等型号，TTL电平RGB信号原生接收，无需信号转换器。
 
 #### 西门子 CRT转LCD升级指南
 
-西门子 SINUMERIK 数控系统（810、820、840D、850、880）使用多种CRT显示模块。我们替换最多的型号是 6FC5103-0AB01（2排16针，840C）、6FC3988-7FA20（850/880）以及 SM0901（810M）。
+西门子 SINUMERIK 数控系统（810、820、840D、850、880）使用多种CRT显示模块。我们替换最多的型号是 6FC3988-7FA20（850/880）、SM0901（810M）以及 SM1200。
 
 ###### 信号兼容性
 
@@ -46947,7 +46947,7 @@ Haas机床的CRT组件通常安装在悬臂式外壳内。拧下4颗螺丝，换
 
 ### 西门子CRT转LCD升级指南 | SINUMERIK显示器替换 | 江图科技
 URL: https://cncdisplay.com/zh/knowledge/siemens-crt-to-lcd-upgrade-guide.html
-Description: 西门子SINUMERIK CRT转LCD升级指南。覆盖6FC3988-7FA20、6FC5103、6FC5203、SM0901、SM1200，适用于810T/820T/840C/840D。
+Description: 西门子SINUMERIK CRT转LCD升级指南。覆盖6FC3988-7FA20、SM0901、SM1200，适用于810T/820T/840C/840D。
 
 #### 西门子 CRT转LCD升级指南
 
@@ -46981,7 +46981,7 @@ SM1200 | 12英寸CRT | 810T/820T | 10.4英寸TFT-LCD |
 答：不需要。LCD输出的视频信号与原装CRT相同，无需修改任何参数或软件。
 
 问：如何确认我的西门子显示器型号？
-答：型号印在CRT外壳的标签上。常见型号：6FC3988-7FA20、6FC5103、SM0901。
+答：型号印在CRT外壳的标签上。常见型号：6FC3988-7FA20、SM0901、SM1200。
 
 ###### 需要西门子 LCD 升级？
 

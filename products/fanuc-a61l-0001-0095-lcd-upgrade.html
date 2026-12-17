@@ -459,7 +459,7 @@ function toggleFaq(el) {
 
 var sel = document.getElementById('shippingCountry');
 
-Object.keys(DHL).filter(function(k){return !sel.querySelector('option[value="'+k+'"]');}).forEach(function(k) { var o = document.createElement('option'); o.value = k; o.textContent = DHL[k].name; sel.appendChild(o); });
+Object.keys(typeof DHL !== "undefined" && DHL ? DHL : {}).filter(function(k){return !sel.querySelector('option[value="'+k+'"]');}).forEach(function(k) { var o = document.createElement('option'); o.value = k; o.textContent = DHL[k].name; sel.appendChild(o); });
 
 var qty = 1;
 
@@ -474,6 +474,8 @@ function updateQty() { document.getElementById('qtyDisplay').textContent = qty; 
   let qty = 1, selectedCountry = null, productWeight = 1.5;
 
   function getShipping(zone, totalKg) {
+
+    var z = (typeof DHL !== "undefined" && DHL[zone]) || {rate:30};
 
     return z.rate * Math.max(totalKg, 0.5);
 
@@ -555,7 +557,7 @@ function updateQty() { document.getElementById('qtyDisplay').textContent = qty; 
 
   if (sel) {
 
-    Object.keys(DHL).filter(function(k){return !sel.querySelector('option[value="'+k+'"]');}).forEach(function(k) {
+    Object.keys(typeof DHL !== "undefined" && DHL ? DHL : {}).filter(function(k){return !sel.querySelector('option[value="'+k+'"]');}).forEach(function(k) {
 
       var o = document.createElement('option'); o.value = k; o.textContent = DHL[k].name;
 
@@ -593,7 +595,7 @@ function updateQty() { document.getElementById('qtyDisplay').textContent = qty; 
 
   let qty = 1, selectedCountry = null, productWeight = 1.5;
 
-  var DHL = {"CN":{"name":"China","rate":0},"US":{"name":"United States","rate":22},"DE":{"name":"Germany","rate":22},"GB":{"name":"United Kingdom","rate":22},"FR":{"name":"France","rate":22},"IT":{"name":"Italy","rate":22},"ES":{"name":"Spain","rate":22},"NL":{"name":"Netherlands","rate":20},"BE":{"name":"Belgium","rate":20},"CH":{"name":"Switzerland","rate":25},"SG":{"name":"Singapore","rate":15},"JP":{"name":"Japan","rate":15},"KR":{"name":"S.Korea","rate":15},"AU":{"name":"Australia","rate":25},"CA":{"name":"Canada","rate":22},"BR":{"name":"Brazil","rate":35},"IN":{"name":"India","rate":20},"ZA":{"name":"South Africa","rate":28}};
+  var DHL = {"CN":{"name":"China","rate":0},"US":{"name":"United States","rate":22},"DE":{"name":"Germany","rate":22},"GB":{"name":"United Kingdom","rate":22},"FR":{"name":"France","rate":22},"IT":{"name":"Italy","rate":22},"ES":{"name":"Spain","rate":22},"NL":{"name":"Netherlands","rate":20},"BE":{"name":"Belgium","rate":20},"CH":{"name":"Switzerland","rate":25},"SG":{"name":"Singapore","rate":15},"JP":{"name":"Japan","rate":15},"KR":{"name":"S.Korea","rate":15},"AU":{"name":"Australia","rate":25},"CA":{"name":"Canada","rate":22},"BR":{"name":"Brazil","rate":35},"IN":{"name":"India","rate":20},"ZA":{"name":"South Africa","rate":28},"OT":{"name":"Other","rate":30}};
 
   function getShipping(zone, totalKg) {
 
@@ -679,7 +681,7 @@ function updateQty() { document.getElementById('qtyDisplay').textContent = qty; 
 
   if (sel) {
 
-    Object.keys(DHL).filter(function(k){return !sel.querySelector('option[value="'+k+'"]');}).forEach(function(k) {
+    Object.keys(typeof DHL !== "undefined" && DHL ? DHL : {}).filter(function(k){return !sel.querySelector('option[value="'+k+'"]');}).forEach(function(k) {
 
       var o = document.createElement('option'); o.value = k; o.textContent = DHL[k].name;
 
@@ -723,13 +725,13 @@ function updateQty() { document.getElementById('qtyDisplay').textContent = qty; 
 
   window._productWeight = 1.5;
 
-  window._DHL = {"CN":{"name":"China","rate":0},"US":{"name":"United States","rate":22},"DE":{"name":"Germany","rate":22},"GB":{"name":"United Kingdom","rate":22},"FR":{"name":"France","rate":22},"IT":{"name":"Italy","rate":22},"ES":{"name":"Spain","rate":22},"NL":{"name":"Netherlands","rate":20},"BE":{"name":"Belgium","rate":20},"CH":{"name":"Switzerland","rate":25},"SG":{"name":"Singapore","rate":15},"JP":{"name":"Japan","rate":15},"KR":{"name":"S.Korea","rate":15},"AU":{"name":"Australia","rate":25},"CA":{"name":"Canada","rate":22},"BR":{"name":"Brazil","rate":35},"IN":{"name":"India","rate":20},"ZA":{"name":"South Africa","rate":28}};
+  window._DHL = {"CN":{"name":"China","rate":0},"US":{"name":"United States","rate":22},"DE":{"name":"Germany","rate":22},"GB":{"name":"United Kingdom","rate":22},"FR":{"name":"France","rate":22},"IT":{"name":"Italy","rate":22},"ES":{"name":"Spain","rate":22},"NL":{"name":"Netherlands","rate":20},"BE":{"name":"Belgium","rate":20},"CH":{"name":"Switzerland","rate":25},"SG":{"name":"Singapore","rate":15},"JP":{"name":"Japan","rate":15},"KR":{"name":"S.Korea","rate":15},"AU":{"name":"Australia","rate":25},"CA":{"name":"Canada","rate":22},"BR":{"name":"Brazil","rate":35},"IN":{"name":"India","rate":20},"ZA":{"name":"South Africa","rate":28},"OT":{"name":"Other","rate":30}};
 
   window._getShipping = function(zone, totalKg) {
 
-    var z = window._DHL[zone] || window._DHL["US"];
+    var z = window._DHL[zone] || window._DHL["OT"] || {rate:30};
 
-    return (z ? z.rate : 22) * Math.max(totalKg, 0.5);
+    return (z ? z.rate : 30) * Math.max(totalKg, 0.5);
 
   };
 
