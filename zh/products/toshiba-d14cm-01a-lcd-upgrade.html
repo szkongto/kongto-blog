@@ -403,6 +403,44 @@
 
 
                 <p class="product-price-visible" style="font-size:1.6rem;color:#d00;font-weight:700;margin:0.5rem 0;">$480 <span style="font-size:0.9rem;color:#666;font-weight:400;">USD</span></p>
+
+<div class="static-buy-box" style="margin:14px 0;padding:12px;border:1px solid #e2e8f0;border-radius:8px;background:#fff;">
+<form id="staticBuyForm" method="post" action="/api/checkout" style="margin:0">
+  <input type="hidden" name="sku" value="toshiba-d14cm-01a-lcd-upgrade">
+  <input type="hidden" name="qty" id="staticQty" value="1">
+  <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;">
+    <div><label for="shippingCountry" style="display:block;font-weight:600;font-size:0.9rem;margin-bottom:4px;">发往：</label>
+      <select name="dest" form="staticBuyForm" id="shippingCountry" required aria-required="true" style="padding:8px 12px;border:2px solid #e2e8f0;border-radius:6px;font-size:0.9rem;">
+        <option value="">— 选择 —</option>
+                <option value="CN">China</option>
+                <option value="US">United States</option>
+                <option value="DE">Germany</option>
+                <option value="GB">United Kingdom</option>
+                <option value="FR">France</option>
+                <option value="IT">Italy</option>
+                <option value="ES">Spain</option>
+                <option value="NL">Netherlands</option>
+                <option value="BE">Belgium</option>
+                <option value="CH">Switzerland</option>
+                <option value="SG">Singapore</option>
+                <option value="JP">Japan</option>
+                <option value="KR">S.Korea</option>
+                <option value="AU">Australia</option>
+                <option value="CA">Canada</option>
+                <option value="BR">Brazil</option>
+                <option value="IN">India</option>
+                <option value="ZA">South Africa</option>
+                <option value="OT">Other</option>
+      </select></div>
+    <div><label for="buyerPhone" style="display:block;font-weight:600;font-size:0.9rem;margin-bottom:4px;">电话 <span style="color:#c00">*</span>：</label>
+      <input name="phone" form="staticBuyForm" id="buyerPhone" type="tel" inputmode="tel" autocomplete="tel" required aria-required="true" maxlength="32" placeholder="必填 - 承运商需要联系电话" style="width:180px;padding:8px 12px;border:2px solid #e2e8f0;border-radius:6px;font-size:0.9rem;"></div>
+    <div><button type="submit" class="btn btn-primary" style="background:#ff6b00;color:#fff;border:0;border-radius:6px;padding:12px 28px;font-size:1rem;font-weight:700;cursor:pointer">立即购买 &mdash; <span id="staticPrice">$480.00</span></button></div>
+  </div>
+  <p id="staticBuyError" role="alert" style="display:none;color:#c00;font-size:13px;margin:6px 0 0"></p>
+  <p style="margin:6px 0 0;font-size:13px;color:#555">通过 PayPal 安全结账，支持信用卡 / 借记卡。请先选择收货国家并填写电话。</p>
+</form>
+</div>
+
 <div class="cta-buttons">
 
 
@@ -1574,6 +1612,40 @@
 
 
 
+<script>
+/* staticBuyForm validation */
+(function () {
+  var f = document.getElementById('staticBuyForm');
+  if (!f) return;
+  f.noValidate = true;
+  var zh = (document.documentElement.lang || 'en').toLowerCase().indexOf('zh') === 0;
+  var msgDest = zh ? '请选择收货国家 / 地区。' : 'Please select a shipping country.';
+  var msgPhone = zh ? '请输入带国家代码的电话号码（7-15 位数字）。' : 'Please enter a phone number with country code (7-15 digits).';
+  function show(msg, el) {
+    var e = document.getElementById('staticBuyError');
+    if (e) { e.textContent = msg; e.style.display = 'block'; }
+    if (el && el.focus) el.focus();
+  }
+  function hide() {
+    var e = document.getElementById('staticBuyError');
+    if (e) { e.textContent = ''; e.style.display = 'none'; }
+  }
+  f.addEventListener('submit', function (ev) {
+    var c = document.getElementById('shippingCountry');
+    var p = document.getElementById('buyerPhone');
+    if (!c || !c.value) { ev.preventDefault(); show(msgDest, c); return; }
+    var digits = p ? String(p.value || '').replace(/\D/g, '') : '';
+    if (digits.length < 7 || digits.length > 15) { ev.preventDefault(); show(msgPhone, p); return; }
+  });
+  ['shippingCountry', 'buyerPhone'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) {
+      el.addEventListener('change', hide);
+      el.addEventListener('input', hide);
+    }
+  });
+})();
+</script>
 </body>
 
 

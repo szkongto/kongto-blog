@@ -193,17 +193,36 @@
         <button id="qtyUp" type="button" style="width:32px;height:32px;border:1px solid #ccc;border-radius:4px;background:#fff;font-size:1.2rem;cursor:pointer;">+</button>
       </div></div>
     <div><label style="font-weight:600;font-size:0.9rem;">发往：</label>
-      <select id="shippingCountry" style="padding:8px 12px;border:2px solid #e2e8f0;border-radius:6px;font-size:0.9rem;">
-        <option value="">— 选择 —</option>
+      <select name="dest" form="staticBuyForm" id="shippingCountry" style="padding:8px 12px;border:2px solid #e2e8f0;border-radius:6px;font-size:0.9rem;" required aria-required="true">
+        <option value="">&mdash; 选择 &mdash;</option>
+                <option value="CN">China</option>
+                <option value="US">United States</option>
+                <option value="DE">Germany</option>
+                <option value="GB">United Kingdom</option>
+                <option value="FR">France</option>
+                <option value="IT">Italy</option>
+                <option value="ES">Spain</option>
+                <option value="NL">Netherlands</option>
+                <option value="BE">Belgium</option>
+                <option value="CH">Switzerland</option>
+                <option value="SG">Singapore</option>
+                <option value="JP">Japan</option>
+                <option value="KR">S.Korea</option>
+                <option value="AU">Australia</option>
+                <option value="CA">Canada</option>
+                <option value="BR">Brazil</option>
+                <option value="IN">India</option>
+                <option value="ZA">South Africa</option>
+                <option value="OT">Other</option>
       </select></div>
     <div><label style="font-weight:600;font-size:0.9rem;">总重：</label><span id="totalWeight" style="font-size:1.1rem;font-weight:600;"></span></div>
     <div><label style="font-weight:600;font-size:0.9rem;">运费：</label><span id="shippingCost" style="font-size:1.1rem;font-weight:600;">—</span></div>
     <div><label style="font-weight:600;font-size:0.9rem;">合计：</label><span id="totalCost" style="font-size:1.4rem;font-weight:800;color:#FF6600;">—</span></div>
   </div>
   <div style="margin-top:10px;"><label style="font-weight:600;font-size:0.9rem;">电话 <span style="color:#c00">*</span>：</label>
-    <input id="buyerPhone" type="tel" inputmode="tel" autocomplete="tel" required aria-required="true" maxlength="32" placeholder="必填 - 承运商需要联系电话" style="width:180px;padding:8px 12px;border:2px solid #e2e8f0;border-radius:6px;font-size:0.9rem;" oninput="var e=document.getElementById('ppFormError');if(e){e.style.display='none'}"></div>
+    <input name="phone" form="staticBuyForm" id="buyerPhone" type="tel" inputmode="tel" autocomplete="tel" required aria-required="true" maxlength="32" placeholder="必填 - 承运商需要联系电话" style="width:180px;padding:8px 12px;border:2px solid #e2e8f0;border-radius:6px;font-size:0.9rem;" oninput="var e=document.getElementById('ppFormError');if(e){e.style.display='none'}"></div>
   <div style="margin-top:10px;"><label style="font-weight:600;font-size:0.9rem;">从哪里找到我们？</label>
-    <select id="buyerSource" style="width:180px;padding:8px 12px;border:2px solid #e2e8f0;border-radius:6px;font-size:0.9rem;">
+    <select name="src" form="staticBuyForm" id="buyerSource" style="width:180px;padding:8px 12px;border:2px solid #e2e8f0;border-radius:6px;font-size:0.9rem;">
       <option value="">选填</option>
       <option value="google">Google 搜索</option>
       <option value="bing">Bing / 其他搜索</option>
@@ -212,7 +231,14 @@
       <option value="other">其他</option>
     </select></div>
   <div id="ppFormError" role="alert" style="display:none;color:#c00;font-size:13px;margin:6px 0"></div>
-  <div id="paypal-button-container" class="qty-row"><p class="text-muted-sm-c">支付按钮加载中…</p></div>
+            <form id="staticBuyForm" method="post" action="/api/checkout" style="margin:12px 0">
+            <input type="hidden" name="sku" value="mazak-c5470ns-lcd-upgrade">
+            <input type="hidden" name="qty" id="staticQty" value="1">
+            <button type="submit" class="btn btn-primary" style="background:#ff6b00;color:#fff;border:0;border-radius:6px;padding:12px 28px;font-size:1rem;font-weight:700;cursor:pointer">立即购买 &mdash; <span id="staticPrice">$480.00</span></button>
+            <p id="staticBuyError" role="alert" style="display:none;color:#c00;font-size:13px;margin:6px 0 0"></p>
+            <p style="margin:6px 0 0;font-size:13px;color:#555">通过 PayPal 安全结账，支持信用卡 / 借记卡。请先选择收货国家并填写电话。</p>
+          </form>
+<div id="paypal-button-container" class="qty-row"><p class="text-muted-sm-c">支付按钮加载中…</p></div>
   <p class="hint-sm">🔒 通过 PayPal 安全结账，支持信用卡 / 借记卡。</p>
   <p class="hint-sm">📦 收货地址（街道、城市、邮编）在 PayPal 页面填写；地址或电话不全将延误发货。</p>
 </div>
@@ -275,7 +301,7 @@
 
   var sel = document.getElementById('shippingCountry');
   if (sel) {
-    Object.keys(DHL).forEach(function (k) {
+    Object.keys(DHL).filter(function(k){return !sel.querySelector('option[value="'+k+'"]');}).forEach(function (k) {
       if (k === 'OT') return;
       var o = document.createElement('option');
       o.value = k;
@@ -552,6 +578,56 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire);
   else wire();
+})();
+</script>
+<script>
+/* staticBuyForm validation */
+(function () {
+  var f = document.getElementById('staticBuyForm');
+  if (!f) return;
+  f.noValidate = true;
+  var zh = (document.documentElement.lang || 'en').toLowerCase().indexOf('zh') === 0;
+  var msgDest = zh ? '请选择收货国家 / 地区。' : 'Please select a shipping country.';
+  var msgPhone = zh ? '请输入带国家代码的电话号码（7-15 位数字）。' : 'Please enter a phone number with country code (7-15 digits).';
+  function show(msg, el) {
+    var e = document.getElementById('staticBuyError');
+    if (e) { e.textContent = msg; e.style.display = 'block'; }
+    if (el && el.focus) el.focus();
+  }
+  function hide() {
+    var e = document.getElementById('staticBuyError');
+    if (e) { e.textContent = ''; e.style.display = 'none'; }
+  }
+  f.addEventListener('submit', function (ev) {
+    var c = document.getElementById('shippingCountry');
+    var p = document.getElementById('buyerPhone');
+    if (!c || !c.value) { ev.preventDefault(); show(msgDest, c); return; }
+    var digits = p ? String(p.value || '').replace(/\D/g, '') : '';
+    if (digits.length < 7 || digits.length > 15) { ev.preventDefault(); show(msgPhone, p); return; }
+  });
+  ['shippingCountry', 'buyerPhone'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) {
+      el.addEventListener('change', hide);
+      el.addEventListener('input', hide);
+    }
+  });
+})();
+</script>
+<script>
+/* staticBuyForm qty sync */
+(function () {
+  var q = document.getElementById('staticQty');
+  var d = document.getElementById('qtyDisplay');
+  if (!q || !d) return;
+  var sync = function () {
+    var n = parseInt(String(d.textContent).replace(/\D/g, ''), 10);
+    q.value = String(n >= 1 && n <= 20 ? n : 1);
+  };
+  if (window.MutationObserver) {
+    new MutationObserver(sync).observe(d, { childList: true, characterData: true, subtree: true });
+  }
+  sync();
 })();
 </script>
 </body>

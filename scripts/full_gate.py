@@ -34,6 +34,7 @@ GATES = [
     ("price_consistency",   ["python", "scripts/check_price_consistency.py"],   True),
     ("price_mentions",      ["python", "scripts/check_price_mentions.py"],      True),
     ("checkout_payload",    ["python", "scripts/check_checkout_payload.py"],    True),
+    ("catalog_sync",        ["python", "scripts/check_catalog_sync.py"],       True),
     ("llms_index",          ["python", "scripts/check_llms.py"],                True),
     ("css_comments",        ["python", "scripts/check_css_comments.py"],        True),
     ("cta_links",           ["python", "scripts/check_cta_links.py"],           True),

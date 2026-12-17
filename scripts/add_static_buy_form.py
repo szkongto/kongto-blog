@@ -36,8 +36,45 @@ FORM = '''          <form id="staticBuyForm" method="post" action="/api/checkout
             <input type="hidden" name="sku" value="{sku}">
             <input type="hidden" name="qty" id="staticQty" value="1">
             <button type="submit" class="btn btn-primary" style="background:#ff6b00;color:#fff;border:0;border-radius:6px;padding:12px 28px;font-size:1rem;font-weight:700;cursor:pointer">Buy Now &mdash; <span id="staticPrice">${price}</span></button>
+            <p id="staticBuyError" role="alert" style="display:none;color:#c00;font-size:13px;margin:6px 0 0"></p>
             <p style="margin:6px 0 0;font-size:13px;color:#555">Secure checkout. PayPal account or credit/debit card. Select country and phone above first.</p>
           </form>
+'''
+
+VALIDATION = '''<script>
+/* staticBuyForm validation */
+(function () {
+  var f = document.getElementById('staticBuyForm');
+  if (!f) return;
+  f.noValidate = true;
+  var zh = (document.documentElement.lang || 'en').toLowerCase().indexOf('zh') === 0;
+  var msgDest = zh ? '请选择收货国家 / 地区。' : 'Please select a shipping country.';
+  var msgPhone = zh ? '请输入带国家代码的电话号码（7-15 位数字）。' : 'Please enter a phone number with country code (7-15 digits).';
+  function show(msg, el) {
+    var e = document.getElementById('staticBuyError');
+    if (e) { e.textContent = msg; e.style.display = 'block'; }
+    if (el && el.focus) el.focus();
+  }
+  function hide() {
+    var e = document.getElementById('staticBuyError');
+    if (e) { e.textContent = ''; e.style.display = 'none'; }
+  }
+  f.addEventListener('submit', function (ev) {
+    var c = document.getElementById('shippingCountry');
+    var p = document.getElementById('buyerPhone');
+    if (!c || !c.value) { ev.preventDefault(); show(msgDest, c); return; }
+    var digits = p ? String(p.value || '').replace(/\\D/g, '') : '';
+    if (digits.length < 7 || digits.length > 15) { ev.preventDefault(); show(msgPhone, p); return; }
+  });
+  ['shippingCountry', 'buyerPhone'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) {
+      el.addEventListener('change', hide);
+      el.addEventListener('input', hide);
+    }
+  });
+})();
+</script>
 '''
 
 SYNC = '''<script>
@@ -94,6 +131,11 @@ def patch(src, slug):
     src, n1 = re.subn(r'(<select id="shippingCountry")', lambda m: add_attr(m.group(1), 'dest'), src)
     src, n2 = re.subn(r'(<input id="buyerPhone")', lambda m: add_attr(m.group(1), 'phone'), src)
     src, n3 = re.subn(r'(<select id="buyerSource")', lambda m: add_attr(m.group(1), 'src'), src)
+    src = re.sub(
+        r'(<select[^>]*id="shippingCountry"[^>]*?)(\s*>)',
+        lambda m: m.group(1) + ('' if 'required' in m.group(1) else ' required aria-required="true"') + m.group(2),
+        src, count=1,
+    )
 
     # static country list, so a no-JS browser has something to pick
     src, n4 = re.subn(
@@ -116,7 +158,7 @@ def patch(src, slug):
         'Object.keys(window._DHL).filter(function(k){return !sel.querySelector(\'option[value="\'+k+\'"]\');}).forEach(',
     )
 
-    src = src.replace('</body>', SYNC + '</body>', 1)
+    src = src.replace('</body>', SYNC + VALIDATION + '</body>', 1)
     return src, 'n=%d,%d,%d,%d,%d' % (n1, n2, n3, n4, n5)
 
 

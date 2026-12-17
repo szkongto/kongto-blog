@@ -243,7 +243,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;l
 
             <div><label class="th-bold">Ship to:</label>
 
-              <select name="dest" form="staticBuyForm" id="shippingCountry" class="qty-input">
+              <select name="dest" form="staticBuyForm" id="shippingCountry" class="qty-input" required aria-required="true">
 
                 <option value="">&mdash; Select &mdash;</option>
                 <option value="CN">China</option>
@@ -302,6 +302,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;l
             <input type="hidden" name="qty" id="staticQty" value="1">
             <button type="submit" class="btn btn-primary" style="background:#ff6b00;color:#fff;border:0;border-radius:6px;padding:12px 28px;font-size:1rem;font-weight:700;cursor:pointer">Buy Now &mdash; <span id="staticPrice">$175.00</span></button>
             <p style="margin:6px 0 0;font-size:13px;color:#555">Secure checkout. PayPal account or credit/debit card. Select country and phone above first.</p>
+            <p id="staticBuyError" role="alert" style="display:none;color:#c00;font-size:13px;margin:6px 0 0"></p>
           </form>
 <div id="paypal-button-container" class="qty-row"><p class="text-muted-sm-c">Payment button loading...</p></div>
 
@@ -917,6 +918,40 @@ function toggleFaq(el) {
     new MutationObserver(sync).observe(d, { childList: true, characterData: true, subtree: true });
   }
   sync();
+})();
+</script>
+<script>
+/* staticBuyForm validation */
+(function () {
+  var f = document.getElementById('staticBuyForm');
+  if (!f) return;
+  f.noValidate = true;
+  var zh = (document.documentElement.lang || 'en').toLowerCase().indexOf('zh') === 0;
+  var msgDest = zh ? '请选择收货国家 / 地区。' : 'Please select a shipping country.';
+  var msgPhone = zh ? '请输入带国家代码的电话号码（7-15 位数字）。' : 'Please enter a phone number with country code (7-15 digits).';
+  function show(msg, el) {
+    var e = document.getElementById('staticBuyError');
+    if (e) { e.textContent = msg; e.style.display = 'block'; }
+    if (el && el.focus) el.focus();
+  }
+  function hide() {
+    var e = document.getElementById('staticBuyError');
+    if (e) { e.textContent = ''; e.style.display = 'none'; }
+  }
+  f.addEventListener('submit', function (ev) {
+    var c = document.getElementById('shippingCountry');
+    var p = document.getElementById('buyerPhone');
+    if (!c || !c.value) { ev.preventDefault(); show(msgDest, c); return; }
+    var digits = p ? String(p.value || '').replace(/\D/g, '') : '';
+    if (digits.length < 7 || digits.length > 15) { ev.preventDefault(); show(msgPhone, p); return; }
+  });
+  ['shippingCountry', 'buyerPhone'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) {
+      el.addEventListener('change', hide);
+      el.addEventListener('input', hide);
+    }
+  });
 })();
 </script>
 </body>

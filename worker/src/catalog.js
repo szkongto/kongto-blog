@@ -127,7 +127,7 @@ export default {
   "title": "HAAS 9-pin Mono CRT to 8-inch LCD Upgrade | VF Series CNC Display"
  },
  "heidenhain-bc110-lcd-upgrade": {
-  "price": 299.0,
+  "price": 480.0,
   "weight": 1.5,
   "title": "HEIDENHAIN BC110 9-inch CRT to LCD Replacement | TNC Controller Display"
  },
