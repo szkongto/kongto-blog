@@ -619,3 +619,10 @@
 # 短版 301 到长版；zh 孪生同样合并，两个 URL 都保留别删（站内已有多处链接）
 /posts/faq_20260501_FANUC_0idisplay_faq.html /posts/FANUC_0i_System_Display_FAQ_Solutions.html 301
 /zh/posts/fanuc-0i-display-faq-zh.html /zh/posts/fanuc-0i-display-faq-solutions-zh.html 301
+
+# 2026-12-18 Hidden Merchant Center auto-discovered product URLs now 404 -> live product pages
+/products/kto-maz-aiqa8dsp40.html /products/mazak-aiqa8dsp40-lcd-upgrade.html 301
+/products/kto-haas-28hmnm4.html /products/haas-28hm-nm4-lcd-upgrade.html 301
+/products/kto-maz-dr5614.html /products/mazak-dr5614-lcd-upgrade.html 301
+/products/kto-maz-c5470ns.html /products/mazak-c5470ns-lcd-upgrade.html 301
+/products/bruce-systems-6_6inch-lcd-upgrade.html /products/bruce-systems-6.6inch-lcd-upgrade.html 301
