@@ -59,6 +59,13 @@ OVERRIDES = {
         '/products/num-760-crt-lcd-upgrade.html', 'manual:case-single-model'),
     'posts/case-panasonic-9inch-green-crt-lcd-upgrade.html': (
         '/products/panasonic-9inch-green-crt-lcd-upgrade.html', 'manual:case-single-model'),
+    # 2026-12-25 用户要求：OSP7000 文章单开，不复用 OSP5000/5020 文章。
+    # 标题只点名 OSP7000，产品页 slug 与之一一对应。
+    'posts/okuma-osp7000-crt-to-lcd-upgrade-guide.html': (
+        '/products/okuma-osp7000-crt-lcd-upgrade.html', 'manual:single-model'),
+    # 5000/5020 共用指南覆盖两个型号，不落单一产品页，导询价页。
+    'posts/okuma-osp-crt-to-lcd-upgrade-guide.html': (
+        '/quote.html', 'manual:two-model-guide'),
 }
 
 # 无型号文章的落点：询价页。
