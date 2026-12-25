@@ -63,9 +63,24 @@ OVERRIDES = {
     # 标题只点名 OSP7000，产品页 slug 与之一一对应。
     'posts/okuma-osp7000-crt-to-lcd-upgrade-guide.html': (
         '/products/okuma-osp7000-crt-lcd-upgrade.html', 'manual:single-model'),
-    # 5000/5020 共用指南覆盖两个型号，不落单一产品页，导询价页。
+    # 5000/5020 共用指南覆盖两个型号：CSV 仍记 /quote.html，顶部 CTA 由 MULTI_TARGETS 管双按钮。
     'posts/okuma-osp-crt-to-lcd-upgrade-guide.html': (
         '/quote.html', 'manual:two-model-guide'),
+    # 2026-12-25 用户要求：标题点名 D15CM 的单型号指南，Buy Now / 页头 Get Quote 落到 D15CM 产品页。
+    'posts/toshiba-d15cm-crt-to-lcd-upgrade-guide.html': (
+        '/products/toshiba-d15cm-lcd-upgrade.html', 'manual:single-model'),
+}
+
+# 共用指南点名多个具体型号时，顶部买按钮必须每个型号一个产品页链接（2026-12-25）。
+MULTI_TARGETS = {
+    'posts/okuma-osp-crt-to-lcd-upgrade-guide.html': (
+        ('/products/okuma-osp5000-lcd-upgrade.html', 'Buy OSP5000'),
+        ('/products/okuma-osp5020-lcd-upgrade.html', 'Buy OSP5020'),
+    ),
+    'posts/article_20260508_Okuma_5000_5020_CRT_LCD.html': (
+        ('/products/okuma-osp5000-lcd-upgrade.html', 'Buy OSP5000'),
+        ('/products/okuma-osp5020-lcd-upgrade.html', 'Buy OSP5020'),
+    ),
 }
 
 # 无型号文章的落点：询价页。

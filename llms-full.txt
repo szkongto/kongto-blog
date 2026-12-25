@@ -25426,7 +25426,7 @@ Description: Okuma 5000/5020 CRT to LCD replacement guide. Plug-and-play retrofi
 
 #### Okuma 5000/5020 CRT to LCD Replacement Guide: Plug-and-Play Retrofit Without Modification
 
-Buy Now →
+Buy OSP5000 → Buy OSP5020 →
 
 Published: May 8, 2026 | Category: Okuma LCD Retrofit
 
@@ -30093,8 +30093,8 @@ The CRT assembly in Haas machines is typically mounted in a swing-arm enclosure.
 
 CRT Part # | HAAS Machine | Display Type | Connector | Kongto LCD |
 
-28HM-NM4 (Hitachi) | VF-1, VF-2, VF-3, SL-10, SL-20 | 9-inch monochrome CRT (amber or green) | 9-pin D-sub | $380 |
-93-5220C (HAAS original) | VF-4, VF-5, VF-6, HS-1, HS-2 | 9-inch monochrome CRT (amber) | 9-pin D-sub | $380 |
+28HM-NM4 (Hitachi) | VF-1, VF-2, VF-3, SL-10, SL-20 | 12-inch monochrome CRT (amber or green) | 9-pin D-sub | $380 |
+93-5220C (HAAS original) | VF-4, VF-5, VF-6, HS-1, HS-2 | 12-inch monochrome CRT (amber) | 9-pin D-sub | $380 |
 12-inch CRT variant | VF-7, VF-8, large-frame machines | 12-inch monochrome CRT (white phosphor) | 9-pin D-sub | $380 |
 
 ##### Symptom Diagnosis Table
@@ -31048,7 +31048,7 @@ Description: Okuma OSP5000 and OSP5020 CRT to LCD upgrade guide. 12-inch monochr
 
 Kongto kit model: KTO-OKUMA-OSP5000. Replaces the Okuma OSP5000, a 12-inch monochrome CRT, with a 10.4-inch TFT-LCD panel.
 
-Buy Now →
+Buy OSP5000 → Buy OSP5020 →
 
 Published: June 27, 2026 | Author: szkongto01
 

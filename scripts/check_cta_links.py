@@ -72,11 +72,30 @@ def main():
             continue
         if not target_exists(url):
             problems.append('%s: 目标页不存在 %s' % (rel, url))
+        multi = apm.MULTI_TARGETS.get(rel)
+        if multi:
+            for turl, _label in multi:
+                if not target_exists(turl):
+                    problems.append('%s: 型号按钮目标页不存在 %s' % (rel, turl))
         text = open(rel, encoding='utf-8').read()
 
         blocks = BLOCK_RE.findall(text)
         if len(blocks) != 1:
             problems.append('%s: cluster-cta mt-11 块 %d 个（应为 1）' % (rel, len(blocks)))
+        elif multi:
+            expected = ('<p class="cluster-cta mt-11">'
+                        + ' '.join('<a href="%s" class="btn-orange">%s &rarr;</a>' % (t, lbl)
+                                   for t, lbl in multi)
+                        + '</p>')
+            if ' '.join(blocks[0].split()) != expected:
+                problems.append('%s: 多型号按钮不符标准: %s' % (rel, blocks[0][:160]))
+            h1 = H1_END_RE.search(text)
+            pos = text.find(blocks[0])
+            if h1 and pos < h1.end():
+                problems.append('%s: 按钮不在标题下方' % rel)
+            if any(s < pos < e for s, e in hero_ranges(text)):
+                problems.append('%s: 按钮嵌在 .article-hero 里（::before 覆盖层会吃掉点击），'
+                                '应移到 hero 结束之后、正文开始之前' % rel)
         else:
             m = CTA_RE.fullmatch(blocks[0].strip())
             if not m:
@@ -91,9 +110,10 @@ def main():
                 problems.append('%s: 按钮嵌在 .article-hero 里（::before 覆盖层会吃掉点击），'
                                 '应移到 hero 结束之后、正文开始之前' % rel)
 
+        want_orange = len(multi) if multi else 1
         n_orange = text.count('class="btn-orange"')
-        if n_orange != 1:
-            problems.append('%s: btn-orange %d 个（应为 1）' % (rel, n_orange))
+        if n_orange != want_orange:
+            problems.append('%s: btn-orange %d 个（应为 %d）' % (rel, n_orange, want_orange))
 
         if OLD_BTN_RE.search(text):
             problems.append('%s: 残留旧按钮文案/类名' % rel)
