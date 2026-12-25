@@ -606,7 +606,7 @@ Mitsubishi | MDT962B | KTO-MAT-MDT962B | 8" TFT-LCD | 10-Pin | AC 100-240V | $19
 Siemens | 6FC3988 | KTO-SI-6FC3988 | 8" TFT-LCD | 2-row 16-pin | Via signal cable | $399 |
 Mazak | MDT1283B | KTO-MAZ-MDT1283B-1A | 10.4" TFT-LCD | 3-row 15-pin | AC 100-240V | $350 |
 Haas | VF-9" CRT | KTO-HAAS-9PINMONO | 9" TFT-LCD | 9-Pin D-Sub | DC12V | $380 |
-Okuma | OSP 5000 | KTO-OKUMA-OSP5000 | 9" TFT-LCD | 14-Pin | DC24V | $350 |
+Okuma | OSP 5000 | KTO-OKUMA-OSP5000 | 9" TFT-LCD | 14-Pin | DC24V | $380 |
 
 Note: Siemens 6FC3988 is powered through the signal cable, unlike other brands' DC24V. Haas VF 9" CRT uses DC12V with 9-Pin D-Sub. Confirm your CNC brand and power supply before ordering.
 
@@ -1854,7 +1854,8 @@ Siemens | SM0901 | KTO-SI-SM0901 | $399 | LCD module + bracket + cable |
 Mazak | CD1472-D1M | KTO-MAZ-CD1472 | $350 | LCD module + bracket + cable |
 Mazak | C5470NS | KTO-MAZ-C5470NS | $480 | LCD module + bracket + cable |
 Mazak | DR5614 | KTO-MAZ-DR5614 | $350 | LCD module + bracket + cable |
-Okuma | OSP 5000/5020 | KTO-OKUMA-OSP5000 | $350 | LCD module + bracket + cable |
+Okuma | OSP 5000/5020 | KTO-OKUMA-OSP5000 | $380 | LCD module + bracket + cable |
+Okuma | OSP7000 (CRT version only) | KTO-OKUMA-OSP7000 | $420 | LCD module + bracket + cable |
 Haas | VF/ST/SL Series | KTO-HAAS-9PINMONO | $380 | LCD module + bracket + cable |
 
 ##### Volume Discounts
@@ -2160,19 +2161,19 @@ Label reads 579417-TA? Original label cross-reference
 
 9" mono CRT to 8.4" LCD $349
 
-##### Okuma All models $450
+##### Okuma OSP5000 / OSP5020 $380 · OSP7000 $420
 
 ###### OSP5000
 
-LCD upgrade for OSP5000 control $450
+LCD upgrade for OSP5000 control $380
 
 ###### OSP5020
 
-LCD upgrade for OSP5020 control $450
+LCD upgrade for OSP5020 control $380
 
 ###### OSP7000
 
-OSP7000 control — contact us for a compatible alternative
+LCD upgrade for OSP7000 control (CRT version only) $420
 
 ##### Matsushita
 
@@ -5359,7 +5360,7 @@ Every module is tested before shipping and carries a 2-year warranty against man
 
 ### Okuma CRT to LCD Replacement | OSP5000/7000 Upgrade | Kongto
 URL: https://cncdisplay.com/brands/OKUMA.html
-Description: Okuma CRT to LCD replacement — OSP500L-G, OSP5000, OSP5020, OSP7000. Plug-and-play, no rewiring. $350, 2-year warranty, ships in 1 business day.
+Description: Okuma CRT to LCD replacement — OSP500L-G, OSP5000, OSP5020, OSP7000. Plug-and-play, no rewiring. From $380, 2-year warranty, ships in 1 business day.
 
 ← Back to Home
 
@@ -5385,14 +5386,14 @@ Get Okuma Upgrade Quote →
 
 ##### OKUMA LCD Upgrade Products
 
-Okuma OSP CRT LCD
-$350 - MDT-1005 / 5000/5020/7000
+Okuma OSP5000 LCD
+$380 - 12" Mono CRT Replacement
 
-OKUMA 12" CRT → LCD
-$350 - Color CRT Replacement
+OKUMA OSP5020 12" CRT → LCD
+$380 - Direct Fit Upgrade
 
-OKUMA 14" CRT → LCD
-$350 - Direct Fit Upgrade
+OKUMA OSP7000 12" CRT → LCD
+$420 - CRT Version Only
 
 ##### All OKUMA Solutions
 
@@ -11632,7 +11633,7 @@ Okuma OSP5000 is a 12-inch monochrome CRT. Kongto kit model KTO-OKUMA-OSP5000 re
 Okuma OSP5000 12-inch monochrome CRT to 10.4-inch TFT-LCD upgrade. Plug-and-play. Dispatched within 1 business day.
 View Specs & Guide
 
-$350
+$380
 
 USD
 
@@ -11725,7 +11726,7 @@ Quality testing process
 
 ##### Ready to replace your CRT?
 
-$350 — Dispatched within 1 business day
+$380 — Dispatched within 1 business day
 
 ##### OKUMA OSP — Related Resources
 
@@ -11749,7 +11750,7 @@ Okuma OSP5020 is a 12-inch monochrome CRT. Kongto kit model KTO-OKUMA-OSP5020 re
 Okuma OSP5020 12-inch CRT to 10.4-inch TFT-LCD replacement. Plug-and-play.
 View Specs & Guide
 
-$350
+$380
 
 USD
 
@@ -11860,7 +11861,7 @@ Quality testing process
 
 ##### Ready to replace your CRT?
 
-$350 — Dispatched within 1 business day
+$380 — Dispatched within 1 business day
 
 ##### KTO-OKUMA-OSP5020 — related Kongto LCD kits
 
@@ -11880,11 +11881,24 @@ Okuma OSP7000 is a 12-inch monochrome CRT. Kongto kit model KTO-OKUMA-OSP7000 re
 Okuma OSP7000 12-inch monochrome CRT to 10.4-inch TFT-LCD upgrade. Compatible with Okuma OSP7000 systems.
 View Specs & Guide
 
-Not currently available. Contact us for a compatible alternative.
+Before you buy — CRT version only. Okuma OSP7000 systems were supplied with either an LCD or a CRT display. This kit applies only to OSP7000 systems with the original CRT display. CRT displays come in several specifications and use different signal connectors. Contact us with a photo of your display or nameplate before ordering so we can confirm the signal interface.
+
+$420
+
+USD
+
+✔️ 2-Year Warranty
 
 ##### About the OSP7000-CRT Display
 
 The OSP7000 control was fitted with a 12-inch monochrome CRT showing 640x480. The display takes AC 100-240V from the cabinet and uses the machine's existing signal cable and mounting points. The replacement is a 10.4-inch TFT panel at 800x600 and 400 cd/m², also rated AC 100-240V, weighing about 3.5 kg.
+
+##### OSP7000 Photos: CRT Display, Signal Input and Replacement LCD
+
+Adapter board marked VIDEO IN / TTL INPUT with the green cable and D-sub connector.
+Original Okuma CRT running on an OH-OSP-HMC control before the upgrade.
+Replacement LCD module rear label: Industrial LCD Display, OKUMA Colour Monitor, OSP 5020 / 5000 / 7000, AC 100-240V 0.2A.
+Second original Okuma CRT display running on an OH-OSP-HMC control.
 
 ##### One Display Across the OSP Range
 
@@ -11951,6 +11965,10 @@ Will Okuma parameters or programs change?
 
 No. Only the display is replaced, so parameters and part programs remain as they are.
 
+Does this upgrade fit every Okuma OSP7000?
+
+No. OSP7000 systems were supplied with either an LCD or a CRT display. This kit fits only OSP7000 systems with the original CRT display. CRT versions use several display models with different signal interfaces, so contact us with a photo of your display or nameplate before ordering to confirm the interface.
+
 ##### Warranty & Service
 
 2-Year Warranty — Technical Support — Worldwide Shipping
@@ -11967,7 +11985,7 @@ Quality testing process
 
 ##### Ready to replace your CRT?
 
-This model is not currently available. Send us your nameplate photo and we will suggest a compatible alternative.
+$420 — Dispatched within 1 business day
 
 
 ### Panasonic 9-inch Green CRT to LCD Upgrade | Kongto
@@ -16392,7 +16410,7 @@ OKUMA OSP5000 数控系统使用12寸单色CRT显示器。本LCD替换模块采�
 安装时间 | 视现场情况，无需更改CNC参数 |
 保修 | 2年保修 + 技术支持 |
 
-$350 USD
+$380 USD
 
 获取报价 →
 全球快递
@@ -16441,7 +16459,7 @@ OKUMA OSP5020 数控系统使用12寸单色CRT显示器作为操作界面。本L
 安装时间 | 视现场情况，无需更改CNC参数 |
 保修 | 2年保修 + 技术支持 |
 
-$350 USD
+$380 USD
 
 获取报价 →
 全球快递
@@ -31014,7 +31032,7 @@ A: Installation is a direct swap. Plug-and-play with the original 10-pin cable a
 
 ### Okuma OSP CRT to LCD Upgrade Guide | OSP5000 5020 7000
 URL: https://cncdisplay.com/posts/okuma-osp-crt-to-lcd-upgrade-guide.html
-Description: Okuma OSP CRT to LCD upgrade guide. Covers OSP500L-G MDT-1005, 5000/5020 mono, 7000 colour monitors. 12-inch and 14-inch CRT replacement at $350.
+Description: Okuma OSP CRT to LCD upgrade guide. Covers OSP500L-G MDT-1005, 5000/5020 mono, 7000 colour monitors. 12-inch and 14-inch CRT replacement from $380.
 
 #### Okuma OSP CRT to LCD Upgrade Guide
 
@@ -31028,15 +31046,15 @@ Okuma OSP (Okuma Specialized Platform) controls the company's renowned CNC lathe
 
 This guide covers monochrome and color CRT replacements for Okuma machines, with specifications for MDT-1005 and related models.
 
-⚠️ Quick Answer: Okuma OSP5000/OSP5020/OSP7000 12-inch monochrome CRTs are replaced with 10.4-inch industrial TFT-LCD modules. Direct replacement, plug-and-play, no parameter changes. $350 outright. 2-year warranty.
+⚠️ Quick Answer: Okuma OSP5000/OSP5020/OSP7000 12-inch monochrome CRTs are replaced with 10.4-inch industrial TFT-LCD modules. Direct replacement, plug-and-play, no parameter changes. $380 (OSP5000 / OSP5020) or $420 (OSP7000) outright. 2-year warranty.
 
 ##### Okuma CRT Model Cross-Reference
 
 CRT Model | Type | Size | Interface | LCD | Price | Compatible OSP |
 MDT-1005 | Monochrome | 12" | 14-pin | 12.1" LCD | $350 | OSP500L-G |
-Okuma 5000 CRT | Monochrome | 12" | 14-pin | 12.1" LCD | $350 | OSP5000, 5020 |
-Okuma 5020 CRT | Monochrome | 12" | 14-pin | 12.1" LCD | $350 | OSP5020 |
-Okuma 7000 CRT | Color CRT | 14" | 20-pin | 12.1" LCD | $350 | OSP7000 |
+Okuma 5000 CRT | Monochrome | 12" | 14-pin | 12.1" LCD | $380 | OSP5000, 5020 |
+Okuma 5020 CRT | Monochrome | 12" | 14-pin | 12.1" LCD | $380 | OSP5020 |
+Okuma 7000 CRT | Monochrome CRT | 12" | Confirm with us | 10.4" LCD | $420 | OSP7000 |
 
 ##### Specification Comparison
 
@@ -31099,7 +31117,7 @@ A: Okuma OSP500L-G, OSP5000, OSP5020, and OSP7000 series controls are all compat
 
 Q: What is the price for Okuma LCD upgrade?
 
-A: Okuma CRT to LCD upgrade is $350. Outright sale, no core exchange required. 2-year warranty.
+A: Okuma CRT to LCD upgrade is $380 for OSP5000 and OSP5020, and $420 for the OSP7000 CRT version. Outright sale, no core exchange required. 2-year warranty.
 
 Q: What interface does Okuma OSP use?
 
@@ -31109,9 +31127,9 @@ A: Okuma OSP CRTs use a 14-pin or 20-pin connector depending on the model. Our L
 
 All Okuma display models we cover — click for specs, pricing, and ordering.
 
-OSP5020 CRT | 12" to 12.1" TFT $350 |
-OSP5000 LCD | 12" to 10.4" TFT $350 |
-OSP7000 CRT | 14" to 12.1" TFT $350 |
+OSP5020 CRT | 12" to 12.1" TFT $380 |
+OSP5000 LCD | 12" to 10.4" TFT $380 |
+OSP7000 CRT | 12" to 10.4" TFT $420 |
 
 
 ### Siemens 810T/820T CRT to LCD Upgrade Guide | 6FC3988

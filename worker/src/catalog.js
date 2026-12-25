@@ -237,14 +237,19 @@ export default {
   "title": "NUM 760 CRT to LCD Replacement — MVB 241 NU Display Upgrade"
  },
  "okuma-osp5000-lcd-upgrade": {
-  "price": 350.0,
+  "price": 380.0,
   "weight": 3.5,
   "title": "OKUMA OSP5000 12-inch CRT to LCD Upgrade | OSP5000 CRT LCD Replacement"
  },
  "okuma-osp5020-lcd-upgrade": {
-  "price": 350.0,
+  "price": 380.0,
   "weight": 3.5,
   "title": "OKUMA OSP5020 12-inch CRT to LCD Upgrade | OSP5020 LCD Upgrade CNC"
+ },
+ "okuma-osp7000-crt-lcd-upgrade": {
+  "price": 420.0,
+  "weight": 3.5,
+  "title": "OKUMA OSP7000 Monitor Replacement | 12-inch CRT to LCD Upgrade"
  },
  "panasonic-9inch-green-crt-lcd-upgrade": {
   "price": 265.0,
