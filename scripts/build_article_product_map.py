@@ -69,6 +69,13 @@ OVERRIDES = {
     # 2026-12-25 用户要求：标题点名 D15CM 的单型号指南，Buy Now / 页头 Get Quote 落到 D15CM 产品页。
     'posts/toshiba-d15cm-crt-to-lcd-upgrade-guide.html': (
         '/products/toshiba-d15cm-lcd-upgrade.html', 'manual:single-model'),
+    # 2026-12-25 同类检查：正文 kit-fact 点名单一型号且产品页存在。
+    'posts/haas-vf-series-crt-monitor-troubleshooting-lcd-upgrade-guide.html': (
+        '/products/haas-28hm-nm4-lcd-upgrade.html', 'manual:single-model'),
+    'posts/How_to_Retrofit_FANUC_CRT_to_LCD_Kongto_Case_Study.html': (
+        '/products/fanuc-a61l-0001-0093-lcd-upgrade.html', 'manual:single-model'),
+    'posts/article_20260615_Mitsubishi_CRT_vs_LCD_Comparison.html': (
+        '/products/mitsubishi-mdt962b-lcd-upgrade.html', 'manual:single-model'),
 }
 
 # 共用指南点名多个具体型号时，顶部买按钮必须每个型号一个产品页链接（2026-12-25）。
@@ -80,6 +87,19 @@ MULTI_TARGETS = {
     'posts/article_20260508_Okuma_5000_5020_CRT_LCD.html': (
         ('/products/okuma-osp5000-lcd-upgrade.html', 'Buy OSP5000'),
         ('/products/okuma-osp5020-lcd-upgrade.html', 'Buy OSP5020'),
+    ),
+    'posts/siemens-810t-820t-crt-lcd-upgrade-guide.html': (
+        ('/products/siemens-6fc3988-7fa20-lcd-upgrade.html', 'Buy 6FC3988'),
+        ('/products/siemens-sm0901-lcd-upgrade.html', 'Buy SM0901'),
+    ),
+    'posts/mazak-mazatrol-crt-to-lcd-upgrade-guide.html': (
+        ('/products/mazak-mdt1283b-lcd-upgrade.html', 'Buy MDT1283B'),
+        ('/products/mazak-cd1472-lcd-upgrade.html', 'Buy CD1472'),
+    ),
+    'posts/mazak-monitor-blank-screen-fix.html': (
+        ('/products/mazak-cd1472-lcd-upgrade.html', 'Buy CD1472'),
+        ('/products/mazak-dr5614-lcd-upgrade.html', 'Buy DR5614'),
+        ('/products/mazak-mdt1283b-lcd-upgrade.html', 'Buy MDT1283B'),
     ),
 }
 

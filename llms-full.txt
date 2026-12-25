@@ -29899,7 +29899,7 @@ This comprehensive guide covers everything you need to know: how to diagnose CRT
 
 ⚠️ Quick Answer: The direct drop-in LCD replacement for HAAS 28HM-NM4 / 93-5220C / 93-5220 is a 12.1-inch industrial TFT-LCD module using the original 9-pin D-Sub connector. Installation: direct swap. Price: $380 outright (no core exchange). 2-year warranty.
 
-Get HAAS LCD Upgrade Quote →
+Get HAAS 28HM-NM4 LCD Upgrade →
 
 Safety note: HAAS Classic Control CRTs run on 12V DC internally, but the CRT anode still holds 12-15 kV. Discharge before handling any internal components.
 
@@ -30481,7 +30481,7 @@ Description: Mazak Mazatrol CRT to LCD upgrade guide. Covers MDT1283B-1A, CD1472
 
 #### Mazak Mazatrol CRT to LCD Upgrade Guide
 
-Buy Now →
+Buy MDT1283B → Buy CD1472 →
 
 Published: June 27, 2026 | Author: szkongto01
 
@@ -30601,7 +30601,7 @@ Description: Mazak CNC CRT black screen diagnosis. CD1472, DR5614, MDT1283B: pow
 
 #### Mazak CRT Monitor Blank Screen — Diagnosis & LCD Replacement
 
-Buy Now →
+Buy CD1472 → Buy DR5614 → Buy MDT1283B →
 
 Last updated: July 28, 2026 · Reading time: 8 min
 
@@ -31262,7 +31262,7 @@ Description: Siemens SINUMERIK 810T/820T CRT to LCD upgrade guide. Covers GA2/GA
 
 Kongto kit model: KTO-SI-6FC3988. Replaces the Siemens 6FC3988-7FA20, a 9-inch monochrome CRT, with an 8-inch TFT-LCD panel.
 
-Buy Now →
+Buy 6FC3988 → Buy SM0901 →
 
 Published: July 12, 2026 | Updated: July 12, 2026 | Author: szkongto01
 
