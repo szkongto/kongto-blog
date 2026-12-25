@@ -853,16 +853,20 @@
   <url>
     <loc>https://cncdisplay.com/products/okuma-osp7000-crt-lcd-upgrade.html</loc>
     <image:image>
-      <image:loc>https://cncdisplay.com/images/okuma-osp7000-crt-lcd-upgrade_lcd_front_0.jpg</image:loc>
-      <image:title>Okuma LCD upgrade display</image:title>
+      <image:loc>https://cncdisplay.com/images/okuma-osp7000-crt-lcd-upgrade_crt_running_7.jpg</image:loc>
+      <image:title>Original Okuma OSP7000 CRT display running on an OH-OSP-HMC control</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://cncdisplay.com/images/okuma-osp7000-crt-lcd-upgrade_lcd_back_1.jpg</image:loc>
-      <image:title>OKUMA OSP7000-CRT 12-inch CRT to LCD replacement panel - back view</image:title>
+      <image:loc>https://cncdisplay.com/images/okuma-osp7000-crt-lcd-upgrade_videoin_6.jpg</image:loc>
+      <image:title>Adapter board marked VIDEO IN / TTL INPUT with GREEN Cable</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://cncdisplay.com/images/okuma-osp7000-crt-lcd-upgrade_effect_2.jpg</image:loc>
-      <image:title>OKUMA OSP7000-CRT 12-inch CRT to LCD upgrade installation effect</image:title>
+      <image:loc>https://cncdisplay.com/images/okuma-osp7000-crt-lcd-upgrade_lcd_back_label_8.jpg</image:loc>
+      <image:title>Replacement LCD module rear label for Okuma OSP 5020, 5000, 7000</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://cncdisplay.com/images/okuma-osp7000-crt-lcd-upgrade_crt_running_9.jpg</image:loc>
+      <image:title>Second original Okuma CRT display running on an OH-OSP-HMC control</image:title>
     </image:image>
   </url>
 
